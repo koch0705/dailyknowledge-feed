@@ -1,0 +1,879 @@
+{
+  "version": 1,
+  "days": [
+    {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "id": "2026-12-25-word2vec",
+          "kind": "ML paper",
+          "art": "vectors",
+          "tint": "",
+          "title": "Doing arithmetic with words",
+          "summary": "Word2vec turns each word into a list of numbers. Words used in similar ways end up close together, and directions start to mean something.",
+          "source": "Mikolov et al., 2013",
+          "url": "https://arxiv.org/abs/1301.3781",
+          "body": [
+            {
+              "type": "p",
+              "text": "To a computer, \"cat\" and \"kitten\" are just two different strings. Nothing about the letters says they are related. If you number the words, 17 and 4,052, that tells it even less."
+            },
+            {
+              "type": "p",
+              "text": "Word2vec gives every word a list of a few hundred numbers instead, called a vector. The numbers are learned so that words used in similar ways get similar vectors."
+            },
+            {
+              "type": "h",
+              "text": "A guessing game"
+            },
+            {
+              "type": "p",
+              "text": "Nobody labels anything. The model slides along ordinary text and plays a game. In one version it sees the neighbours and guesses the missing middle word. In the other it sees one word and guesses its neighbours."
+            },
+            {
+              "type": "p",
+              "text": "At first it guesses badly. Each mistake nudges the vectors a little. Since \"cat\" and \"kitten\" appear near the same words, they get nudged towards the same place."
+            },
+            {
+              "type": "p",
+              "text": "We don't care about the guesses in the end. We throw the game away and keep the vectors."
+            },
+            {
+              "type": "h",
+              "text": "The famous result"
+            },
+            {
+              "type": "p",
+              "text": "Directions turn out to carry meaning. Take the vector for \"king\", subtract \"man\", add \"woman\", and the nearest word is \"queen\"."
+            },
+            {
+              "type": "code",
+              "text": "king - man + woman = queen (roughly)"
+            },
+            {
+              "type": "p",
+              "text": "It isn't magic, and it isn't exact. The search usually leaves out the three words you started with, and plenty of other examples fail. The vectors also pick up the biases in the text they were trained on."
+            },
+            {
+              "type": "h",
+              "text": "Why it mattered"
+            },
+            {
+              "type": "p",
+              "text": "The model was simple enough to be fast. The paper reports learning good vectors from 1.6 billion words in less than a day. The idea of turning things into vectors is now everywhere, including the first layer of every chatbot."
+            },
+            {
+              "type": "check",
+              "text": "What does the model learn from, if nobody labels the words?",
+              "answer": "From the text itself. The neighbours of each word act as the answer, so any large pile of text can be training data."
+            },
+            {
+              "type": "try",
+              "text": "Load a small set of pre-trained vectors with the Python library gensim. Try five analogies of your own and count how many come out right."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "2026-12-25-descent",
+          "kind": "ML paper",
+          "art": "curve",
+          "tint": "blue",
+          "title": "When a bigger model gets worse, then better",
+          "summary": "Textbooks say test error falls and then rises as models grow. Keep growing them and it can fall a second time.",
+          "source": "Nakkiran et al., 2019",
+          "url": "https://arxiv.org/abs/1912.02292",
+          "body": [
+            {
+              "type": "p",
+              "text": "You have probably seen the U-shaped curve. A tiny model is too simple. A medium one is just right. A big one memorises the training data and does badly on anything new. So stop in the middle."
+            },
+            {
+              "type": "p",
+              "text": "Modern networks ignore this advice. They have far more weights than training examples and still work well. This paper looks at what happens in between."
+            },
+            {
+              "type": "h",
+              "text": "Two descents"
+            },
+            {
+              "type": "p",
+              "text": "As the model grows, test error falls, then rises, just as the textbook says. The worst point comes roughly where the model is barely big enough to fit the training data perfectly."
+            },
+            {
+              "type": "p",
+              "text": "Go past that point and the error starts falling again. It often ends up lower than the first dip. The authors call this double descent."
+            },
+            {
+              "type": "h",
+              "text": "Why the middle is the worst"
+            },
+            {
+              "type": "p",
+              "text": "Here is one way to picture it. At the peak there is only about one way for the model to fit every training point, noise included, so it has to bend itself into a strange shape."
+            },
+            {
+              "type": "p",
+              "text": "A much larger model has many ways to fit the same points. Training tends to land on one of the smoother ones."
+            },
+            {
+              "type": "h",
+              "text": "Two surprises"
+            },
+            {
+              "type": "p",
+              "text": "The same bump can appear over time. Test error can get worse as you train for longer, then improve again."
+            },
+            {
+              "type": "p",
+              "text": "Stranger still, more data can hurt. Extra examples move the peak to a larger model size. If your model was just past the peak, it may now be sitting on it."
+            },
+            {
+              "type": "p",
+              "text": "None of this means bigger is always better. The bump is clearest when the labels contain mistakes, and good regularisation can flatten it."
+            },
+            {
+              "type": "check",
+              "text": "Where does the peak in test error usually appear?",
+              "answer": "Around the size where the model can only just fit the training data perfectly."
+            },
+            {
+              "type": "try",
+              "text": "Fit polynomials of rising degree to 20 noisy points and plot the test error. Go well past degree 20, using numpy's lstsq, which picks the smallest solution. See if you can find the bump."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "2026-12-25-mojo",
+          "kind": "New tech",
+          "art": "chip",
+          "tint": "",
+          "title": "Mojo: looks like Python, built for GPUs",
+          "summary": "A young language that keeps Python's look but compiles to fast code for CPUs and GPUs. It reached version 1.0 this August.",
+          "source": "Mojo 1.0 release notes",
+          "url": "https://mojolang.org/releases/v1.0.0/",
+          "body": [
+            {
+              "type": "p",
+              "text": "Python is the language of machine learning, but Python doesn't do the heavy work. When you multiply two matrices in PyTorch, the real job happens in C++ or in GPU code. To speed up something new, you have to leave Python."
+            },
+            {
+              "type": "p",
+              "text": "Mojo tries to remove that wall. You write code that looks like Python, and it compiles to fast machine code. The same language can also be used to write programs for the GPU."
+            },
+            {
+              "type": "h",
+              "text": "Who made it"
+            },
+            {
+              "type": "p",
+              "text": "It comes from a company called Modular and was designed by Chris Lattner, who also started LLVM and Swift. It first appeared in 2023 and reached 1.0 in August 2026. The newest version listed, 1.3, came out on 17 December."
+            },
+            {
+              "type": "p",
+              "text": "Qualcomm bought Modular in July. Some developers worried about what that meant for the language, and the compiler was made open source in August."
+            },
+            {
+              "type": "h",
+              "text": "What it looks like"
+            },
+            {
+              "type": "code",
+              "text": "def add(a: Int, b: Int) -> Int:\n    return a + b"
+            },
+            {
+              "type": "p",
+              "text": "If you know Python, you can read that. The difference is that the types are real. The compiler uses them to make the code fast and to catch mistakes before it runs."
+            },
+            {
+              "type": "p",
+              "text": "It also borrows an idea from Rust: the compiler tracks who owns each piece of memory, so you get safety without a garbage collector."
+            },
+            {
+              "type": "h",
+              "text": "Should you learn it?"
+            },
+            {
+              "type": "p",
+              "text": "It isn't a replacement for Python today. The original plan to run all Python code was dropped or put off, though Mojo can call Python libraries. It runs on Linux and macOS, so on Windows you would use WSL. And there are far fewer tutorials and jobs."
+            },
+            {
+              "type": "p",
+              "text": "It is worth an evening if you are curious about how fast ML code gets made. It isn't worth pausing your ML basics for."
+            },
+            {
+              "type": "check",
+              "text": "Why does fast ML code usually have to leave Python?",
+              "answer": "Python itself is slow at heavy number work, so libraries hand that part to compiled C++ or GPU code."
+            },
+            {
+              "type": "try",
+              "text": "Write a double loop in Python that sums a million products. Time it, then do the same with numpy. That gap is the problem Mojo is trying to solve."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "2026-12-25-baba",
+          "kind": "Game",
+          "art": "tiles",
+          "tint": "",
+          "title": "The rules are blocks, so push them",
+          "summary": "In Baba Is You, every rule is written inside the level as words. Move a word and the rule changes.",
+          "source": "Arvi Teikari, 2019",
+          "url": "https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system",
+          "body": [
+            {
+              "type": "p",
+              "text": "Most puzzle games tell you the rules and then ask you to work around them. Baba Is You puts the rules on the floor."
+            },
+            {
+              "type": "p",
+              "text": "Three word blocks sit in a row: WALL IS STOP. That is why you can't walk through walls. Push one word out of line and the sentence breaks. Now you can."
+            },
+            {
+              "type": "p",
+              "text": "The same goes for everything. BABA IS YOU is the reason you control Baba. Swap in another word and you are suddenly playing as a rock."
+            },
+            {
+              "type": "h",
+              "text": "Where it came from"
+            },
+            {
+              "type": "p",
+              "text": "Arvi Teikari, a Finnish developer, made the first version at the 2017 Nordic Game Jam. The theme was \"Not There\". The word \"not\" made him think of logic in programming. The prototype won the jam, and the full game came out in March 2019."
+            },
+            {
+              "type": "h",
+              "text": "Why it works"
+            },
+            {
+              "type": "p",
+              "text": "It is a tiny programming language that you edit by walking into it. There are nouns, properties and one main verb. Hundreds of puzzles come from combining them."
+            },
+            {
+              "type": "p",
+              "text": "It also makes you doubt your own assumptions. When you are stuck, the answer is often a rule you never thought of as a rule."
+            },
+            {
+              "type": "h",
+              "text": "How you might build it"
+            },
+            {
+              "type": "p",
+              "text": "This is a simple approach, not the original code. After every move, scan the grid for words in a row or column that form a sentence. Throw away the old rule list and build a new one. Then every object looks up its properties in that list."
+            },
+            {
+              "type": "p",
+              "text": "The key choice is that objects know nothing about themselves. A wall isn't solid. It is only a thing named \"wall\", and the rules decide the rest. That habit, keeping behaviour in data instead of in code, is useful in any game you make."
+            },
+            {
+              "type": "check",
+              "text": "Why should the wall object not store \"I am solid\"?",
+              "answer": "Because solidity is a rule that can change at any moment. If it lives in the rule list, one change updates every wall at once."
+            },
+            {
+              "type": "try",
+              "text": "Take your endless runner and list five rules it never questions, such as \"obstacles hurt\". Pick one the player could switch off for three seconds."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "2026-12-25-bloom",
+          "kind": "Wildcard",
+          "art": "bits",
+          "tint": "",
+          "title": "A list that can only be wrong one way",
+          "summary": "A Bloom filter answers \"have I seen this?\" using about 10 bits per item. It may say yes by mistake, but its no is always right.",
+          "source": "Stanford CS145 notes",
+          "url": "https://cs145.stanford.edu/Module2-Systems/bloom-filters.html",
+          "body": [
+            {
+              "type": "p",
+              "text": "Say you have a hundred million usernames on disk. Someone types a new one. Is it taken? Looking on disk every time is slow, and keeping every name in memory is expensive."
+            },
+            {
+              "type": "p",
+              "text": "In 1970, Burton Bloom suggested a cheaper question. Don't ask \"is it in the list?\" Ask \"could it be?\""
+            },
+            {
+              "type": "h",
+              "text": "How it works"
+            },
+            {
+              "type": "p",
+              "text": "Start with a long row of bits, all 0. To add a name, run it through a few hash functions. Each one gives a position. Set those bits to 1."
+            },
+            {
+              "type": "p",
+              "text": "To check a name, hash it the same way and look at the same positions. If any bit is 0, the name was never added, because adding it would have set that bit. That is certain."
+            },
+            {
+              "type": "p",
+              "text": "If all the bits are 1, the name is probably there. But other names might have set those bits between them. So you go and check the disk."
+            },
+            {
+              "type": "h",
+              "text": "What you get"
+            },
+            {
+              "type": "p",
+              "text": "About 10 bits per item gives roughly a 1% rate of false yeses, however long the items are. For a hundred million names, that is around 125 MB instead of several gigabytes."
+            },
+            {
+              "type": "p",
+              "text": "The catch is that you can't delete. Turning a bit back to 0 might erase part of another name."
+            },
+            {
+              "type": "p",
+              "text": "Databases use this trick to skip reading files that can't contain what you asked for. A wrong yes costs one wasted read. A wrong no would lose your data, and that never happens."
+            },
+            {
+              "type": "check",
+              "text": "Why can a Bloom filter never give a wrong \"no\"?",
+              "answer": "Adding an item sets all its bits to 1, and bits are never turned back. So if any of its bits is 0, the item was never added."
+            },
+            {
+              "type": "try",
+              "text": "Write one in about 20 lines of C++ using a bitset and three hashes. Add 1,000 random strings, test 1,000 others, and count the false yeses."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "2026-12-25-diffusion",
+          "kind": "Long read",
+          "art": "noise",
+          "tint": "",
+          "title": "How to make a picture out of static",
+          "summary": "Image generators learn one small skill: removing a little noise. Repeat it enough times and pure static becomes a picture.",
+          "source": "Ho et al., 2020",
+          "url": "https://arxiv.org/abs/2006.11239",
+          "body": [
+            {
+              "type": "p",
+              "text": "Making a picture from nothing sounds impossible to learn. What would you even compare the answer to? Diffusion models get around this by never trying to do it in one go."
+            },
+            {
+              "type": "h",
+              "text": "Ruining a photo is easy"
+            },
+            {
+              "type": "p",
+              "text": "Take a photo of a dog. Add a tiny bit of random noise. It still looks like a dog. Add a bit more. Keep going for 1,000 steps and all that's left is static."
+            },
+            {
+              "type": "p",
+              "text": "This direction needs no learning. It is just adding random numbers. But it gives you something valuable: for every noisy picture, you know exactly what noise was added."
+            },
+            {
+              "type": "h",
+              "text": "Learn to go backwards"
+            },
+            {
+              "type": "p",
+              "text": "Now train a network on this question: here is a noisy picture, and here is how far along it is. What noise was added?"
+            },
+            {
+              "type": "p",
+              "text": "That is an ordinary prediction problem. You know the right answer, so you can measure the mistake and improve. In the paper, the main training goal is only this: make the predicted noise close to the real noise."
+            },
+            {
+              "type": "code",
+              "text": "loss = mean((real_noise - predicted_noise)^2)"
+            },
+            {
+              "type": "p",
+              "text": "There is a handy shortcut too. You don't have to add noise 1,000 times to get to step 600. The maths lets you jump there at once, so each training example is a random picture at a random step."
+            },
+            {
+              "type": "h",
+              "text": "Making something new"
+            },
+            {
+              "type": "p",
+              "text": "Start from pure static. Ask the network what noise it sees. Remove a little of it. Then add back a small amount of fresh noise, and repeat until you reach step zero."
+            },
+            {
+              "type": "p",
+              "text": "The first steps decide the big things, such as where the shape goes and what is light or dark. The last steps fill in fur and grass. Since you start from different static each time, you get a different picture each time."
+            },
+            {
+              "type": "h",
+              "text": "Why not remove it all at once?"
+            },
+            {
+              "type": "p",
+              "text": "From pure static, the honest answer to \"what was the picture?\" is \"it could be anything\". A network forced to answer in one step gives you the average of everything, which is a grey blur."
+            },
+            {
+              "type": "p",
+              "text": "Small steps avoid this. Each one makes a small choice, and the next step works from it. The picture slowly commits to being one thing."
+            },
+            {
+              "type": "h",
+              "text": "How it compares"
+            },
+            {
+              "type": "p",
+              "text": "Before this, the best pictures came from GANs, where two networks compete. One makes fakes and the other tries to catch them. They are fast, but the contest is hard to balance and training often breaks down."
+            },
+            {
+              "type": "p",
+              "text": "Diffusion training is steadier because it is just one network with a clear target. The price is speed. The original method runs the network 1,000 times for one image. A lot of later work is about needing far fewer steps."
+            },
+            {
+              "type": "h",
+              "text": "Where the text comes in"
+            },
+            {
+              "type": "p",
+              "text": "This paper had no text prompts. Later systems turn your words into vectors and give them to the network at every step, so \"what noise is here?\" becomes \"what noise is here, if this is a dog on a beach?\""
+            },
+            {
+              "type": "p",
+              "text": "They also use attention, from yesterday's long read, to connect the words to parts of the picture."
+            },
+            {
+              "type": "check",
+              "text": "Why does training need to know the noise that was added?",
+              "answer": "The noise is the correct answer. Because we added it ourselves, every photo gives us free training examples with known answers."
+            },
+            {
+              "type": "try",
+              "text": "Take any photo in Python and add noise with numpy at five strengths. Look at each one and write down the point where you can no longer tell what it is. That is roughly where the network has to start inventing."
+            }
+          ],
+          "minutes": 3
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "id": "2026-12-24-dropout",
+          "kind": "ML paper",
+          "art": "dropout",
+          "title": "Make the network forget, on purpose",
+          "summary": "Dropout switches off random units while training, so no unit can lean too hard on another. The result overfits less.",
+          "source": "Srivastava et al., JMLR 2014",
+          "url": "https://jmlr.org/papers/v15/srivastava14a.html",
+          "body": [
+            {
+              "type": "p",
+              "text": "A big neural network can memorise its training data. It scores well there and badly on anything new. That gap is overfitting."
+            },
+            {
+              "type": "p",
+              "text": "One cause is teamwork gone wrong. Units learn to cover for each other's mistakes in ways that only work on examples they have already seen."
+            },
+            {
+              "type": "p",
+              "text": "Dropout breaks up those partnerships. On every training step, each unit is switched off at random, often with a 50% chance in hidden layers. The units left standing have to be useful without knowing who else will show up."
+            },
+            {
+              "type": "h",
+              "text": "Train with some, test with all"
+            },
+            {
+              "type": "p",
+              "text": "At test time every unit is on. But now the next layer would receive a stronger signal than it ever saw in training. So if a unit was kept half the time, its outgoing weights are halved."
+            },
+            {
+              "type": "p",
+              "text": "Most libraries do this the other way round. They scale the surviving units up during training and leave the network alone at test time. The effect is the same."
+            },
+            {
+              "type": "h",
+              "text": "Why it works"
+            },
+            {
+              "type": "p",
+              "text": "Each step trains a different thinned network, and all of them share the same weights. A network with n units has 2 to the power n possible thinned versions. Testing with everyone on is a cheap way to average their opinions."
+            },
+            {
+              "type": "p",
+              "text": "The cost is time. The training signal is noisier, so a dropout network usually takes longer to train."
+            },
+            {
+              "type": "check",
+              "text": "Why are the weights scaled when dropout is turned off for testing?",
+              "answer": "With every unit on, the next layer would get a stronger signal than it saw in training. Scaling brings the signal back to the size it expects."
+            },
+            {
+              "type": "try",
+              "text": "Train a small network with and without dropout. Plot training and validation loss for both. Look at the gap between the two lines, not just the final score."
+            }
+          ],
+          "minutes": 2,
+          "tint": ""
+        },
+        {
+          "id": "2026-12-24-resnet",
+          "kind": "ML paper",
+          "art": "shortcut",
+          "title": "The shortcut that let networks go deep",
+          "summary": "Stacking more layers was making training worse. Letting the input skip past a few layers fixed it, all the way to 152.",
+          "source": "He et al., 2015 (ResNet)",
+          "url": "https://arxiv.org/abs/1512.03385",
+          "body": [
+            {
+              "type": "p",
+              "text": "More layers should never hurt. Take a good shallow network and add layers that simply copy their input. The deeper network now does exactly as well as the shallow one, so training should find something at least that good."
+            },
+            {
+              "type": "p",
+              "text": "In practice it didn't. When He and his colleagues stacked plain layers, the deeper network had higher error even on the training data. That rules out overfitting. The network was just harder to train."
+            },
+            {
+              "type": "h",
+              "text": "Learn the change, not the answer"
+            },
+            {
+              "type": "p",
+              "text": "Their fix is small. Take the input x, pass it through a couple of layers to get F(x), then add x back at the end."
+            },
+            {
+              "type": "code",
+              "text": "output = F(x) + x"
+            },
+            {
+              "type": "p",
+              "text": "If the best thing those layers can do is nothing, they only have to push F(x) to zero. That is much easier than learning to copy the input through several layers of weights."
+            },
+            {
+              "type": "p",
+              "text": "There is a second benefit. During backpropagation the plus sign passes the gradient straight through, so early layers still get a clear signal."
+            },
+            {
+              "type": "h",
+              "text": "What happened next"
+            },
+            {
+              "type": "p",
+              "text": "The team trained networks up to 152 layers deep on ImageNet. A group of these networks reached 3.57% error on the test set."
+            },
+            {
+              "type": "p",
+              "text": "The idea spread far beyond images. Transformers, the models behind today's chatbots, wrap the same kind of shortcut around every block."
+            },
+            {
+              "type": "check",
+              "text": "How did the authors know the deeper plain network wasn't just overfitting?",
+              "answer": "Its error was higher on the training data too. An overfitting network does well on training data and badly on new data."
+            },
+            {
+              "type": "try",
+              "text": "In PyTorch, build a 20-layer network of small linear layers and train it. Then change one line so each block returns x + block(x). Compare the training loss."
+            }
+          ],
+          "minutes": 2,
+          "tint": "blue"
+        },
+        {
+          "id": "2026-12-24-llamacpp",
+          "kind": "New tech",
+          "art": "laptop",
+          "title": "A language model on your own laptop",
+          "summary": "llama.cpp stores a model's weights with fewer bits, so it can run on ordinary hardware with no cloud and no API key.",
+          "source": "llama.cpp on GitHub",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "body": [
+            {
+              "type": "p",
+              "text": "Language models feel like something that lives in a data centre. Many of the smaller ones don't have to. llama.cpp is an open source project, written in C and C++, that runs them on normal computers."
+            },
+            {
+              "type": "h",
+              "text": "The trick is smaller numbers"
+            },
+            {
+              "type": "p",
+              "text": "A model is mostly a huge list of weights. Do the arithmetic for one with 7 billion of them. At 16 bits each, that is 14 GB before you do anything else. At 4 bits each, it is about 3.5 GB, which fits in an ordinary laptop's memory."
+            },
+            {
+              "type": "p",
+              "text": "Storing weights with fewer bits is called quantisation. You are rounding, so some quality is lost. Around 4 bits the loss is often small enough that people accept it. Go much lower and the answers get noticeably worse."
+            },
+            {
+              "type": "p",
+              "text": "The models come as single files in a format called GGUF, which holds the weights and everything else needed to run them."
+            },
+            {
+              "type": "h",
+              "text": "Trying it"
+            },
+            {
+              "type": "p",
+              "text": "Once it is installed, one command downloads a small model and starts a chat:"
+            },
+            {
+              "type": "code",
+              "text": "llama-cli -hf ggml-org/gemma-3-1b-it-GGUF"
+            },
+            {
+              "type": "p",
+              "text": "A model this small will get facts wrong. It is still a good way to see how the pieces work: how fast words come out, how much memory it uses, and what changes when you pick a different size."
+            },
+            {
+              "type": "check",
+              "text": "A model has 3 billion weights stored at 4 bits each. Roughly how much memory is that?",
+              "answer": "4 bits is half a byte, so about 1.5 GB, plus some extra while it runs."
+            },
+            {
+              "type": "try",
+              "text": "Run the same prompt on a 1B and a 4B model. Note the speed and the quality of each. Then decide which one you would put inside an app."
+            }
+          ],
+          "minutes": 2,
+          "tint": ""
+        },
+        {
+          "id": "2026-12-24-viewfinder",
+          "kind": "Game",
+          "art": "photo",
+          "title": "Hold up a photo and walk into it",
+          "summary": "In Viewfinder, a picture you place becomes real space. Missing a bridge? Find a photo of one.",
+          "source": "Sad Owl Studios, 2023",
+          "url": "https://www.nintendolife.com/reviews/switch-eshop/viewfinder",
+          "body": [
+            {
+              "type": "p",
+              "text": "You are standing at a gap. In your hand is a photo of a bridge. You hold it up, line it up with the view, and click. The photo is gone and the bridge is there. You walk across."
+            },
+            {
+              "type": "p",
+              "text": "That is Viewfinder, a puzzle game by Sad Owl Studios. It came out in July 2023 on PC and PlayStation 5, and has since reached Xbox and Switch."
+            },
+            {
+              "type": "p",
+              "text": "It started in 2019 as an experiment by one developer, Matt Stark, who posted short clips of the effect online. It was made in Unity."
+            },
+            {
+              "type": "h",
+              "text": "Why the mechanic is so good"
+            },
+            {
+              "type": "p",
+              "text": "One rule does all the work: what you see is what you get. The photo replaces whatever was behind it, so it can add a bridge or erase a wall. Tilt it and the bridge becomes a ramp. Later you get a camera and make your own photos."
+            },
+            {
+              "type": "p",
+              "text": "The player never needs a manual. Everyone already knows what a photo is. The game only changes one thing about it."
+            },
+            {
+              "type": "h",
+              "text": "How you might build it"
+            },
+            {
+              "type": "p",
+              "text": "This is one approach, not the studio's own explanation. A camera sees a pyramid-shaped slice of the world. When you take a photo, copy every mesh inside that slice and cut it at the edges. When you place the photo, cut the same slice out of the current scene and drop the copy in."
+            },
+            {
+              "type": "p",
+              "text": "The hard part is cutting meshes cleanly and rebuilding their colliders fast enough that nobody notices."
+            },
+            {
+              "type": "check",
+              "text": "Which one rule makes the whole game work?",
+              "answer": "What you see is what you get. A placed photo replaces whatever was behind it, so the same rule can add a bridge or remove a wall."
+            },
+            {
+              "type": "try",
+              "text": "Pick an everyday object with a rule everyone knows, like a mirror, a shadow or a map. Change one thing about it. Write the first puzzle in three sentences."
+            }
+          ],
+          "minutes": 2,
+          "tint": ""
+        },
+        {
+          "id": "2026-12-24-gps",
+          "kind": "Wildcard",
+          "art": "orbit",
+          "title": "GPS would drift without Einstein",
+          "summary": "Satellite clocks run about 38 microseconds a day fast. Ignore that and the distances go wrong by kilometres within a day.",
+          "source": "Penn State, GPS course notes",
+          "url": "https://courses.ems.psu.edu/geog862/node/1714",
+          "body": [
+            {
+              "type": "p",
+              "text": "Your phone finds itself by timing. Each GPS satellite broadcasts the time. Your phone sees how late each signal arrives, turns the delay into a distance, and combines at least four of them to get a position."
+            },
+            {
+              "type": "p",
+              "text": "Light covers about 30 centimetres in a billionth of a second. So a tiny clock error becomes a big distance error."
+            },
+            {
+              "type": "h",
+              "text": "Two effects that fight each other"
+            },
+            {
+              "type": "p",
+              "text": "The satellites move at almost 4 kilometres per second. Special relativity says moving clocks tick slower, and here that costs about 7 microseconds a day."
+            },
+            {
+              "type": "p",
+              "text": "They are also high up, where gravity is weaker. General relativity says clocks there tick faster, by about 45 microseconds a day."
+            },
+            {
+              "type": "p",
+              "text": "Put together, a satellite clock gains about 38 microseconds a day on a clock on the ground."
+            },
+            {
+              "type": "h",
+              "text": "Does that matter?"
+            },
+            {
+              "type": "p",
+              "text": "Multiply 38 microseconds by the speed of light and you get about 11 kilometres. That is how far off the measured distances would be after a single day of ignoring it."
+            },
+            {
+              "type": "p",
+              "text": "So the clocks are set to tick slightly slow before launch. Once in orbit, they run at the right rate as seen from the ground."
+            },
+            {
+              "type": "p",
+              "text": "When the theory was new, nobody was thinking about maps. Now it is a correction inside something you use to find a restaurant."
+            },
+            {
+              "type": "check",
+              "text": "Which effect is bigger for a GPS clock: its speed or the weaker gravity?",
+              "answer": "Gravity. It speeds the clock up by about 45 microseconds a day, while speed slows it by about 7."
+            },
+            {
+              "type": "try",
+              "text": "Check the number yourself: 0.000038 seconds times 300,000,000 metres per second. Then work out the error after just one minute."
+            }
+          ],
+          "minutes": 2,
+          "tint": ""
+        },
+        {
+          "id": "2026-12-24-attention",
+          "kind": "Long read",
+          "art": "attention",
+          "title": "Attention, one word at a time",
+          "summary": "The 2017 paper behind the transformer, worked through slowly: what a word looks at, and how it decides.",
+          "source": "Vaswani et al., 2017",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "body": [
+            {
+              "type": "p",
+              "text": "Read this sentence: \"The dog didn't cross the road because it was tired.\" What does \"it\" mean? You knew at once that it was the dog. Change \"tired\" to \"wide\" and \"it\" becomes the road."
+            },
+            {
+              "type": "p",
+              "text": "To get this right, a model has to let one word look at the others and decide which ones matter. That is attention."
+            },
+            {
+              "type": "h",
+              "text": "Before 2017"
+            },
+            {
+              "type": "p",
+              "text": "The usual tool for text was the recurrent network. It reads one word at a time and carries a memory forward. This has two problems. Early words fade by the time you reach the end, and each step waits for the one before it, so a GPU can't do them all at once."
+            },
+            {
+              "type": "p",
+              "text": "The paper's title is its argument: Attention Is All You Need. Drop the recurrence and let every word look at every other word directly."
+            },
+            {
+              "type": "h",
+              "text": "Query, key, value"
+            },
+            {
+              "type": "p",
+              "text": "Each word starts as a list of numbers. The model multiplies it by three learned matrices to make three new lists."
+            },
+            {
+              "type": "p",
+              "text": "The query is what this word is looking for. The key is what this word offers to others. The value is what it hands over if it gets picked."
+            },
+            {
+              "type": "p",
+              "text": "Think of a library. Your query is the question in your head. The keys are the titles on the spines. The values are what is inside the books."
+            },
+            {
+              "type": "h",
+              "text": "One word, step by step"
+            },
+            {
+              "type": "p",
+              "text": "Take the word \"it\". First, compare its query with the key of every word, using a dot product. A high number means a good match."
+            },
+            {
+              "type": "p",
+              "text": "Second, divide each score by the square root of the key's length. Without this, long lists of numbers give very large scores, and the next step becomes too sharp to learn from."
+            },
+            {
+              "type": "p",
+              "text": "Third, put the scores through softmax. Now they are all positive and add up to 1. Perhaps \"dog\" gets 0.7, \"tired\" gets 0.2 and everything else shares the rest."
+            },
+            {
+              "type": "p",
+              "text": "Fourth, take that weighted mix of the values. The result is a new version of \"it\" that carries a lot of \"dog\" inside it."
+            },
+            {
+              "type": "code",
+              "text": "Attention(Q, K, V) = softmax(Q K^T / sqrt(d_k)) V"
+            },
+            {
+              "type": "p",
+              "text": "That line is all four steps, done for every word at once. Because it is just matrix multiplication, a GPU is very good at it."
+            },
+            {
+              "type": "h",
+              "text": "Several heads"
+            },
+            {
+              "type": "p",
+              "text": "One round of attention can only focus one way. But \"it\" may need its noun, its verb and its neighbours. So the paper runs eight smaller attentions side by side, each with its own matrices, and joins the results. These are called heads. Nobody tells a head what to look for. It learns that from data."
+            },
+            {
+              "type": "h",
+              "text": "Where word order comes from"
+            },
+            {
+              "type": "p",
+              "text": "There is a catch. Attention treats the sentence as a bag of words. \"Dog bites man\" and \"man bites dog\" would look the same. The fix is to add a pattern to each word's numbers that depends on its position. The paper uses sine and cosine waves of different lengths."
+            },
+            {
+              "type": "h",
+              "text": "The whole machine"
+            },
+            {
+              "type": "p",
+              "text": "A transformer block is attention, then a small ordinary network applied to each word, with a shortcut connection around each part. That is the same trick as ResNet, today's other paper. Stack six blocks to read and six to write, and you have the original model."
+            },
+            {
+              "type": "p",
+              "text": "It was built for translation, and it beat the best systems of the time while training faster. The surprise was how well the same design worked for almost everything else."
+            },
+            {
+              "type": "h",
+              "text": "What it costs"
+            },
+            {
+              "type": "p",
+              "text": "Every word looks at every other word, so doubling the text makes four times as many comparisons. A lot of research since then has been about making that cheaper."
+            },
+            {
+              "type": "check",
+              "text": "What do the query, key and value each do?",
+              "answer": "The query is what a word is looking for. The key is what each word offers for matching. The value is what gets passed on when there is a match."
+            },
+            {
+              "type": "try",
+              "text": "Do it by hand once. Take three words, give each a query, key and value with two numbers, and work out the new version of one word on paper. After that the formula stops looking scary."
+            }
+          ],
+          "minutes": 4,
+          "tint": ""
+        }
+      ]
+    }
+  ]
+}
