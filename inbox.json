@@ -1,4 +1,11 @@
 {
   "requests": [],
-  "ratings": []
+  "ratings": [
+    {
+      "id": "2026-12-24-llamacpp",
+      "rating": "More like this",
+      "kind": "New tech",
+      "title": "A language model on your own laptop"
+    }
+  ]
 }
