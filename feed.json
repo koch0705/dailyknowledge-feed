@@ -631,6 +631,134 @@
               "type": "try",
               "text": "Open one of your own games and pause at a random moment. List everything the game knows that you can't see on screen: score, timers, flags, which doors are open. That hidden list is exactly what a world model has to carry in its memory."
             }
+          ],
+          "more": [
+            {
+              "title": "The maths: how a network holds on to a memory",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "The model's memory is a list of numbers that gets updated on every tick, fifteen times a second. Two hours of play is 108,000 updates. How does a fact survive that?"
+                },
+                {
+                  "type": "h",
+                  "text": "The simplest memory there is"
+                },
+                {
+                  "type": "p",
+                  "text": "Take one number, h. On every tick, keep some of the old value and add something new:"
+                },
+                {
+                  "type": "code",
+                  "text": "h = a * h + b * input"
+                },
+                {
+                  "type": "p",
+                  "text": "Say your starter Pokémon puts a 1 into h at the beginning, and nothing related happens after that. Then h just gets multiplied by a, again and again. After n ticks, what is left is a to the power n."
+                },
+                {
+                  "type": "p",
+                  "text": "Now try some values. If a is 0.9, then after 100 ticks, under 7 seconds of play, you have 0.00003. It is gone. If a is 0.99, it takes 1,000 ticks to fade that far, which is about a minute."
+                },
+                {
+                  "type": "p",
+                  "text": "If a is 0.9999, you still have 90% after 1,000 ticks. That looks safe. But after two hours it is 0.00002, and gone all the same."
+                },
+                {
+                  "type": "p",
+                  "text": "If a is more than 1, the opposite happens. The number grows until it swallows everything else. There is only one value that really keeps a fact, and that is exactly 1."
+                },
+                {
+                  "type": "h",
+                  "text": "The trick: a door"
+                },
+                {
+                  "type": "p",
+                  "text": "But if a is always 1, the memory never clears. Every useless detail piles up on top of your starter."
+                },
+                {
+                  "type": "p",
+                  "text": "The answer is to let the network choose a on every tick, depending on what it is looking at. This is called a gate:"
+                },
+                {
+                  "type": "code",
+                  "text": "keep = a number from 0 to 1, chosen by the network\nh = keep * h + (1 - keep) * new_thing"
+                },
+                {
+                  "type": "p",
+                  "text": "Most of the time, keep is 1. The door is shut and h stays the same. When something important appears, keep drops to 0 for a moment and the new fact goes in. Then the door shuts again. Networks with gates like this have been around since 1997, under the name LSTM."
+                },
+                {
+                  "type": "p",
+                  "text": "So holding a memory isn't the difficult part. The difficult part is learning when to open the door."
+                },
+                {
+                  "type": "h",
+                  "text": "Why it is so hard to learn"
+                },
+                {
+                  "type": "p",
+                  "text": "Training works by following a mistake backwards. The wrong Pokémon comes out in battle. Which earlier decision was to blame? The signal has to travel back along the same chain, and it gets multiplied by a on every step, exactly as the memory did."
+                },
+                {
+                  "type": "p",
+                  "text": "So if a memory fades within a minute, blame fades within a minute too. The network is never told that the mistake began two hours ago. It isn't that it can't remember. It never finds out that it should have."
+                },
+                {
+                  "type": "p",
+                  "text": "There is a more practical problem as well. To follow a mistake back through 108,000 steps, you would have to keep all of them in the GPU's memory. Nobody does that. Training is cut into windows, here of 1,536 ticks, or about 100 seconds. Blame stops at the edge of the window."
+                },
+                {
+                  "type": "h",
+                  "text": "How PokéWorld gets round it"
+                },
+                {
+                  "type": "p",
+                  "text": "This is why the scrambling matters. Think about a window in which your starter is about to appear, an hour into the game."
+                },
+                {
+                  "type": "p",
+                  "text": "The memory comes in from the previous window. Inside this one, the picture that shows the starter is covered in noise, and the model has to restore it. The only place the answer exists is in the memory that came in. So a mistake here is a short, clear message: the memory should have held this, and it didn't."
+                },
+                {
+                  "type": "p",
+                  "text": "The blame no longer needs to travel for two hours. Every time the starter appears, it is a new, local test of the same fact. Keep it alive from one test to the next, and it can last for the whole game."
+                },
+                {
+                  "type": "p",
+                  "text": "The researchers also gave the memory a study guide. During training, some of it had to be able to answer questions about the real state of the game. That help was taken away afterwards."
+                },
+                {
+                  "type": "h",
+                  "text": "Remembering isn't using"
+                },
+                {
+                  "type": "p",
+                  "text": "One result in the paper is worth a second look. Without the paired pasts from the third stage, the story test drops to 0.2%. Having a memory isn't enough. The model also has to learn to act on it."
+                },
+                {
+                  "type": "p",
+                  "text": "Habit is the likely reason. In nearly all the training data, a certain screen is followed by a certain next screen. Copying what usually happens is right almost every time, so the memory gets ignored. The paired pasts break this. The screen is the same, the buttons are the same, and there are two different correct answers. The only way to get both right is to look at the memory."
+                },
+                {
+                  "type": "p",
+                  "text": "You can use that whenever you train anything. If a model ignores an input you care about, find or make examples where that input is the only difference."
+                },
+                {
+                  "type": "h",
+                  "text": "See it in ten lines"
+                },
+                {
+                  "type": "p",
+                  "text": "In numpy, make a list of 1,000 numbers. The first is plus 1 or minus 1. The rest are small random noise. Run h = a * h + input with a = 0.9, 0.99, 0.999 and 1.0, and try to guess the first number from the sign of h at the end."
+                },
+                {
+                  "type": "p",
+                  "text": "With 1.0, the noise adds up too, so see how large it can get before you start guessing wrong. Then add a gate that lets only the first input through. You will have built the part that matters most."
+                }
+              ]
+            }
           ]
         },
         {
@@ -793,6 +921,253 @@
               "type": "try",
               "text": "Pick one of your own games and spend 20 minutes trying to win it in a way you never intended. Write down each trick you find. Then decide which to fix, and which one is fun enough to keep."
             }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: a hider that invents walls",
+              "minutes": 4,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "You don't need a cluster to see this happen. I wrote a tiny version in plain Python. It runs in about half a minute and needs nothing installed."
+                },
+                {
+                  "type": "code",
+                  "text": "#########\n#...#...#    S  seeker\n#S....B.#    B  box\n#...#..H#    H  hider\n#########"
+                },
+                {
+                  "type": "p",
+                  "text": "The world is 7 squares wide and 3 high. A wall splits it into two rooms, with a gap of one square as the only door. The hider gets 8 free moves. Then the seeker starts to move, and has 16 turns to catch it."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: hide_and_seek.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/hide_and_seek.py"
+                },
+                {
+                  "type": "h",
+                  "text": "How each player thinks"
+                },
+                {
+                  "type": "p",
+                  "text": "Each player keeps a table. A row is a situation: where the seeker is, where the hider is, where the box is, and how much of the head start is left. In each row there are five numbers, one for each move: up, down, left, right and stay."
+                },
+                {
+                  "type": "p",
+                  "text": "The number means \"how well do things usually go if I do this here?\" At the start every number is zero, so the players move at random."
+                },
+                {
+                  "type": "p",
+                  "text": "After each move, one number gets nudged:"
+                },
+                {
+                  "type": "code",
+                  "text": "target = reward + 0.97 * best_number_in_next_row\nnumber = number + 0.2 * (target - number)"
+                },
+                {
+                  "type": "p",
+                  "text": "In words: this move is worth whatever I got now, plus nearly all of what the next situation is worth. The 0.2 means \"believe the new evidence a little, not completely\". This is called Q-learning, and that is the whole algorithm."
+                },
+                {
+                  "type": "p",
+                  "text": "The only reward is at the end: plus 1 for winning and minus 1 for losing. Nowhere in the code does it say that a box is useful."
+                },
+                {
+                  "type": "h",
+                  "text": "Round 1: first it found a loophole"
+                },
+                {
+                  "type": "p",
+                  "text": "I expected the hider to learn to block the door. It didn't, at first. After 500 games it was almost never caught, and it hadn't touched the box in any useful way."
+                },
+                {
+                  "type": "p",
+                  "text": "It had found a hole in my rules. The players take turns, one square at a time. With only one seeker chasing, a careful hider in an open room can keep stepping out of reach forever. I had built a game that the hider could win by dancing."
+                },
+                {
+                  "type": "p",
+                  "text": "That is box surfing in miniature. I didn't plan it, and the score never told me. I only saw it because I printed the moves."
+                },
+                {
+                  "type": "h",
+                  "text": "Then it built a wall"
+                },
+                {
+                  "type": "p",
+                  "text": "Dancing has a weakness. The players still make a random move 5% of the time, so that they keep exploring. One bad step while dancing and you are caught. Behind a wall, a random step costs nothing."
+                },
+                {
+                  "type": "p",
+                  "text": "So the wall is slightly better, and slowly the numbers find it. I ran it four times with different random seeds. In one run the hider was walling itself in by 4,000 games. In another it took until somewhere between 30,000 and 60,000. By 60,000, all four did it in 99 or 100% of test games, or very close to that."
+                },
+                {
+                  "type": "p",
+                  "text": "In the run you will see if you use the code as it is, the hider pushes the box right through the door and jams the corridor on the seeker's side. I had pictured it plugging the door itself. It works just as well."
+                },
+                {
+                  "type": "h",
+                  "text": "Round 2: the seeker gets hands"
+                },
+                {
+                  "type": "p",
+                  "text": "Now the seeker may push the box too. At first the wall still works, because the seeker has never learned that pushing does anything. It has 240,000 games to find out."
+                },
+                {
+                  "type": "p",
+                  "text": "It does find out. In all four runs the wall is gone by the end, and the hider has gone back to dancing. Look at the numbers as they print, and you will see them flip back and forth on the way there. The two players are taking turns making each other's plan useless."
+                },
+                {
+                  "type": "h",
+                  "text": "Now break it"
+                },
+                {
+                  "type": "p",
+                  "text": "These are small changes with big effects. Guess the result before you run each one."
+                },
+                {
+                  "type": "p",
+                  "text": "Add a second seeker. Dancing should stop working against two. Does the wall appear sooner?"
+                },
+                {
+                  "type": "p",
+                  "text": "Set HEAD_START to 3. Is there still time to build anything?"
+                },
+                {
+                  "type": "p",
+                  "text": "Give the hider minus 0.01 for every push. How small can the price be before it stops building?"
+                },
+                {
+                  "type": "p",
+                  "text": "Set the exploring rate to zero in the last half of training. The wall is only better because random steps are dangerous. What happens when they aren't?"
+                }
+              ]
+            },
+            {
+              "title": "The maths: how a score turns into a habit",
+              "minutes": 4,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "The real agents didn't use a table. They had far too many situations for that: positions, angles and speeds, all changing smoothly. So a neural network took its place, and the learning rule had to change too. The idea underneath is short enough to do by hand."
+                },
+                {
+                  "type": "h",
+                  "text": "Start with one choice"
+                },
+                {
+                  "type": "p",
+                  "text": "Say an agent can grab a box or leave it. Right now it grabs 20% of the time. Behind that 20% is a plain number, z, squeezed into the range 0 to 1:"
+                },
+                {
+                  "type": "code",
+                  "text": "p = 1 / (1 + e^(-z))\nz = -1.386   gives   p = 0.20"
+                },
+                {
+                  "type": "p",
+                  "text": "The agent rolls the dice and grabs. Later, its team wins. We want it to grab a bit more often. How far should we move z?"
+                },
+                {
+                  "type": "p",
+                  "text": "The rule is called the policy gradient. For the action that was taken, it is:"
+                },
+                {
+                  "type": "code",
+                  "text": "z = z + rate * advantage * (1 - p)"
+                },
+                {
+                  "type": "p",
+                  "text": "Take a rate of 0.5 and an advantage of 1. Then z moves by 0.5 * 1 * 0.8 = 0.4, up to -0.986. Put that back through the formula and p is 0.27. The agent now grabs 27% of the time instead of 20%."
+                },
+                {
+                  "type": "p",
+                  "text": "If the team had lost, with an advantage of minus 1, z would have dropped by 0.4 and p would fall to 0.14."
+                },
+                {
+                  "type": "p",
+                  "text": "That is all the learning there is. Nobody tells the agent what the right move was. It is just told: whatever you did, do it a bit more, or a bit less. Then repeat, millions of times."
+                },
+                {
+                  "type": "h",
+                  "text": "Why (1 - p) is there"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at that last part. If p is already 0.99, then (1 - p) is 0.01, and winning changes almost nothing. The agent expected to grab, so doing it teaches it little. If p was 0.01 and the grab led to a win, the push is nearly at full strength. Rare moves that work are big news."
+                },
+                {
+                  "type": "p",
+                  "text": "That is how a strange trick like box surfing can take off. It is very rare at first. But when it happens and works, it gets a strong push."
+                },
+                {
+                  "type": "h",
+                  "text": "Advantage: better than what?"
+                },
+                {
+                  "type": "p",
+                  "text": "If your team wins 90% of its games anyway, a win isn't evidence that grabbing helped. So the reward is compared with what was expected:"
+                },
+                {
+                  "type": "code",
+                  "text": "advantage = what happened - what we expected"
+                },
+                {
+                  "type": "p",
+                  "text": "If you expected 0.8 and got 1, the advantage is just 0.2. If you got minus 1, it is minus 1.8, which is a loud message. A second network has the job of making that prediction."
+                },
+                {
+                  "type": "p",
+                  "text": "While training, that second network was allowed to see everything on the map, even hidden players. It is a coach who can see the whole pitch. The players themselves only act on what they can see. When the authors took the coach's full view away, learning got stuck at the third stage."
+                },
+                {
+                  "type": "h",
+                  "text": "The problem of the late reward"
+                },
+                {
+                  "type": "p",
+                  "text": "A hider drags a box at step 20. The seekers are released at step 96, and rewards only start after that. How does the credit get back to the drag?"
+                },
+                {
+                  "type": "p",
+                  "text": "Each step's value is passed backwards, slightly faded:"
+                },
+                {
+                  "type": "code",
+                  "text": "value now = reward now + 0.97 * value next"
+                },
+                {
+                  "type": "p",
+                  "text": "With 0.97, a reward 16 steps away still counts for 0.97 to the power 16, which is 0.61. After 100 steps it is 0.05. So this fading number decides how far ahead an agent can plan. Make it too small and no fort will ever be built, because by the time the reward arrives, the box is forgotten."
+                },
+                {
+                  "type": "h",
+                  "text": "Don't trust one lucky game"
+                },
+                {
+                  "type": "p",
+                  "text": "There is a danger. One lucky win can push p a long way, and the agent wrecks a habit that was good. The method used here, called PPO, puts a limit on it. It compares the new probability with the old one:"
+                },
+                {
+                  "type": "code",
+                  "text": "ratio = new p / old p\n0.27 / 0.20 = 1.35"
+                },
+                {
+                  "type": "p",
+                  "text": "In a typical setup, once the ratio passes 1.2, moving further earns nothing, so the learning stops there and collects new games. Our step went too far, and PPO would have cut it short at 0.24. Small, safe steps, over and over."
+                },
+                {
+                  "type": "h",
+                  "text": "Why it needs two teams"
+                },
+                {
+                  "type": "p",
+                  "text": "Everything so far would work with one team, and it would stop at the first good trick. Once forts win every game, the hiders' advantage is about zero. What happened equals what was expected. There is nothing left to learn."
+                },
+                {
+                  "type": "p",
+                  "text": "Then the seekers find the ramp. Suddenly the hiders expect to win and don't. The advantage turns sharply negative, and learning starts again. The other team is what keeps the maths awake."
+                }
+              ]
+            }
           ]
         },
         {
@@ -952,6 +1327,119 @@
             {
               "type": "try",
               "text": "Hum a ten-second theme for a game you've made and record it. Then write the plan yourself before opening any tool: sections, tempo, three instruments and where the energy peaks. Notice how much is already decided before there is any sound."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: hide a watermark in a sound",
+              "minutes": 4,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Every Lyria track has a mark in it that you can't hear, yet a computer can find it. Google hasn't published everything about how SynthID works for audio. But the basic idea of a hidden mark is simple enough to build in an afternoon, and it feels like a magic trick."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: hidden_watermark.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/hidden_watermark.py"
+                },
+                {
+                  "type": "h",
+                  "text": "What a sound is"
+                },
+                {
+                  "type": "p",
+                  "text": "To a computer, sound is a long list of numbers. Each one says where the speaker cone should be at that instant. Lyria makes 48,000 of them for each second. Ten seconds is 480,000 numbers."
+                },
+                {
+                  "type": "h",
+                  "text": "The mark"
+                },
+                {
+                  "type": "p",
+                  "text": "Take a secret key, say 1234. Use it to start a random number generator, and make a list of plus ones and minus ones, as long as the song. Anyone with the key can make the same list again. To anyone else, it is just noise."
+                },
+                {
+                  "type": "p",
+                  "text": "Now add it to the song, very quietly:"
+                },
+                {
+                  "type": "code",
+                  "text": "marked = song + 0.002 * pattern"
+                },
+                {
+                  "type": "p",
+                  "text": "In my test this is 40 decibels quieter than the music. The numbers in the song shift by about 1%. In a real song, it is hard to notice."
+                },
+                {
+                  "type": "h",
+                  "text": "Finding it again"
+                },
+                {
+                  "type": "p",
+                  "text": "Here is the trick. Multiply the marked song by the pattern, number by number, and add everything up."
+                },
+                {
+                  "type": "p",
+                  "text": "The music has nothing to do with the pattern. Sometimes they agree, sometimes they don't, and over thousands of numbers it mostly cancels out. But where the pattern meets itself, plus times plus is plus, and minus times minus is also plus. Every single one adds up in the same direction."
+                },
+                {
+                  "type": "p",
+                  "text": "So for n numbers, the mark grows like n, while the music's random leftovers only grow like the square root of n. Give it enough time and the mark always wins, however quiet it is."
+                },
+                {
+                  "type": "h",
+                  "text": "Does it work?"
+                },
+                {
+                  "type": "p",
+                  "text": "The code divides the total by the size you would expect from pure luck. So a score near 0 means \"nothing here\", and anything above about 5 would almost never happen by chance. This is what I got:"
+                },
+                {
+                  "type": "code",
+                  "text": "clean song, right key      -0.5\nmarked song, right key      6.3\nmarked song, wrong key      0.8\nafter adding noise          6.1"
+                },
+                {
+                  "type": "p",
+                  "text": "The mark is there, only the right key finds it, and adding noise ten times louder than the mark barely hurts it."
+                },
+                {
+                  "type": "p",
+                  "text": "Length matters, just as the maths says. With 1 second of sound, the score is 3.0, which isn't enough to be sure. With 3 seconds it is 4.5, and with 10 seconds it is 6.3."
+                },
+                {
+                  "type": "h",
+                  "text": "Now kill it"
+                },
+                {
+                  "type": "p",
+                  "text": "I removed one sample from the start. That is one forty-eight-thousandth of a second, and no human could tell. The score fell from 6.1 to minus 0.5. The mark had vanished."
+                },
+                {
+                  "type": "p",
+                  "text": "Why? Because every number has moved along by one place. The song's 500th number now meets the pattern's 499th, and nothing lines up any more. The mark is still in the sound. The detector is just looking in the wrong place."
+                },
+                {
+                  "type": "p",
+                  "text": "This is the real engineering problem. Hiding a mark is easy. Hiding one that survives trimming, speeding up, MP3 compression and being recorded off a speaker is hard. That is what companies spend their time on."
+                },
+                {
+                  "type": "h",
+                  "text": "Fix it yourself"
+                },
+                {
+                  "type": "p",
+                  "text": "Try the patterns at many different shifts and keep the best score. It works, but it is slow if you do it one by one. A tool called the fast Fourier transform can test every shift at once, in about the time it takes to blink. Search for \"cross-correlation with FFT\". It is about four lines in numpy."
+                },
+                {
+                  "type": "p",
+                  "text": "Careful, though: if you test 1,000 shifts, luck gets 1,000 chances. A score of 3 that meant something before now means nothing. How high should your new limit be?"
+                },
+                {
+                  "type": "p",
+                  "text": "Then attack your own version. Play it 1% faster. Save it as an MP3 and load it again. Each time it breaks, you will understand why the real ones are complicated."
+                }
+              ]
             }
           ]
         },
@@ -1128,6 +1616,98 @@
             {
               "type": "try",
               "text": "Take a small platformer project and delete the jump. Give the player one other verb instead: throw, swap, shrink or explode. Build a single room with it, and don't write any instructions. Hand it to a friend and say nothing."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: a bomb that always feels fair",
+              "minutes": 4,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Here is a bomb you can put into a 2D Unity project, with the reasons behind each choice. I haven't run it in Unity, so expect to fix a small thing or two."
+                },
+                {
+                  "type": "code",
+                  "text": "using UnityEngine;\n\npublic class Bomb : MonoBehaviour\n{\n    public float reach = 1.5f;\n    public float jumpHeight = 3f;\n    public float sideSpeed = 8f;\n\n    public void Explode()\n    {\n        Vector2 here = transform.position;\n        foreach (var hit in Physics2D.OverlapCircleAll(here, reach))\n        {\n            var body = hit.attachedRigidbody;\n            if (body == null) continue;\n\n            Vector2 gap = body.position - here;\n            float g = -Physics2D.gravity.y * body.gravityScale;\n\n            if (gap.y >= Mathf.Abs(gap.x))\n                body.linearVelocity =\n                    new Vector2(0, Mathf.Sqrt(2 * g * jumpHeight));\n            else\n                body.linearVelocity =\n                    new Vector2(Mathf.Sign(gap.x) * sideSpeed, 2f);\n        }\n        Destroy(gameObject);\n    }\n}"
+                },
+                {
+                  "type": "p",
+                  "text": "In versions before Unity 6, linearVelocity is just called velocity."
+                },
+                {
+                  "type": "h",
+                  "text": "Design in squares, not in forces"
+                },
+                {
+                  "type": "p",
+                  "text": "The usual way is to type in a force, test it, change it, and test again. Skip that. As a level designer you think \"this bomb should lift me exactly 3 squares\". So make 3 the setting, and let the code work out the speed."
+                },
+                {
+                  "type": "p",
+                  "text": "The maths is one line from school. Going up, gravity eats your speed until it reaches zero at the top:"
+                },
+                {
+                  "type": "code",
+                  "text": "speed * speed = 2 * gravity * height"
+                },
+                {
+                  "type": "p",
+                  "text": "With gravity at 20 and a height of 3, the speed is the square root of 120, about 10.95. You will be in the air for 0.55 seconds on the way up. If you change gravity later because the game feels floaty, every bomb still lifts you exactly 3 squares, and none of your levels break."
+                },
+                {
+                  "type": "h",
+                  "text": "Two bombs: the interesting part"
+                },
+                {
+                  "type": "p",
+                  "text": "Later in the game you get a second bomb. What happens when both go off under you at once? It depends on one word in your code."
+                },
+                {
+                  "type": "p",
+                  "text": "If you add the speeds, you get 21.9. Height goes with the square of speed, so double the speed is four times the height. Your two bombs lift you 12 squares, not 6. Players will find that in an hour, and it will skip half your levels."
+                },
+                {
+                  "type": "p",
+                  "text": "If you set the speed, two bombs at once do exactly the same as one: 3 squares. The second is wasted."
+                },
+                {
+                  "type": "p",
+                  "text": "So with setting, timing becomes the skill. Set off the second bomb at the very top of the first jump, when your speed is zero, and you get 3 plus 3 squares. Set it off too early and you throw away the climb you had left. One bomb is a jump. Two bombs are a rhythm. You didn't add a feature to get that. It came out of the maths."
+                },
+                {
+                  "type": "h",
+                  "text": "Three things that make it feel good"
+                },
+                {
+                  "type": "p",
+                  "text": "Freeze the game for about 0.05 seconds when the bomb goes off. The brain reads that tiny stop as weight."
+                },
+                {
+                  "type": "p",
+                  "text": "Let the player detonate slightly too early or late and still count it. If they press the button up to 0.1 seconds after leaving the ledge, pretend they were still on it. Nobody will notice, and everybody will feel more skilled than they are."
+                },
+                {
+                  "type": "p",
+                  "text": "Never let the camera hide the landing. A puzzle where you can't see the result isn't hard, it is just unfair."
+                },
+                {
+                  "type": "h",
+                  "text": "Teach without words"
+                },
+                {
+                  "type": "p",
+                  "text": "Now design three rooms. In the first, the only exit is up, and there is nothing to do except place a bomb and set it off. The player can't fail to learn it."
+                },
+                {
+                  "type": "p",
+                  "text": "In the second, put a gap with a wall next to where the player lands, so that a bomb placed carelessly pushes them sideways. They will discover the second use by accident, and think they were clever."
+                },
+                {
+                  "type": "p",
+                  "text": "In the third, make both needed. If players get stuck here, don't add a hint. Go back and fix room two. When a room without text doesn't teach, the room is what is wrong."
+                }
+              ]
             }
           ]
         },
@@ -1493,6 +2073,123 @@
             {
               "type": "try",
               "text": "Write a tiny evolver in Python. Start with 50 random strings, score each by how many letters match a target sentence, keep the best, mix and mutate. It takes about 30 lines. Then set the mutation rate to zero, and then very high, and see how each one fails."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: evolve a chip, then move it",
+              "minutes": 4,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "You can repeat the strangest part of Thompson's story on your laptop. We will evolve a design that works perfectly on one chip, then watch it fail on another chip that is supposed to be identical."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: evolve_a_chip.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/evolve_a_chip.py"
+                },
+                {
+                  "type": "h",
+                  "text": "The fake chip"
+                },
+                {
+                  "type": "p",
+                  "text": "Our chip has 100 cells. Each is meant to give exactly 1.0 when it is switched on. But real parts are never exact, so each cell secretly gives a bit more or less, usually within about 15%. Nobody tells us the real values. No two chips are the same."
+                },
+                {
+                  "type": "p",
+                  "text": "The job: choose which cells to switch on so that the total is exactly 40."
+                },
+                {
+                  "type": "h",
+                  "text": "What an engineer would do"
+                },
+                {
+                  "type": "p",
+                  "text": "Read the datasheet, see \"1.0 per cell\", and switch on 40 cells. On this chip, that misses the target by 1.93. It isn't great, but it will be roughly as good on any chip, because it relies only on what is promised."
+                },
+                {
+                  "type": "h",
+                  "text": "What evolution does"
+                },
+                {
+                  "type": "p",
+                  "text": "Start with 50 random designs. Each is a row of 100 ones and zeros. Then repeat:"
+                },
+                {
+                  "type": "p",
+                  "text": "Test all 50 and sort them. Keep the best 15 as parents. Make each child by cutting two parents at a random spot and joining the pieces. Flip a few random switches, 2.7 on average, which is the same rate Thompson used. The best design always survives unchanged."
+                },
+                {
+                  "type": "p",
+                  "text": "That is about ten lines of code, and none of them knows anything about cells. Here is how far off the best design was:"
+                },
+                {
+                  "type": "code",
+                  "text": "generation   0:  0.357451\ngeneration  10:  0.004867\ngeneration 100:  0.000076\ngeneration 999:  0.000031"
+                },
+                {
+                  "type": "p",
+                  "text": "After ten generations it beats the engineer by hundreds of times. By the end, it is over 60,000 times closer."
+                },
+                {
+                  "type": "p",
+                  "text": "How can it be so exact with such sloppy parts? Because the parts are sloppy. If every cell gave exactly 1.0, you could only make whole numbers. The hidden errors are what let it land so precisely. It has turned the faults into a tool."
+                },
+                {
+                  "type": "h",
+                  "text": "Now move it"
+                },
+                {
+                  "type": "p",
+                  "text": "Take that brilliant design and load it onto a second chip, made in the same way:"
+                },
+                {
+                  "type": "code",
+                  "text": "off by 1.270962"
+                },
+                {
+                  "type": "p",
+                  "text": "All of the magic has gone. It is about 40,000 times worse than it was at home. Thompson's circuit lost only a little when he moved it, because his two corners were on the same piece of silicon. Ours are complete strangers."
+                },
+                {
+                  "type": "p",
+                  "text": "But let the population evolve again on the new chip. It is off by 0.002 after ten generations and by 0.0003 after a hundred. Starting from a design that used to work is a good head start. In machine learning, this is called fine-tuning."
+                },
+                {
+                  "type": "h",
+                  "text": "Make it strong instead of perfect"
+                },
+                {
+                  "type": "p",
+                  "text": "What if you want a design that works on any chip? Change the test. Build five chips, and score each design by its worst result across all five."
+                },
+                {
+                  "type": "p",
+                  "text": "Try it. You will find that it never gets close to 0.00003 again. But put that design on a sixth chip it has never seen, and compare it with the perfect one. You have swapped a brilliant specialist for something reliable."
+                },
+                {
+                  "type": "p",
+                  "text": "This is one of the most useful ideas in the whole field. People who train robots in simulation do it on purpose: they change the friction, the weights and the lighting at random, so that the robot can't rely on the quirks of one simulator. It is called domain randomisation."
+                },
+                {
+                  "type": "h",
+                  "text": "Questions to chase"
+                },
+                {
+                  "type": "p",
+                  "text": "Set the quirks to zero, by changing 0.15 to 0. How good does evolution get now?"
+                },
+                {
+                  "type": "p",
+                  "text": "Set the mutation rate to zero. Watch how quickly all 50 designs become copies of each other, and then stay stuck."
+                },
+                {
+                  "type": "p",
+                  "text": "Does the final design switch on about 40 cells? Print it and count. Then ask yourself whether you could explain to someone why it works."
+                }
+              ]
             }
           ]
         },
@@ -1926,6 +2623,178 @@
             {
               "type": "try",
               "text": "Build it in Python with numpy. Use x.view(np.int32) on a float32 array to misread the bits, shift with >> 1, subtract from 0x5f3759df and view the result as float32. Plot the error for x from 1 to 16, before and after one Newton step. Then change the magic number a little and watch the error curve tilt."
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: work out 0x5f3759df yourself",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "In the article I told you the constant is \"one and a half times 127, with a small correction\". Here is the full working. You need a pen and one fact about logarithms: the log of a product is the sum of the logs."
+                },
+                {
+                  "type": "h",
+                  "text": "Step 1: write the number as two parts"
+                },
+                {
+                  "type": "p",
+                  "text": "Any positive number x can be written as a power of 2 times something between 1 and 2:"
+                },
+                {
+                  "type": "code",
+                  "text": "x = 2^e * (1 + m)      with m from 0 up to 1"
+                },
+                {
+                  "type": "p",
+                  "text": "For 0.15625, e is -3 and m is 0.25. The computer stores e plus 127, and then m as a fraction out of 2^23. So if you read all the bits as one whole number, I, you get:"
+                },
+                {
+                  "type": "code",
+                  "text": "I = 2^23 * (e + 127 + m)"
+                },
+                {
+                  "type": "p",
+                  "text": "Check it with 1.0. There, e is 0 and m is 0, so I is 2^23 times 127, which is 1,065,353,216. That matches the table in the article."
+                },
+                {
+                  "type": "h",
+                  "text": "Step 2: take the log"
+                },
+                {
+                  "type": "p",
+                  "text": "Use base 2, since everything here is made of twos:"
+                },
+                {
+                  "type": "code",
+                  "text": "log2(x) = e + log2(1 + m)"
+                },
+                {
+                  "type": "p",
+                  "text": "Now compare the two lines. I contains e plus m. The log contains e plus log2(1 + m). They would be the same if log2(1 + m) were equal to m."
+                },
+                {
+                  "type": "p",
+                  "text": "It nearly is. At m = 0 both are 0. At m = 1 both are 1. In between, the log is a little higher. The gap is largest at m = 0.44, where it is 0.086."
+                },
+                {
+                  "type": "p",
+                  "text": "So we add a small correction, called sigma, to share out the error:"
+                },
+                {
+                  "type": "code",
+                  "text": "log2(1 + m) = m + sigma      (roughly)"
+                },
+                {
+                  "type": "p",
+                  "text": "Put that in, and you can turn the bits straight into a logarithm:"
+                },
+                {
+                  "type": "code",
+                  "text": "log2(x) = I / 2^23 - 127 + sigma"
+                },
+                {
+                  "type": "h",
+                  "text": "Step 3: do the easy sum in log world"
+                },
+                {
+                  "type": "p",
+                  "text": "We want y = 1 / sqrt(x). In logs, that is:"
+                },
+                {
+                  "type": "code",
+                  "text": "log2(y) = -1/2 * log2(x)"
+                },
+                {
+                  "type": "p",
+                  "text": "Replace both logs with the line from step 2. Call the bits of the answer J:"
+                },
+                {
+                  "type": "code",
+                  "text": "J / 2^23 - 127 + sigma\n    = -1/2 * (I / 2^23 - 127 + sigma)"
+                },
+                {
+                  "type": "p",
+                  "text": "Now solve for J. Multiply everything by 2^23 and move the constants to one side:"
+                },
+                {
+                  "type": "code",
+                  "text": "J = 3/2 * 2^23 * (127 - sigma) - I / 2"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at that. It is a constant, minus the bits of x shifted right by one. That is the famous line, exactly:"
+                },
+                {
+                  "type": "code",
+                  "text": "i = 0x5f3759df - (i >> 1)"
+                },
+                {
+                  "type": "h",
+                  "text": "Step 4: put the number in"
+                },
+                {
+                  "type": "p",
+                  "text": "With sigma at 0.0450466, the constant is 1.5 times 8,388,608 times 126.9549534. That is 1,597,463,007. In hexadecimal, 0x5f3759df. You have just worked out the most famous magic number in games."
+                },
+                {
+                  "type": "p",
+                  "text": "With no correction at all, you would get 0x5f400000. It still works. But the worst error of the first guess is 8.9% instead of 3.4%, and after the Newton step it is 1.2% instead of 0.18%. That tiny sigma makes the result about seven times better."
+                },
+                {
+                  "type": "h",
+                  "text": "Step 5: where Newton's line comes from"
+                },
+                {
+                  "type": "p",
+                  "text": "We have a guess, y. We want 1 / y^2 to equal x. So write down something that is zero when we are right:"
+                },
+                {
+                  "type": "code",
+                  "text": "f(y) = 1 / y^2 - x"
+                },
+                {
+                  "type": "p",
+                  "text": "Newton's method says: go to where the slope says zero should be. That is y - f(y) / f'(y). The slope here is -2 / y^3. Put it in and tidy up:"
+                },
+                {
+                  "type": "code",
+                  "text": "y_new = y + (y^3 / 2) * (1 / y^2 - x)\n      = y * (3/2 - x * y * y / 2)"
+                },
+                {
+                  "type": "p",
+                  "text": "That is the second famous line. The division has cancelled out by itself, which is lucky, since avoiding division was the whole point."
+                },
+                {
+                  "type": "p",
+                  "text": "Why is one step so strong? Say your guess is off by a small fraction, d. After one step, the error is about 1.5 times d squared. Start at 3.4%, so 0.034. Square it and multiply by 1.5, and you get 0.0017, or 0.17%. Do it again and you get about 0.0004%. Each step doubles the number of correct digits."
+                },
+                {
+                  "type": "h",
+                  "text": "Is it the best number?"
+                },
+                {
+                  "type": "p",
+                  "text": "Not quite. In 2003 the mathematician Chris Lomont searched for a better one and found 0x5f375a86. I checked them both. After one Newton step, the worst error is 0.17522% with the Quake number and 0.17512% with his. After all that work, the improvement is one part in about 1,700."
+                },
+                {
+                  "type": "p",
+                  "text": "There is a nice surprise in there. The number that gives the best first guess isn't the one that gives the best final answer. The best starting point is about 0x5f376440, and after the Newton step it is slightly worse than the Quake number. If you only ever look at the first step, you pick the wrong winner."
+                },
+                {
+                  "type": "h",
+                  "text": "Your turn"
+                },
+                {
+                  "type": "p",
+                  "text": "The same steps work for other powers. Try the cube root, x to the power 1/3. In log world, that is one third of the log. Solve for J the same way and find your own constant. You will need a division by 3 instead of a shift, and your own Newton step."
+                },
+                {
+                  "type": "p",
+                  "text": "Then test it over x from 1 to 8. If your first guess is within a few percent, you got it right."
+                }
+              ]
             }
           ]
         }

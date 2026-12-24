@@ -3,7 +3,8 @@
 Articles for the Daily Knowledge Android app.
 
 - `feed.json`: the cards and articles, newest day first. A daily task adds six each morning and keeps the last 30 days.
-- `inbox.json`: topic requests and ratings, written by the app and read by the daily task.
+- `inbox.json`: topic requests, ratings and which deeper sections were opened. Written by the app, read by the daily task.
+- `code/`: small programs that the articles link to. Each one has been run.
 - `status.json`: when the daily task last ran and what it did.
 - `check_feed.py`: run `python3 check_feed.py` before every commit. It stops a broken feed from being published.
 
@@ -20,7 +21,8 @@ Articles for the Daily Knowledge Android app.
 | `request` | If the article answers a request, that request copied exactly. Otherwise empty. |
 | `art` | Name of a built-in drawing. Used only when `drawing` is empty. |
 | `drawing` | The card's picture, as a list of shapes (below) |
-| `body` | Blocks: `p` text, `h` heading, `code`, `check` (needs `answer`), `try` |
+| `body` | The short version, as blocks: `p` text, `h` heading, `code`, `link` (needs `url`), `check` (needs `answer`), `try` |
+| `more` | One or two deeper sections that stay closed until tapped. Each has a `title`, `minutes` and `body`. |
 
 ## A drawing
 
