@@ -2,10 +2,16 @@
   "requests": [],
   "ratings": [
     {
+      "id": "2026-12-24-hideseek",
+      "rating": "More like this",
+      "kind": "ML paper",
+      "title": "Told to play hide and seek. They learned to cheat."
+    },
+    {
       "id": "2026-12-24-llamacpp",
       "rating": "More like this",
-      "kind": "New tech",
-      "title": "A language model on your own laptop"
+      "kind": "",
+      "title": ""
     }
   ]
 }
