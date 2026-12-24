@@ -2,6 +2,12 @@
   "requests": [],
   "ratings": [
     {
+      "id": "2026-12-24-evolved",
+      "rating": "More like this",
+      "kind": "Wildcard",
+      "title": "The chip that evolved, and why nobody understood it"
+    },
+    {
       "id": "2026-12-24-hideseek",
       "rating": "More like this",
       "kind": "ML paper",
