@@ -22,6 +22,11 @@
   ],
   "opened": [
     {
+      "id": "2026-12-24-evolved",
+      "title": "The chip that evolved, and why nobody understood it",
+      "section": "Build it yourself: evolve a chip, then move it"
+    },
+    {
       "id": "2026-12-24-hideseek",
       "title": "Told to play hide and seek. They learned to cheat.",
       "section": "Build it yourself: a hider that invents walls"
