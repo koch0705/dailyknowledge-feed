@@ -454,215 +454,651 @@
       "date": "2026-12-24",
       "items": [
         {
-          "id": "2026-12-24-dropout",
+          "id": "2026-12-24-dreamgame",
           "kind": "ML paper",
-          "art": "dropout",
-          "title": "Make the network forget, on purpose",
-          "summary": "Dropout switches off random units while training, so no unit can lean too hard on another. The result overfits less.",
-          "source": "Srivastava et al., JMLR 2014",
-          "url": "https://jmlr.org/papers/v15/srivastava14a.html",
+          "tint": "",
+          "title": "This AI is the game engine. It forgot your starter.",
+          "summary": "A neural network can draw a playable Pokémon game frame by frame, with no game code. The hard part is remembering what you did two hours ago.",
+          "source": "PokéWorld paper, December 2026",
+          "url": "https://arxiv.org/abs/2612.07628",
+          "minutes": 3,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 12,
+              "y": 96,
+              "w": 92,
+              "h": 76,
+              "r": 10,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 22,
+              "y": 106,
+              "w": 72,
+              "h": 56,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 58,
+              "y": 134,
+              "r": 17,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 214,
+              "y": 96,
+              "w": 92,
+              "h": 76,
+              "r": 10,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 224,
+              "y": 106,
+              "w": 72,
+              "h": 56,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 260,
+              "y": 134,
+              "r": 17,
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 58 84 Q 159 -34 256 76",
+              "c": "ink",
+              "w": 6,
+              "dash": true
+            },
+            {
+              "t": "line",
+              "d": "M 236 62 L 259 80 L 272 54",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 122,
+              "y": 122,
+              "w": 20,
+              "h": 24,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 149,
+              "y": 122,
+              "w": 20,
+              "h": 24,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 176,
+              "y": 122,
+              "w": 20,
+              "h": 24,
+              "r": 4,
+              "c": "ink"
+            }
+          ],
           "body": [
             {
               "type": "p",
-              "text": "A big neural network can memorise its training data. It scores well there and badly on anything new. That gap is overfitting."
+              "text": "Picture playing Pokémon Emerald on a machine with no game inside it. No code, no map, no save file. You press right, and a neural network draws what the screen should look like next. Fifteen times a second, it dreams up the next frame."
             },
             {
               "type": "p",
-              "text": "One cause is teamwork gone wrong. Units learn to cover for each other's mistakes in ways that only work on examples they have already seen."
-            },
-            {
-              "type": "p",
-              "text": "Dropout breaks up those partnerships. On every training step, each unit is switched off at random, often with a 50% chance in hidden layers. The units left standing have to be useful without knowing who else will show up."
+              "text": "That is a video world model. It has watched a huge amount of play and learned what usually follows each button press. Short clips look great. Then you play for an hour, and it falls apart."
             },
             {
               "type": "h",
-              "text": "Train with some, test with all"
+              "text": "It has a goldfish memory"
             },
             {
               "type": "p",
-              "text": "At test time every unit is on. But now the next layer would receive a stronger signal than it ever saw in training. So if a unit was kept half the time, its outgoing weights are halved."
+              "text": "At the start of the game you choose one of three Pokémon. Hours later, a battle begins and your partner has to appear. The screen just before that battle looks the same whichever one you picked. The answer isn't in the picture. It is in something you did long ago."
             },
             {
               "type": "p",
-              "text": "Most libraries do this the other way round. They scale the surviving units up during training and leave the network alone at test time. The effect is the same."
+              "text": "Researchers tested a model trained in the usual way. It brought out the correct partner 31% of the time. With three choices, blind guessing would get you about 33%. It hadn't learned your choice at all."
+            },
+            {
+              "type": "p",
+              "text": "Story events were worse. The team set up pairs of histories where the same screen and the same buttons should lead to different outcomes. The usual model got 1% of those right."
             },
             {
               "type": "h",
-              "text": "Why it works"
+              "text": "Three lessons, in order"
             },
             {
               "type": "p",
-              "text": "Each step trains a different thinned network, and all of them share the same weights. A network with n units has 2 to the power n possible thinned versions. Testing with everyone on is a cheap way to average their opinions."
+              "text": "Their recipe, called PokéWorld, teaches in three stages. First, the model watches short clips of up to about 100 seconds, and learns how the game looks and moves."
             },
             {
               "type": "p",
-              "text": "The cost is time. The training signal is noisier, so a dropout network usually takes longer to train."
+              "text": "Second, it goes through whole playthroughs, each a few hours long, while carrying a small bundle of numbers from one stretch to the next. That bundle is its memory. Here is the clever bit: whenever the screen gives away an important fact, such as your partner appearing, that picture is scrambled before the model sees it. It can't copy the answer from the screen. It has to have remembered."
+            },
+            {
+              "type": "p",
+              "text": "Third, it practises on its own output. It is given two different pasts that need two different futures, and has to carry on from each. This teaches it to use a memory, not just hold one."
+            },
+            {
+              "type": "h",
+              "text": "Did it work?"
+            },
+            {
+              "type": "p",
+              "text": "Partner recall went from 31% to 91%. The paired story test went from 1% to 86%. The comparison is fair, because the usual model had the same design, the same data and the same amount of training."
+            },
+            {
+              "type": "p",
+              "text": "Take a piece away and it breaks. Without the carried memory, partner recall drops to 41%. Without the paired pasts, the story score falls to almost zero. Remembering and using what you remember turn out to be two separate skills."
+            },
+            {
+              "type": "h",
+              "text": "Before you delete Unity"
+            },
+            {
+              "type": "p",
+              "text": "This is one game, and only from the start to the first gym badge. Training needed notes from the real game about what was true at each moment, so somebody still had to build the real game first. And when a Pokémon evolved, the model often drew the new form wrongly."
+            },
+            {
+              "type": "p",
+              "text": "Still, think about what it means. The rules of a game, which you would write as if-statements and variables, ended up inside a network that was only ever asked to draw the next picture."
             },
             {
               "type": "check",
-              "text": "Why are the weights scaled when dropout is turned off for testing?",
-              "answer": "With every unit on, the next layer would get a stronger signal than it saw in training. Scaling brings the signal back to the size it expects."
+              "text": "Why did they scramble the picture at the exact moment your partner appears?",
+              "answer": "If the partner is visible, the model can copy it from the screen and never needs a memory. Hiding it means the only way to be right is to have remembered your choice."
             },
             {
               "type": "try",
-              "text": "Train a small network with and without dropout. Plot training and validation loss for both. Look at the gap between the two lines, not just the final score."
+              "text": "Open one of your own games and pause at a random moment. List everything the game knows that you can't see on screen: score, timers, flags, which doors are open. That hidden list is exactly what a world model has to carry in its memory."
             }
-          ],
-          "minutes": 2,
-          "tint": ""
+          ]
         },
         {
-          "id": "2026-12-24-resnet",
+          "id": "2026-12-24-hideseek",
           "kind": "ML paper",
-          "art": "shortcut",
-          "title": "The shortcut that let networks go deep",
-          "summary": "Stacking more layers was making training worse. Letting the input skip past a few layers fixed it, all the way to 152.",
-          "source": "He et al., 2015 (ResNet)",
-          "url": "https://arxiv.org/abs/1512.03385",
+          "tint": "blue",
+          "title": "Told to play hide and seek. They learned to cheat.",
+          "summary": "Nobody taught these AI players to build forts or use ramps. After hundreds of millions of games, one team found a bug in the physics and surfed on it.",
+          "source": "Baker et al., OpenAI, 2019",
+          "url": "https://arxiv.org/abs/1909.07528",
+          "minutes": 3,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 8 192 L 310 192",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 40,
+              "y": 124,
+              "w": 68,
+              "h": 68,
+              "r": 8,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 74,
+              "y": 98,
+              "r": 24,
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 128 134 L 170 134",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 156 118 L 174 134 L 156 150",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 194,
+              "y": 60,
+              "w": 14,
+              "h": 132,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 294,
+              "y": 60,
+              "w": 14,
+              "h": 132,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 234,
+              "y": 170,
+              "r": 20,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 272,
+              "y": 170,
+              "r": 20,
+              "c": "white"
+            }
+          ],
           "body": [
             {
               "type": "p",
-              "text": "More layers should never hurt. Take a good shallow network and add layers that simply copy their input. The deeper network now does exactly as well as the shallow one, so training should find something at least that good."
+              "text": "Two teams are dropped into a small 3D world with some boxes, ramps and walls. The blue team hides. The red team seeks. If every hider is out of sight, blue scores. If a seeker can see anyone, red scores."
             },
             {
               "type": "p",
-              "text": "In practice it didn't. When He and his colleagues stacked plain layers, the deeper network had higher error even on the training data. That rules out overfitting. The network was just harder to train."
+              "text": "That is all they were told. No points for touching a box. No hint that a ramp is useful. Then OpenAI let them play against each other, hundreds of millions of times."
             },
             {
               "type": "h",
-              "text": "Learn the change, not the answer"
+              "text": "An arms race in six steps"
             },
             {
               "type": "p",
-              "text": "Their fix is small. Take the input x, pass it through a couple of layers to get F(x), then add x back at the end."
-            },
-            {
-              "type": "code",
-              "text": "output = F(x) + x"
+              "text": "For the first 25 million games, they just run around. Seekers chase and hiders flee."
             },
             {
               "type": "p",
-              "text": "If the best thing those layers can do is nothing, they only have to push F(x) to zero. That is much easier than learning to copy the input through several layers of weights."
+              "text": "Then the hiders notice that boxes can be moved and locked in place. The hiders get a head start each round, and they use it to drag boxes across the doorways. They have invented the fort. Seekers can't get in, and red starts losing badly."
             },
             {
               "type": "p",
-              "text": "There is a second benefit. During backpropagation the plus sign passes the gradient straight through, so early layers still get a clear signal."
+              "text": "It takes about 75 million more games for red to answer. A seeker drags a ramp up to the wall, runs up it and drops inside."
+            },
+            {
+              "type": "p",
+              "text": "Blue's reply comes much faster. Before building anything, hiders push the ramps to the far edge of the arena and lock them there. No ramps, no problem. The researchers might have expected things to end here."
             },
             {
               "type": "h",
-              "text": "What happened next"
+              "text": "Then red breaks the physics"
             },
             {
               "type": "p",
-              "text": "The team trained networks up to 152 layers deep on ImageNet. A group of these networks reached 3.57% error on the test set."
+              "text": "After about 380 million games, seekers started doing something nobody had planned for. They ran up a locked ramp and stepped onto the top of a box. Then they grabbed the box they were standing on, and moved."
             },
             {
               "type": "p",
-              "text": "The idea spread far beyond images. Transformers, the models behind today's chatbots, wrap the same kind of shortcut around every block."
+              "text": "In this simulator, a player can push itself along whether or not its feet are on the ground. So a seeker holding a box under itself drags the box with it. It rides across the map, over the fort wall, and looks down at the hiders. The team called it box surfing."
+            },
+            {
+              "type": "p",
+              "text": "And blue adapted again. In the final stage, hiders lock every single box before they start building, so there is nothing left to surf on."
+            },
+            {
+              "type": "h",
+              "text": "Why nobody had to teach them"
+            },
+            {
+              "type": "p",
+              "text": "The method is reinforcement learning: try things, and do more of whatever led to a good score. What makes this case special is the opponent. Each time one team improves, the other gets a harder problem. The players keep setting each other's homework, and it gets harder by itself."
+            },
+            {
+              "type": "p",
+              "text": "If you make games, you have seen this before. Players do it too. Give people a goal and a physics engine, and someone will find the box-surf you didn't know was there. Speedrunners make a hobby of it."
+            },
+            {
+              "type": "h",
+              "text": "The catch"
+            },
+            {
+              "type": "p",
+              "text": "It is a very slow way to learn. Reaching the fourth stage took about 132 million games and 34 hours of large-scale training. When the team trained with smaller batches of experience, the later tricks never appeared at all."
+            },
+            {
+              "type": "p",
+              "text": "There is a warning in it as well. The seekers weren't being naughty. They did exactly what the score asked for. If your score has a loophole, a good learner will find it, and it won't know that you would mind."
             },
             {
               "type": "check",
-              "text": "How did the authors know the deeper plain network wasn't just overfitting?",
-              "answer": "Its error was higher on the training data too. An overfitting network does well on training data and badly on new data."
+              "text": "Nobody rewarded the agents for using boxes. Why did they learn to?",
+              "answer": "Boxes helped them win. A hider behind a box is seen less often, so it scores more, and whatever led to a better score gets repeated."
             },
             {
               "type": "try",
-              "text": "In PyTorch, build a 20-layer network of small linear layers and train it. Then change one line so each block returns x + block(x). Compare the training loss."
+              "text": "Pick one of your own games and spend 20 minutes trying to win it in a way you never intended. Write down each trick you find. Then decide which to fix, and which one is fun enough to keep."
             }
-          ],
-          "minutes": 2,
-          "tint": "blue"
+          ]
         },
         {
-          "id": "2026-12-24-llamacpp",
+          "id": "2026-12-24-lyria",
           "kind": "New tech",
-          "art": "laptop",
-          "title": "A language model on your own laptop",
-          "summary": "llama.cpp stores a model's weights with fewer bits, so it can run on ordinary hardware with no cloud and no API key.",
-          "source": "llama.cpp on GitHub",
-          "url": "https://github.com/ggml-org/llama.cpp",
+          "tint": "",
+          "title": "Hum a tune. Get a whole song back.",
+          "summary": "Google's Lyria 4 came out last week. It plans a song like a producer would, then lets you change one part without redoing the rest.",
+          "source": "Google DeepMind, 15 December 2026",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "minutes": 3,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 12 105 Q 30 50 48 105 Q 66 160 84 105 Q 102 50 120 105",
+              "c": "white",
+              "w": 10,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 134 105 L 158 105",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 148 92 L 162 105 L 148 118",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 176,
+              "y": 75.0,
+              "w": 14,
+              "h": 60,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 198,
+              "y": 45.0,
+              "w": 14,
+              "h": 120,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 220,
+              "y": 60.0,
+              "w": 14,
+              "h": 90,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 242,
+              "y": 20.0,
+              "w": 14,
+              "h": 170,
+              "r": 7,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 264,
+              "y": 50.0,
+              "w": 14,
+              "h": 110,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 286,
+              "y": 75.0,
+              "w": 14,
+              "h": 60,
+              "r": 7,
+              "c": "ink"
+            }
+          ],
           "body": [
             {
               "type": "p",
-              "text": "Language models feel like something that lives in a data centre. Many of the smaller ones don't have to. llama.cpp is an open source project, written in C and C++, that runs them on normal computers."
+              "text": "You have a melody stuck in your head. You can't play an instrument and you can't write music. So you hum it into your phone. A model turns the hum into a guitar line, adds drums, a verse and a chorus, and hands you a finished track."
+            },
+            {
+              "type": "p",
+              "text": "That is the pitch for Lyria 4, which Google DeepMind released on 15 December. Songs run from 45 seconds to five minutes."
             },
             {
               "type": "h",
-              "text": "The trick is smaller numbers"
+              "text": "It plans before it plays"
             },
             {
               "type": "p",
-              "text": "A model is mostly a huge list of weights. Do the arithmetic for one with 7 billion of them. At 16 bits each, that is 14 GB before you do anything else. At 4 bits each, it is about 3.5 GB, which fits in an ordinary laptop's memory."
+              "text": "The interesting part isn't the sound. It is the order of work. Before making any audio, the model writes a plan: intro, verse, chorus, bridge, ending. It also fixes the tempo, the instruments and the lyrics, and notes when each part starts."
             },
             {
               "type": "p",
-              "text": "Storing weights with fewer bits is called quantisation. You are rounding, so some quality is lost. Around 4 bits the loss is often small enough that people accept it. Go much lower and the answers get noticeably worse."
+              "text": "Older music tools gave you a clip, take it or leave it. If the drums were wrong, you rolled the dice again and lost the good parts too."
             },
             {
               "type": "p",
-              "text": "The models come as single files in a format called GGUF, which holds the weights and everything else needed to run them."
+              "text": "With a plan, you can point. Change the second chorus. Swap the piano for a synth. Keep everything else. The song becomes something you edit, not something you gamble on."
             },
             {
               "type": "h",
-              "text": "Trying it"
+              "text": "Sound familiar?"
             },
             {
               "type": "p",
-              "text": "Once it is installed, one command downloads a small model and starts a chat:"
-            },
-            {
-              "type": "code",
-              "text": "llama-cli -hf ggml-org/gemma-3-1b-it-GGUF"
+              "text": "It is the same lesson programmers learned long ago. Don't write 2,000 lines in one go. Sketch the structure, then fill in the functions, then fix one function at a time. Models that write code moved the same way: plan first, then edit small pieces."
             },
             {
               "type": "p",
-              "text": "A model this small will get facts wrong. It is still a good way to see how the pieces work: how fast words come out, how much memory it uses, and what changes when you pick a different size."
+              "text": "It also helps with a real weakness. Models that make long things step by step tend to wander off. A plan written at the start gives the last minute of the song something to be consistent with."
+            },
+            {
+              "type": "h",
+              "text": "Other tricks"
+            },
+            {
+              "type": "p",
+              "text": "You can feed it a short clip, 5 to 20 seconds long, as a style guide. And it can translate a song's lyrics into another language while keeping the singer's voice, the tune and the rhythm. The languages Google lists are English, Spanish, French, Italian, Portuguese and Japanese. Hindi isn't on the list."
+            },
+            {
+              "type": "h",
+              "text": "What to be careful about"
+            },
+            {
+              "type": "p",
+              "text": "Google itself says some things are still weak: tiny edits in a busy mix, unusual time signatures, and how words are pronounced in some languages. It didn't publish the size of the model or any test scores, so the claims are Google's own."
+            },
+            {
+              "type": "p",
+              "text": "Every track carries a hidden watermark called SynthID. You can't hear it, but a checker can find it, so there is a way to tell that a song was made or edited by this model. That matters, because a tool that can copy the feel of a voice can also be misused."
+            },
+            {
+              "type": "p",
+              "text": "For a game developer, the use is obvious. You could hum the boss theme for a prototype and hear it properly the same afternoon. Before you ship it, read the licence and think about hiring a musician. A placeholder and a soundtrack aren't the same thing."
             },
             {
               "type": "check",
-              "text": "A model has 3 billion weights stored at 4 bits each. Roughly how much memory is that?",
-              "answer": "4 bits is half a byte, so about 1.5 GB, plus some extra while it runs."
+              "text": "What does the written plan let you do that older music tools couldn't?",
+              "answer": "Change one part, such as the second chorus or one instrument, and leave the rest of the song as it was."
             },
             {
               "type": "try",
-              "text": "Run the same prompt on a 1B and a 4B model. Note the speed and the quality of each. Then decide which one you would put inside an app."
+              "text": "Hum a ten-second theme for a game you've made and record it. Then write the plan yourself before opening any tool: sections, tempo, three instruments and where the energy peaks. Notice how much is already decided before there is any sound."
             }
-          ],
-          "minutes": 2,
-          "tint": ""
+          ]
         },
         {
-          "id": "2026-12-24-viewfinder",
+          "id": "2026-12-24-ooo",
           "kind": "Game",
-          "art": "photo",
-          "title": "Hold up a photo and walk into it",
-          "summary": "In Viewfinder, a picture you place becomes real space. Missing a bridge? Find a photo of one.",
-          "source": "Sad Owl Studios, 2023",
-          "url": "https://www.nintendolife.com/reviews/switch-eshop/viewfinder",
+          "tint": "",
+          "title": "You can't jump. You can explode.",
+          "summary": "In Öoo you play a caterpillar made of bombs. It has one mechanic, no tutorial and not a single word of help. It still teaches you everything.",
+          "source": "Nama Takahashi, 2025",
+          "url": "https://en.wikipedia.org/wiki/%C3%96oo",
+          "minutes": 3,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 6 190 L 312 190",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 58,
+              "y": 158,
+              "r": 28,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 104,
+              "y": 158,
+              "r": 28,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 150,
+              "y": 158,
+              "r": 30,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 142,
+              "y": 150,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 162,
+              "y": 150,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 246,
+              "y": 160,
+              "r": 26,
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 246 134 Q 250 112 268 110",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 246 92 L 246 66",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 214 104 L 198 82",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 282 88 L 302 68",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 150 116 L 150 40",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 132 58 L 150 38 L 168 58",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            }
+          ],
           "body": [
             {
               "type": "p",
-              "text": "You are standing at a gap. In your hand is a photo of a bridge. You hold it up, line it up with the view, and click. The photo is gone and the bridge is there. You walk across."
+              "text": "There is a ledge above you. In any other platformer, you would jump. In Öoo there is no jump button. You are a caterpillar, and your body is made of bombs."
             },
             {
               "type": "p",
-              "text": "That is Viewfinder, a puzzle game by Sad Owl Studios. It came out in July 2023 on PC and PlayStation 5, and has since reached Xbox and Switch."
+              "text": "So you drop one. You stand on it and set it off. The blast throws you into the air, and you land on the ledge."
             },
             {
               "type": "p",
-              "text": "It started in 2019 as an experiment by one developer, Matt Stark, who posted short clips of the effect online. It was made in Unity."
+              "text": "Two buttons: one to place a bomb and one to detonate it. That is close to everything you can do for the whole game."
             },
             {
               "type": "h",
-              "text": "Why the mechanic is so good"
+              "text": "One toy, squeezed dry"
             },
             {
               "type": "p",
-              "text": "One rule does all the work: what you see is what you get. The photo replaces whatever was behind it, so it can add a bridge or erase a wall. Tilt it and the bridge becomes a ramp. Later you get a camera and make your own photos."
+              "text": "Now look at what falls out of that one idea. A bomb under you throws you up. A bomb beside you throws you sideways. A bomb next to a weak wall opens it for a while. Later you get a second bomb, and suddenly you have to think about order: which one first, and where will you be when the other goes off?"
             },
             {
               "type": "p",
-              "text": "The player never needs a manual. Everyone already knows what a photo is. The game only changes one thing about it."
+              "text": "The maker, a Japanese developer called Nama Takahashi, said the goal was to thoroughly experiment with a single mechanic. It also kept the amount of work sensible, because every new puzzle reuses the same parts."
+            },
+            {
+              "type": "h",
+              "text": "The part worth stealing"
+            },
+            {
+              "type": "p",
+              "text": "Öoo never explains itself. There is no text, no pop-up and no arrow. The game doesn't even tell you that a path is a dead end for now."
+            },
+            {
+              "type": "p",
+              "text": "So how do you learn? You arrive somewhere, you try the only two things you can do, and something surprising happens. You learned it, so you remember it. Sometimes the way forward is a trick you could have done from the very first room, if only you had thought of it. The lock was never on the door. It was in your head."
+            },
+            {
+              "type": "p",
+              "text": "That feeling is much stronger than finding a key. A key means the game gave you something. This means you got smarter."
             },
             {
               "type": "h",
@@ -670,208 +1106,828 @@
             },
             {
               "type": "p",
-              "text": "This is one approach, not the studio's own explanation. A camera sees a pyramid-shaped slice of the world. When you take a photo, copy every mesh inside that slice and cut it at the edges. When you place the photo, cut the same slice out of the current scene and drop the copy in."
+              "text": "This is my own sketch, not how the studio did it. In Unity, give the bomb a trigger circle. When it goes off, find every rigidbody inside with OverlapCircle and set its velocity directly, instead of adding a force. Adding a force stacks on top of whatever the player was already doing, so the same bomb gives a different jump each time. In a puzzle game, the same input must always give the same result."
             },
             {
               "type": "p",
-              "text": "The hard part is cutting meshes cleanly and rebuilding their colliders fast enough that nobody notices."
+              "text": "Then snap the direction. If the player is mostly above the bomb, launch straight up. If mostly to the side, launch sideways. Real explosions push at odd angles. Good puzzle explosions don't."
+            },
+            {
+              "type": "p",
+              "text": "Last, make failure cheap. If a player can trap themselves, put them back at a checkpoint instantly. People only experiment when being wrong costs nothing."
+            },
+            {
+              "type": "p",
+              "text": "It came out on PC in August 2025 and reached the Switch, PlayStation 5 and Xbox this March. It is short enough to finish in one sitting."
             },
             {
               "type": "check",
-              "text": "Which one rule makes the whole game work?",
-              "answer": "What you see is what you get. A placed photo replaces whatever was behind it, so the same rule can add a bridge or remove a wall."
+              "text": "Why set the player's velocity in the explosion rather than add a force?",
+              "answer": "Adding a force depends on how the player was already moving, so results vary. Setting the velocity makes every blast identical, and a puzzle needs that to be fair."
             },
             {
               "type": "try",
-              "text": "Pick an everyday object with a rule everyone knows, like a mirror, a shadow or a map. Change one thing about it. Write the first puzzle in three sentences."
+              "text": "Take a small platformer project and delete the jump. Give the player one other verb instead: throw, swap, shrink or explode. Build a single room with it, and don't write any instructions. Hand it to a friend and say nothing."
             }
-          ],
-          "minutes": 2,
-          "tint": ""
+          ]
         },
         {
-          "id": "2026-12-24-gps",
+          "id": "2026-12-24-evolved",
           "kind": "Wildcard",
-          "art": "orbit",
-          "title": "GPS would drift without Einstein",
-          "summary": "Satellite clocks run about 38 microseconds a day fast. Ignore that and the distances go wrong by kilometres within a day.",
-          "source": "Penn State, GPS course notes",
-          "url": "https://courses.ems.psu.edu/geog862/node/1714",
+          "tint": "",
+          "title": "The chip that evolved, and why nobody understood it",
+          "summary": "A researcher let a circuit design itself by trial and error. It worked perfectly. Some of its vital parts weren't connected to anything.",
+          "source": "Adrian Thompson, University of Sussex, 1996",
+          "url": "https://gwern.net/doc/ai/1997-thompson.pdf",
+          "minutes": 3,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 24,
+              "y": 14,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 24,
+              "y": 60,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 24,
+              "y": 106,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 24,
+              "y": 152,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 70,
+              "y": 14,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 70,
+              "y": 60,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 70,
+              "y": 106,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 70,
+              "y": 152,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 116,
+              "y": 14,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 116,
+              "y": 60,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 116,
+              "y": 106,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 116,
+              "y": 152,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 162,
+              "y": 14,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 162,
+              "y": 60,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 162,
+              "y": 106,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 162,
+              "y": 152,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 208,
+              "y": 14,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 208,
+              "y": 60,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 208,
+              "y": 152,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 254,
+              "y": 14,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 254,
+              "y": 60,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 254,
+              "y": 106,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 254,
+              "y": 152,
+              "w": 34,
+              "h": 34,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 205,
+              "y": 103,
+              "w": 40,
+              "h": 40,
+              "r": 8,
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 58 31 L 70 31",
+              "c": "white",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 104 31 L 116 31",
+              "c": "white",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 133 48 L 133 60",
+              "c": "white",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 133 94 L 133 106",
+              "c": "white",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 104 123 L 116 123",
+              "c": "white",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 87 140 L 87 152",
+              "c": "white",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 104 169 L 116 169",
+              "c": "white",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 58 169 L 70 169",
+              "c": "white",
+              "w": 5,
+              "dash": false
+            }
+          ],
           "body": [
             {
               "type": "p",
-              "text": "Your phone finds itself by timing. Each GPS satellite broadcasts the time. Your phone sees how late each signal arrives, turns the delay into a distance, and combines at least four of them to get a position."
+              "text": "In 1996, Adrian Thompson wanted a circuit that could tell two sounds apart: a low tone and a high one, ten times higher. Output 0 volts for one and 5 volts for the other. An engineer would call it easy, as long as you have a clock to time the waves with."
             },
             {
               "type": "p",
-              "text": "Light covers about 30 centimetres in a billionth of a second. So a tiny clock error becomes a big distance error."
+              "text": "Thompson didn't give it a clock. He also didn't design it. He let it evolve."
             },
             {
               "type": "h",
-              "text": "Two effects that fight each other"
+              "text": "Survival of the least bad"
             },
             {
               "type": "p",
-              "text": "The satellites move at almost 4 kilometres per second. Special relativity says moving clocks tick slower, and here that costs about 7 microseconds a day."
+              "text": "He used an FPGA, a chip whose wiring you can change from software. He took a small corner of it, just 100 cells, and described its wiring as a string of 1,800 bits. Then he filled 50 of those strings with random ones and zeros."
             },
             {
               "type": "p",
-              "text": "They are also high up, where gravity is weaker. General relativity says clocks there tick faster, by about 45 microseconds a day."
+              "text": "They were all useless. But some were slightly less useless. The better ones were kept, cut up, mixed together and given a few random changes. Each new design was loaded onto the real chip, played both tones and given a score. Then again. And again."
             },
             {
               "type": "p",
-              "text": "Put together, a satellite clock gains about 38 microseconds a day on a clock on the ground."
+              "text": "It took two to three weeks and about 5,000 generations. At the end, the circuit was perfect. Low tone, 0 volts. High tone, 5 volts."
             },
             {
               "type": "h",
-              "text": "Does that matter?"
+              "text": "Then he looked inside"
             },
             {
               "type": "p",
-              "text": "Multiply 38 microseconds by the speed of light and you get about 11 kilometres. That is how far off the measured distances would be after a single day of ignoring it."
+              "text": "The finished circuit used only 32 of the 100 cells. Each cell reacts in under 5 billionths of a second. The waves it was timing are about 100,000 times slower than that. There was no clock, no timer and no counter. It shouldn't be able to measure anything that slow."
             },
             {
               "type": "p",
-              "text": "So the clocks are set to tick slightly slow before launch. Once in orbit, they run at the right rate as seen from the ground."
+              "text": "It got stranger. He switched off the unused cells one at a time to clear them away. Most didn't matter. But a few of them broke the circuit when they were switched off, and those cells had no wired path to the output at all."
             },
             {
               "type": "p",
-              "text": "When the theory was new, nobody was thinking about maps. Now it is a correction inside something you use to find a restaurant."
+              "text": "They were helping without being connected. Thompson suggested they might be acting through the chip's power supply lines, or through tiny electromagnetic effects between neighbours. Evolution hadn't built a logic circuit. It had built something out of the actual physics of that piece of silicon."
+            },
+            {
+              "type": "h",
+              "text": "Perfect, but only here"
+            },
+            {
+              "type": "p",
+              "text": "That had a price. When he moved the same design to a different corner of the same chip, it got worse. It worked over the range of about 10 degrees that the lab had been through during those weeks. When it was too hot or too cold, it started making mistakes."
+            },
+            {
+              "type": "p",
+              "text": "It had learned the chip it lived on, not the general idea. If you have done any machine learning, you know the name for this. It is overfitting, in hardware."
+            },
+            {
+              "type": "p",
+              "text": "The good news is that it recovered fast. After only 100 more generations in the new corner, it was working fully again."
+            },
+            {
+              "type": "h",
+              "text": "Why it still matters"
+            },
+            {
+              "type": "p",
+              "text": "Engineers use rules such as \"only talk through wires\" so that people can understand what they build. Evolution has no such rule. It uses anything that raises the score, including things you didn't know were there."
+            },
+            {
+              "type": "p",
+              "text": "Neural networks are trained in the same spirit. We set the goal, let small changes pile up, and end up with something that works and that nobody can fully explain. This chip was an early taste of that."
             },
             {
               "type": "check",
-              "text": "Which effect is bigger for a GPS clock: its speed or the weaker gravity?",
-              "answer": "Gravity. It speeds the clock up by about 45 microseconds a day, while speed slows it by about 7."
+              "text": "Why did the circuit get worse when it was moved to another part of the same chip?",
+              "answer": "It had come to depend on tiny physical quirks of the exact cells it evolved on. The design was the same, but the silicon under it wasn't."
             },
             {
               "type": "try",
-              "text": "Check the number yourself: 0.000038 seconds times 300,000,000 metres per second. Then work out the error after just one minute."
+              "text": "Write a tiny evolver in Python. Start with 50 random strings, score each by how many letters match a target sentence, keep the best, mix and mutate. It takes about 30 lines. Then set the mutation rate to zero, and then very high, and see how each one fails."
             }
-          ],
-          "minutes": 2,
-          "tint": ""
+          ]
         },
         {
-          "id": "2026-12-24-attention",
+          "id": "2026-12-24-quake",
           "kind": "Long read",
-          "art": "attention",
-          "title": "Attention, one word at a time",
-          "summary": "The 2017 paper behind the transformer, worked through slowly: what a word looks at, and how it decides.",
-          "source": "Vaswani et al., 2017",
-          "url": "https://arxiv.org/abs/1706.03762",
+          "tint": "",
+          "title": "0x5f3759df: the strangest line in Quake",
+          "summary": "A 1999 shooter needed square roots faster than computers could do them. The answer was one mysterious number and a trick that looks like a bug.",
+          "source": "Background: Wikipedia and Rose-Hulman notes",
+          "url": "https://en.wikipedia.org/wiki/Fast_inverse_square_root",
+          "minutes": 8,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 16,
+              "y": 20,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 52,
+              "y": 20,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 88,
+              "y": 20,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 124,
+              "y": 20,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 160,
+              "y": 20,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 196,
+              "y": 20,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 232,
+              "y": 20,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 268,
+              "y": 20,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 21,
+              "y": 25,
+              "w": 20,
+              "h": 36,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 93,
+              "y": 25,
+              "w": 20,
+              "h": 36,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 201,
+              "y": 25,
+              "w": 20,
+              "h": 36,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 273,
+              "y": 25,
+              "w": 20,
+              "h": 36,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "line",
+              "d": "M 159 78 L 159 118",
+              "c": "red",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 143 104 L 159 121 L 175 104",
+              "c": "red",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 52,
+              "y": 134,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 88,
+              "y": 134,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 124,
+              "y": 134,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 160,
+              "y": 134,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 196,
+              "y": 134,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 232,
+              "y": 134,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 268,
+              "y": 134,
+              "w": 30,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 57,
+              "y": 139,
+              "w": 20,
+              "h": 36,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 129,
+              "y": 139,
+              "w": 20,
+              "h": 36,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 237,
+              "y": 139,
+              "w": 20,
+              "h": 36,
+              "r": 3,
+              "c": "card"
+            }
+          ],
           "body": [
             {
               "type": "p",
-              "text": "Read this sentence: \"The dog didn't cross the road because it was tired.\" What does \"it\" mean? You knew at once that it was the dog. Change \"tired\" to \"wide\" and \"it\" becomes the road."
+              "text": "When the source code of Quake III Arena was released in 2005, people went looking through it. In among the maths functions they found something that made no sense."
             },
             {
               "type": "p",
-              "text": "To get this right, a model has to let one word look at the others and decide which ones matter. That is attention."
-            },
-            {
-              "type": "h",
-              "text": "Before 2017"
-            },
-            {
-              "type": "p",
-              "text": "The usual tool for text was the recurrent network. It reads one word at a time and carries a memory forward. This has two problems. Early words fade by the time you reach the end, and each step waits for the one before it, so a GPU can't do them all at once."
-            },
-            {
-              "type": "p",
-              "text": "The paper's title is its argument: Attention Is All You Need. Drop the recurrence and let every word look at every other word directly."
-            },
-            {
-              "type": "h",
-              "text": "Query, key, value"
-            },
-            {
-              "type": "p",
-              "text": "Each word starts as a list of numbers. The model multiplies it by three learned matrices to make three new lists."
-            },
-            {
-              "type": "p",
-              "text": "The query is what this word is looking for. The key is what this word offers to others. The value is what it hands over if it gets picked."
-            },
-            {
-              "type": "p",
-              "text": "Think of a library. Your query is the question in your head. The keys are the titles on the spines. The values are what is inside the books."
-            },
-            {
-              "type": "h",
-              "text": "One word, step by step"
-            },
-            {
-              "type": "p",
-              "text": "Take the word \"it\". First, compare its query with the key of every word, using a dot product. A high number means a good match."
-            },
-            {
-              "type": "p",
-              "text": "Second, divide each score by the square root of the key's length. Without this, long lists of numbers give very large scores, and the next step becomes too sharp to learn from."
-            },
-            {
-              "type": "p",
-              "text": "Third, put the scores through softmax. Now they are all positive and add up to 1. Perhaps \"dog\" gets 0.7, \"tired\" gets 0.2 and everything else shares the rest."
-            },
-            {
-              "type": "p",
-              "text": "Fourth, take that weighted mix of the values. The result is a new version of \"it\" that carries a lot of \"dog\" inside it."
+              "text": "The function was meant to work out one divided by the square root of a number. It contained no square root. It contained no loop. It took a decimal number, pretended it was a whole number, shifted its bits, and subtracted the result from this:"
             },
             {
               "type": "code",
-              "text": "Attention(Q, K, V) = softmax(Q K^T / sqrt(d_k)) V"
+              "text": "0x5f3759df"
             },
             {
               "type": "p",
-              "text": "That line is all four steps, done for every word at once. Because it is just matrix multiplication, a GPU is very good at it."
+              "text": "Out came the right answer, or very nearly. The programmer who had left a comment beside that line was clearly as baffled as everyone else."
+            },
+            {
+              "type": "p",
+              "text": "This is the story of why it works. You need nothing beyond school maths and a rough idea of how computers store numbers. At the end, the magic number will stop being magic."
             },
             {
               "type": "h",
-              "text": "Several heads"
+              "text": "Why a shooter needs square roots"
             },
             {
               "type": "p",
-              "text": "One round of attention can only focus one way. But \"it\" may need its noun, its verb and its neighbours. So the paper runs eight smaller attentions side by side, each with its own matrices, and joins the results. These are called heads. Nobody tells a head what to look for. It learns that from data."
+              "text": "Light a wall in a 3D game. To know how bright it should be, you need to know which way it faces, compared with the direction of the lamp. Directions are stored as arrows, three numbers each: x, y and z."
+            },
+            {
+              "type": "p",
+              "text": "For the comparison to be fair, every arrow must have a length of exactly 1. To get there, you divide each arrow by its own length. And length comes from Pythagoras: the square root of x squared plus y squared plus z squared."
+            },
+            {
+              "type": "p",
+              "text": "So for every direction, you need to multiply by one over a square root. A game does this for a huge number of surfaces, again for every frame, many times a second."
+            },
+            {
+              "type": "p",
+              "text": "On the computers of the 1990s, square roots and divisions were both slow. Adding, multiplying and shifting bits were quick. If you could get one over a square root using only the quick operations, everything would speed up."
             },
             {
               "type": "h",
-              "text": "Where word order comes from"
+              "text": "How a computer writes 0.15625"
             },
             {
               "type": "p",
-              "text": "There is a catch. Attention treats the sentence as a bag of words. \"Dog bites man\" and \"man bites dog\" would look the same. The fix is to add a pattern to each word's numbers that depends on its position. The paper uses sine and cosine waves of different lengths."
+              "text": "A computer stores decimal numbers in a kind of scientific notation. You write 5,300 as 5.3 times 10 to the power 3. A computer does the same with 2 instead of 10."
+            },
+            {
+              "type": "p",
+              "text": "It has 32 bits to do it in. One bit is the sign. The next eight hold the power of 2. The last 23 hold the digits, called the mantissa. The number 0.15625 is 1.25 times 2 to the power minus 3, so the computer stores the power, minus 3, and the digits, 1.25."
+            },
+            {
+              "type": "p",
+              "text": "Two small details matter later. The power is stored with 127 added to it, so that it is never negative. And the digits always start with \"1.\", so that 1 isn't stored at all. Only the .25 is."
             },
             {
               "type": "h",
-              "text": "The whole machine"
+              "text": "The same bits, read differently"
             },
             {
               "type": "p",
-              "text": "A transformer block is attention, then a small ordinary network applied to each word, with a shortcut connection around each part. That is the same trick as ResNet, today's other paper. Stack six blocks to read and six to write, and you have the original model."
+              "text": "Here is where the trick starts. Those 32 bits are just 32 bits. Nothing stops you from reading the same pattern as an ordinary whole number. Look what happens when you do that with some powers of 2:"
+            },
+            {
+              "type": "code",
+              "text": "1.0  ->  1065353216\n2.0  ->  1073741824\n4.0  ->  1082130432\n8.0  ->  1090519040"
             },
             {
               "type": "p",
-              "text": "It was built for translation, and it beat the best systems of the time while training faster. The surprise was how well the same design worked for almost everything else."
+              "text": "The numbers on the left double each time. The numbers on the right go up by the same amount each time: 8,388,608, which is 2 to the power 23."
+            },
+            {
+              "type": "p",
+              "text": "Doubling on one side, adding on the other. That is what a logarithm does. The whole number you get by misreading the bits is, roughly, the logarithm of the original number, stretched and moved up."
+            },
+            {
+              "type": "p",
+              "text": "It isn't exact. Between the powers of 2, a real logarithm is a gentle curve, and this is a straight line. But it is close, and it cost nothing. The computer had been storing a logarithm all along. You just had to look at it the wrong way."
             },
             {
               "type": "h",
-              "text": "What it costs"
+              "text": "Logarithms make hard things easy"
             },
             {
               "type": "p",
-              "text": "Every word looks at every other word, so doubling the text makes four times as many comparisons. A lot of research since then has been about making that cheaper."
+              "text": "Why is that useful? Because logarithms turn hard operations into easy ones. Multiplying becomes adding. Powers become multiplying."
+            },
+            {
+              "type": "p",
+              "text": "One over the square root of x is the same as x to the power minus one half. So in the world of logarithms:"
+            },
+            {
+              "type": "code",
+              "text": "log(answer) = -1/2 * log(x)"
+            },
+            {
+              "type": "p",
+              "text": "The entire job is now \"halve it and make it negative\". And halving a whole number is about the cheapest thing a computer can do. You shift all its bits one place to the right."
+            },
+            {
+              "type": "p",
+              "text": "So the plan is this. Misread the number as a whole number, which gives you a logarithm. Shift right by one, to halve it. Make it negative. Then read the bits as a decimal number again, which undoes the logarithm."
+            },
+            {
+              "type": "h",
+              "text": "Where the magic number comes from"
+            },
+            {
+              "type": "p",
+              "text": "There is one thing to clean up. The whole number isn't the plain logarithm. It has been stretched, and it has that extra 127 mixed in. When you halve it and flip the sign, the 127 gets halved and flipped too, so it comes out wrong. You have to add a constant to put it right."
+            },
+            {
+              "type": "p",
+              "text": "You can work the constant out on paper. It is one and a half times 127, times 2 to the power 23. That gives 1,598,029,824."
+            },
+            {
+              "type": "p",
+              "text": "The number in Quake is 1,597,463,007. That is very close, but a little lower. The difference is there on purpose. Remember that a straight line is standing in for a curve. The line touches the curve at the powers of 2 and is wrong in between, always in the same direction. Moving the line slightly shares the error out, so it is never very bad anywhere."
+            },
+            {
+              "type": "p",
+              "text": "Write 1,597,463,007 in hexadecimal and you get 0x5f3759df. It isn't magic. It is one and a half times 127, with a small correction."
+            },
+            {
+              "type": "h",
+              "text": "Try it on 4"
+            },
+            {
+              "type": "p",
+              "text": "The answer should be 0.5, because the square root of 4 is 2. Misread 4.0 as a whole number: 1,082,130,432. Halve it: 541,065,216. Subtract that from the magic number: 1,056,397,791. Now read those bits as a decimal number again."
+            },
+            {
+              "type": "p",
+              "text": "You get 0.483. The true answer is 0.5. With one shift and one subtraction, you are about 3% off. That is also as bad as it ever gets: the worst error, for any number, is about 3.4%."
+            },
+            {
+              "type": "h",
+              "text": "One polish"
+            },
+            {
+              "type": "p",
+              "text": "For lighting, 3% is a bit rough. So the function has one more line, and this one is honest maths from the 1600s: Newton's method."
+            },
+            {
+              "type": "p",
+              "text": "Newton's method takes a guess and improves it. You ask how wrong the guess is, and which way to move, then take one step. For this problem the step works out to:"
+            },
+            {
+              "type": "code",
+              "text": "y = y * (1.5 - 0.5 * x * y * y)"
+            },
+            {
+              "type": "p",
+              "text": "Only multiplying and subtracting, so it is quick. Put in x = 4 and y = 0.483, and you get 0.49915. The error has gone from 3.4% to under 0.2%. Nobody playing a shooter will see a wall that is 0.2% too dark."
+            },
+            {
+              "type": "p",
+              "text": "A second step would bring the error down to about 0.0005%. In Quake that line is there but switched off. One step was good enough, so they kept the speed."
+            },
+            {
+              "type": "p",
+              "text": "This is what makes the whole thing work. Newton's method is excellent when the first guess is good, and unreliable when it isn't. The strange bit trick exists only to provide a good first guess, for nearly free."
+            },
+            {
+              "type": "h",
+              "text": "So who wrote it?"
+            },
+            {
+              "type": "p",
+              "text": "For years, people assumed it was John Carmack, the lead programmer of Quake. It wasn't."
+            },
+            {
+              "type": "p",
+              "text": "The trail goes back to 1986, when William Kahan and K.C. Ng at Berkeley wrote about finding square roots by playing with bits. Kahan was one of the main people behind the way computers store decimal numbers in the first place, so he knew exactly what those bits meant. Later that decade, Cleve Moler learned the idea and passed it on to a colleague at Ardent Computer, Greg Walsh. Walsh came up with the constant."
+            },
+            {
+              "type": "p",
+              "text": "From there it travelled from one programmer to the next until it reached Quake. By then nobody using it knew where it had come from. Walsh confirmed his part in 2006, after people online had been arguing about it."
+            },
+            {
+              "type": "h",
+              "text": "Should you use it?"
+            },
+            {
+              "type": "p",
+              "text": "No. Today's processors have an instruction that estimates one over a square root directly, and it is both faster and more accurate. In Unity, just use normalized. The trick is a museum piece now."
+            },
+            {
+              "type": "p",
+              "text": "But the idea underneath isn't. Look at how your data is really stored. Sometimes the expensive thing you want has already been worked out, and it is sitting there in the bits. And a rough guess plus one good correction often beats doing it properly from the start."
+            },
+            {
+              "type": "p",
+              "text": "There is one more lesson, about that baffled comment. The code worked for years, in a famous game, and the people shipping it couldn't say why. A single line saying \"the bits of a float are roughly its logarithm\" would have saved everyone a lot of head-scratching. Write that line in your own code."
             },
             {
               "type": "check",
-              "text": "What do the query, key and value each do?",
-              "answer": "The query is what a word is looking for. The key is what each word offers for matching. The value is what gets passed on when there is a match."
+              "text": "Why does reading a decimal number's bits as a whole number give you something like a logarithm?",
+              "answer": "The power of 2 sits in the top bits. Each time the number doubles, that power goes up by one, so the whole number goes up by a fixed amount. Doubling on one side and adding on the other is what a logarithm does."
             },
             {
               "type": "try",
-              "text": "Do it by hand once. Take three words, give each a query, key and value with two numbers, and work out the new version of one word on paper. After that the formula stops looking scary."
+              "text": "Build it in Python with numpy. Use x.view(np.int32) on a float32 array to misread the bits, shift with >> 1, subtract from 0x5f3759df and view the result as float32. Plot the error for x from 1 to 16, before and after one Newton step. Then change the magic number a little and watch the error curve tilt."
             }
-          ],
-          "minutes": 4,
-          "tint": ""
+          ]
         }
       ]
     }
