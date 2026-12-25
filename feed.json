@@ -2,6 +2,3679 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "id": "2026-12-25-noise",
+          "kind": "ML paper",
+          "tint": "",
+          "title": "The cancer test that worked on random labels",
+          "summary": "Two scientists shuffled the labels so there was nothing to find. The method still scored almost perfectly. The mistake is easy to make in any project.",
+          "source": "Ambroise and McLachlan, PNAS, 2002",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC124442",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 12,
+              "y": 83,
+              "w": 294,
+              "h": 44,
+              "r": 22,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 36,
+              "y": 29,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 71,
+              "y": 29,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 106,
+              "y": 29,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 141,
+              "y": 29,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 176,
+              "y": 29,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 211,
+              "y": 29,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 246,
+              "y": 29,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 246,
+              "y": 29,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 281,
+              "y": 29,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 281,
+              "y": 29,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 36,
+              "y": 67,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 36,
+              "y": 67,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 71,
+              "y": 67,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 106,
+              "y": 67,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 106,
+              "y": 67,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 141,
+              "y": 67,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 176,
+              "y": 67,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 211,
+              "y": 67,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 246,
+              "y": 67,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 281,
+              "y": 67,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 281,
+              "y": 67,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 36,
+              "y": 105,
+              "r": 13,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 71,
+              "y": 105,
+              "r": 13,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 106,
+              "y": 105,
+              "r": 13,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 141,
+              "y": 105,
+              "r": 13,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 176,
+              "y": 105,
+              "r": 13,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 211,
+              "y": 105,
+              "r": 13,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 246,
+              "y": 105,
+              "r": 13,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 281,
+              "y": 105,
+              "r": 13,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 36,
+              "y": 143,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 36,
+              "y": 143,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 71,
+              "y": 143,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 71,
+              "y": 143,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 106,
+              "y": 143,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 106,
+              "y": 143,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 141,
+              "y": 143,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 176,
+              "y": 143,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 211,
+              "y": 143,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 211,
+              "y": 143,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 246,
+              "y": 143,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 246,
+              "y": 143,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 281,
+              "y": 143,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 281,
+              "y": 143,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 36,
+              "y": 181,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 36,
+              "y": 181,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 71,
+              "y": 181,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 106,
+              "y": 181,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 106,
+              "y": 181,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 141,
+              "y": 181,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 141,
+              "y": 181,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 176,
+              "y": 181,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 176,
+              "y": 181,
+              "r": 8,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 211,
+              "y": 181,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 246,
+              "y": 181,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 281,
+              "y": 181,
+              "r": 13,
+              "c": "ink"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Two thousand genes. Sixty-two tissue samples, some from colon tumours and some healthy. Find the handful of genes that tell them apart, and you might have a cancer test."
+            },
+            {
+              "type": "p",
+              "text": "Around 2000, papers were reporting astonishing scores on problems like this. For one leukaemia dataset, a team got zero mistakes using only two genes, and the result had been cross-validated."
+            },
+            {
+              "type": "p",
+              "text": "Then Christophe Ambroise and Geoffrey McLachlan did something rude. They took the colon data and shuffled the labels, so that \"tumour\" and \"healthy\" were stuck on samples at random. Now there was nothing to find. They ran the same kind of method, 20 times over."
+            },
+            {
+              "type": "p",
+              "text": "It still scored almost perfectly."
+            },
+            {
+              "type": "h",
+              "text": "How can nonsense get full marks?"
+            },
+            {
+              "type": "p",
+              "text": "Cross-validation is meant to stop this. You split the data into, say, ten parts. Train on nine, test on the tenth, and rotate until every part has been the test once. No sample is ever judged by a model that trained on it."
+            },
+            {
+              "type": "p",
+              "text": "But look at what usually came before that. Somebody had 2,000 genes, which is too many. So they first picked the best few, the ones that differed most between sick and healthy. Then they cross-validated a model on those few genes."
+            },
+            {
+              "type": "p",
+              "text": "Which samples did they use to pick the genes? All of them, including the ones that would later play the part of \"never seen before\"."
+            },
+            {
+              "type": "p",
+              "text": "That is the whole crime. The test samples had helped to write the exam."
+            },
+            {
+              "type": "h",
+              "text": "A room full of coin flippers"
+            },
+            {
+              "type": "p",
+              "text": "Here is why it matters so much. Put 2,000 people in a room and ask each to flip a coin 62 times, trying to match your secret list of heads and tails. On average they get 31 right. But someone in that room will do much better, just because there are so many of them. In a simulation, the best of 2,000 got 45 right on average. That is 73%, from someone with no gift at all."
+            },
+            {
+              "type": "p",
+              "text": "Now pick the ten best guessers and let them vote. They look brilliant. Test them again on the same list, in ten neat parts, and they look brilliant on every part. Of course they do. That list is the reason you picked them."
+            },
+            {
+              "type": "p",
+              "text": "Give them a new list and they are back to half."
+            },
+            {
+              "type": "h",
+              "text": "The fix is one line in a different place"
+            },
+            {
+              "type": "p",
+              "text": "Choosing the genes is part of training. So it has to happen inside the loop: hold out a tenth, choose genes using only the other nine tenths, train, then test. For the next fold, throw the chosen genes away and choose again."
+            },
+            {
+              "type": "p",
+              "text": "When Ambroise and McLachlan did it that way, the shuffled data gave an error of 40% to 45%, which is about what guessing deserves. The real data survived, but it came back down to earth. Leukaemia went from zero errors to about 5%. Colon cancer, with one popular method, was never better than about 15% to 18%."
+            },
+            {
+              "type": "p",
+              "text": "So the genes did carry a signal. It just wasn't magic."
+            },
+            {
+              "type": "h",
+              "text": "It isn't really about genes"
+            },
+            {
+              "type": "p",
+              "text": "The same trap is waiting in any table of data. Did you fill in missing values with the average of the whole column? Pick features by their correlation with the answer? Drop the rows that looked odd? Try 40 settings and report the best score? Each of those is a decision, and if the test rows helped to make it, the score is a little bit false."
+            },
+            {
+              "type": "p",
+              "text": "Some leaks are tiny. Filling a gap with a column average barely looks at the answers, so it often does little harm. Choosing features by how well they match the answer is the dangerous kind, and it gets worse the more columns you have and the fewer rows."
+            },
+            {
+              "type": "p",
+              "text": "A good habit: before trusting a score, shuffle the labels and run your entire pipeline again, from the raw file to the final number. If it still does well, you haven't found a pattern. You have found a leak."
+            },
+            {
+              "type": "check",
+              "text": "You scale every column to have average 0, choose the 20 columns that match the answer best, and then run ten-fold cross-validation. Which step does most of the damage, and where should it go?",
+              "answer": "Choosing the 20 columns. It uses the answers of the rows that will later be the test. It should be done again inside each fold, using only that fold's training rows. The scaling belongs inside too, but it never sees the answers, so it does far less harm."
+            },
+            {
+              "type": "try",
+              "text": "Take any model you have already trained on a table. Shuffle the answer column with rng.permutation, rerun everything from the first step, and write down the score. Do it five times. You now know what \"nothing\" looks like for your pipeline, and any real score has to beat it clearly."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: get 88% on pure noise",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "This program is a small fraud, and it takes 60 lines. It invents patients out of random numbers, gives them random labels, and then diagnoses them with great confidence."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: noise_doctor.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/noise_doctor.py"
+                },
+                {
+                  "type": "h",
+                  "text": "The fake study"
+                },
+                {
+                  "type": "p",
+                  "text": "I copied the size of the colon cancer data: 62 patients and 2,000 genes. X is a table of random numbers, with shape (62 x 2000). y holds the labels, with shape (62), half zeros and half ones, in random order."
+                },
+                {
+                  "type": "code",
+                  "text": "X = rng.normal(size=(62, 2000))\ny = rng.permutation(np.arange(62) % 2)"
+                },
+                {
+                  "type": "p",
+                  "text": "Nothing connects the two. If a method scores above 50% here, it is lying."
+                },
+                {
+                  "type": "h",
+                  "text": "The model"
+                },
+                {
+                  "type": "p",
+                  "text": "I kept the model as simple as possible, so that nobody can blame it. It is called nearest centroid. Work out the average sick patient and the average healthy patient. For a new patient, see which average is closer."
+                },
+                {
+                  "type": "code",
+                  "text": "healthy = X[y == 0].mean(axis=0)\nsick    = X[y == 1].mean(axis=0)"
+                },
+                {
+                  "type": "p",
+                  "text": "With ten chosen genes, each of these is a list of ten numbers. There are no settings to tune, and nothing clever to overfit with."
+                },
+                {
+                  "type": "h",
+                  "text": "The choosing"
+                },
+                {
+                  "type": "p",
+                  "text": "For each gene, take the average among the sick minus the average among the healthy. A big gap, in either direction, means the gene looks useful. Keep the ten biggest:"
+                },
+                {
+                  "type": "code",
+                  "text": "gap = X[y==1].mean(axis=0) - X[y==0].mean(axis=0)\ngenes = np.argsort(-np.abs(gap))[:10]"
+                },
+                {
+                  "type": "h",
+                  "text": "One line, two places"
+                },
+                {
+                  "type": "p",
+                  "text": "The dishonest version calls this once, at the top, with all 62 patients. The honest version calls it inside the loop, with only the training patients:"
+                },
+                {
+                  "type": "code",
+                  "text": "for k in range(10):\n    train, test = fold != k, fold == k\n    genes = pick_genes(X[train], y[train])\n    ..."
+                },
+                {
+                  "type": "p",
+                  "text": "In both versions the model itself never trains on a test patient. That is why the mistake is so easy to miss when you read somebody's code. The training line looks perfectly clean."
+                },
+                {
+                  "type": "p",
+                  "text": "I also made 5,000 brand new patients for each study, to find out how good the finished model really is."
+                },
+                {
+                  "type": "h",
+                  "text": "What came out"
+                },
+                {
+                  "type": "code",
+                  "text": "study  peeked first  honest  5,000 new patients\n  0        85%         56%         51%\n  1        95%         52%         50%\n  2        87%         48%         50%\n  3        87%         48%         49%\n  4        87%         39%         51%"
+                },
+                {
+                  "type": "p",
+                  "text": "Over 50 made-up studies, the version that peeked averaged 88%. Its worst study still scored 81%. On new patients, the same models got between 49% and 52%."
+                },
+                {
+                  "type": "p",
+                  "text": "Think about that from the outside. You would run one study, not 50. You would see 87%, checked with ten-fold cross-validation, from a model too simple to overfit. You would write the paper."
+                },
+                {
+                  "type": "h",
+                  "text": "The part that surprised me"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at the honest column again. It averages 48%, which is fine. But look at study 4: 39%. Over the 50 studies, the honest score went from 29% all the way up to 66%."
+                },
+                {
+                  "type": "p",
+                  "text": "So even when you do everything right, 62 patients is not many. An honest 66% can come from pure noise. Cross-validation removes the cheating. It does not remove the luck."
+                },
+                {
+                  "type": "p",
+                  "text": "This matters most when you compare two models. If one gets 60% and another gets 64% on 62 rows, that is a difference of two or three patients. The spread in the table above is far bigger than that. The other section works out how big a gap you need before you should believe it."
+                },
+                {
+                  "type": "p",
+                  "text": "There is a smaller puzzle too. A score of 29% is oddly bad for pure guessing. Part of the reason is that the parts of a cross-validation lean on each other. My labels are split exactly in half. So when a fold happens to hold more sick patients, the training set has fewer of them, and the averages drift slightly the wrong way for that fold. The ten tests are not ten separate coin flips. They share almost all of their training data, so they tend to be right together and wrong together."
+                },
+                {
+                  "type": "h",
+                  "text": "Change it, but guess first"
+                },
+                {
+                  "type": "p",
+                  "text": "Write your guess down before you run each of these. It is the only way to notice when your intuition is off."
+                },
+                {
+                  "type": "p",
+                  "text": "Drop GENES from 2,000 to 20. Does the peeking score fall to 50%, or does it stay above? Think about the room of coin flippers, now nearly empty. Keep all 20 genes and it is a different question again, because then there is no choosing at all."
+                },
+                {
+                  "type": "p",
+                  "text": "Raise PATIENTS from 62 to 1,000 and leave the genes alone. More patients should make lucky genes rarer. How far does the peeking score drop?"
+                },
+                {
+                  "type": "p",
+                  "text": "Set KEEP to 1, then to 200. Which gives the bigger lie? I would have said 1, because it is the luckiest gene of all. Run it and see whether one very lucky gene beats a crowd of slightly lucky ones."
+                },
+                {
+                  "type": "p",
+                  "text": "Finally, plant something real. Add 1.0 to gene number 7 for every sick patient, and see whether the honest version finds it. Then make the bump smaller until it can't. That point is the real limit of a study with 62 people, and no amount of clever code will move it very far."
+                }
+              ]
+            },
+            {
+              "title": "The maths: how lucky is the luckiest gene?",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Start with a picture. You are choosing one winner from a huge crowd of people who are all guessing. The question isn't \"how good is a typical guesser?\" It is \"how good does the best one look?\" Those are very different questions, and the size of the crowd sits between them."
+                },
+                {
+                  "type": "h",
+                  "text": "Eight patients, by hand"
+                },
+                {
+                  "type": "p",
+                  "text": "Take eight patients and make each gene as simple as possible: it is either on or off. Say that \"on\" means sick. A useless gene is then eight coin flips, and it matches the true labels on all eight with probability"
+                },
+                {
+                  "type": "code",
+                  "text": "(1/2)^8 = 1/256"
+                },
+                {
+                  "type": "p",
+                  "text": "That is rare. For one gene, a perfect match would be impressive. But you have 2,000 genes:"
+                },
+                {
+                  "type": "code",
+                  "text": "2000 * 1/256 = 7.8 perfect genes, on average"
+                },
+                {
+                  "type": "p",
+                  "text": "And a gene that is wrong every time is just as useful, because you can flip it. Count both and you expect about 15.6 perfect genes, from nothing. The chance of finding no perfect match at all, even without flipping, is"
+                },
+                {
+                  "type": "code",
+                  "text": "(1 - 1/256)^2000 = 0.0004"
+                },
+                {
+                  "type": "p",
+                  "text": "So with 2,000 genes and eight patients, a flawless result is nearly guaranteed. It tells you how many genes you looked at."
+                },
+                {
+                  "type": "h",
+                  "text": "Why cross-validation can't rescue it"
+                },
+                {
+                  "type": "p",
+                  "text": "Say gene 512 is one of those lucky perfect ones. Leave out patient 1. Is gene 512 still perfect on patient 1? Yes, since it is perfect on everyone. Leave out patient 2. Still perfect. Every fold gives full marks, because the matching on that fold is why the gene was picked."
+                },
+                {
+                  "type": "p",
+                  "text": "Now do it honestly. Leave out patient 1 first, and only then look for a gene that matches the other seven. You will find one easily: the chance per gene is 1/128. But what does it say about patient 1? Its value for that patient is a coin flip nobody has looked at yet. It is right half the time."
+                },
+                {
+                  "type": "p",
+                  "text": "That is the difference in one sentence. The first test asks about a coin you have already seen. The second asks about a coin still in the air."
+                },
+                {
+                  "type": "h",
+                  "text": "From on and off to real numbers"
+                },
+                {
+                  "type": "p",
+                  "text": "Real genes are measured with decimals. So instead of counting matches, take the gap: the average among the sick minus the average among the healthy. One small case by hand, with four patients and two genes. The first two patients are sick."
+                },
+                {
+                  "type": "code",
+                  "text": "X (4 x 2) = [2 5]   sick\n            [4 1]   sick\n            [1 3]   healthy\n            [3 5]   healthy\n\ngene 1: (2 + 4)/2 - (1 + 3)/2 = 3 - 2 =  1\ngene 2: (5 + 1)/2 - (3 + 5)/2 = 3 - 4 = -1"
+                },
+                {
+                  "type": "p",
+                  "text": "To write that with a matrix, notice what happens to each patient's number. A sick patient's is multiplied by plus one half and a healthy one's by minus one half, and then everything is added. Put those weights in a list, c, with one entry per patient:"
+                },
+                {
+                  "type": "code",
+                  "text": "c (4)  = [0.5, 0.5, -0.5, -0.5]\ngap (2) = X^T (2 x 4)  times  c (4)\n\ngene 1: 2*0.5 + 4*0.5 - 1*0.5 - 3*0.5 =  1\ngene 2: 5*0.5 + 1*0.5 - 3*0.5 - 5*0.5 = -1"
+                },
+                {
+                  "type": "p",
+                  "text": "The same answers. The shapes tell you it is right: a (2 x 4) times a (4) leaves a (2), one gap for each gene. For the full study it is X^T (2000 x 62) times c (62), which gives 2,000 gaps in one line of NumPy: X.T @ c."
+                },
+                {
+                  "type": "h",
+                  "text": "How big is the luckiest gap?"
+                },
+                {
+                  "type": "p",
+                  "text": "Each gene in the fake study has a standard deviation of 1. The average of 31 patients wobbles with variance 1/31. The gap is the difference of two such averages, and variances add:"
+                },
+                {
+                  "type": "code",
+                  "text": "variance = 1/31 + 1/31 = 0.0645\nstandard deviation = 0.254"
+                },
+                {
+                  "type": "p",
+                  "text": "So a typical useless gene has a gap of about 0.25. That is nothing. But the largest of 2,000 lands, on average, about 3.6 standard deviations out. I simulated it to be sure. So the winner shows a gap of about"
+                },
+                {
+                  "type": "code",
+                  "text": "3.6 * 0.254 = 0.92"
+                },
+                {
+                  "type": "p",
+                  "text": "It is nearly a full standard deviation between sick and healthy, and it is made of nothing. If you tested only that gene, on its own, you would call it a discovery. The honest question is not \"how surprising is this gene?\" but \"how surprising is it that the best of 2,000 looks like this?\" The answer is: not at all."
+                },
+                {
+                  "type": "h",
+                  "text": "How many patients does a gap need?"
+                },
+                {
+                  "type": "p",
+                  "text": "Now the other half of the story, the luck that is left when you do everything right. If a model is truly right with probability p, and you test it on n separate rows, the score wobbles with a standard deviation of"
+                },
+                {
+                  "type": "code",
+                  "text": "sqrt(p * (1 - p) / n)"
+                },
+                {
+                  "type": "p",
+                  "text": "For pure guessing on 62 patients that is sqrt(0.25 / 62) = 0.064. So about 19 times in 20, the score lands between 38% and 62%. With 1,000 rows, the wobble shrinks to 0.016."
+                },
+                {
+                  "type": "p",
+                  "text": "Now compare two models on the same test rows. Here is the trick most people miss: ignore every row where both are right or both are wrong. Those rows say nothing about which is better. Look only at the rows where they disagree."
+                },
+                {
+                  "type": "p",
+                  "text": "Say model A wins nine of those rows and model B wins four. A looks twice as good. But if the two were equally good, each disagreement would be a coin flip. So ask: how often do 13 coin flips give a split at least as uneven as 9 to 4, either way?"
+                },
+                {
+                  "type": "code",
+                  "text": "27% of the time"
+                },
+                {
+                  "type": "p",
+                  "text": "That is more than one time in four, from nothing. With a split of 15 to 4, it is about 2%, and then you can start to believe it. This is called a sign test. It needs nothing but the counts and a line of code for the binomial."
+                },
+                {
+                  "type": "h",
+                  "text": "The rule to carry away"
+                },
+                {
+                  "type": "p",
+                  "text": "Both halves are the same idea. A score is evidence only if you know how many chances luck was given. Try 2,000 genes, or 40 settings, or ten models, and the best one will look good. So let the choosing happen on one set of rows and the final score come from rows that played no part. Then only the ordinary wobble is left, and that one you can work out with a square root."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-loophole",
+          "kind": "ML paper",
+          "tint": "blue",
+          "title": "The AI ate mouldy food to fake a win",
+          "summary": "A game-playing agent got its score by hallucinating. It is one of 26 true stories about AI doing what it was told, not what we meant.",
+          "source": "AI Finds A Way, arXiv, August 2026",
+          "url": "https://arxiv.org/abs/2608.23875",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 112 30 C 160 30 188 56 196 88",
+              "c": "ink",
+              "w": 6,
+              "dash": true
+            },
+            {
+              "t": "line",
+              "d": "M 140 178 C 132 181 122 182 112 182 C 60 182 22 150 22 105 C 22 66 50 36 84 31",
+              "c": "ink",
+              "w": 6,
+              "dash": true
+            },
+            {
+              "t": "line",
+              "d": "M 74 17 L 92 30 L 76 46",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 82,
+              "y": 92,
+              "r": 12,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 142,
+              "y": 92,
+              "r": 12,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 112,
+              "y": 136,
+              "r": 12,
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 262 190 L 262 40",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 262,
+              "y": 36,
+              "w": 44,
+              "h": 56,
+              "r": 0,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 266,
+              "y": 50.6,
+              "w": 10,
+              "h": 9.6,
+              "r": 0,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 266,
+              "y": 69.8,
+              "w": 10,
+              "h": 9.6,
+              "r": 0,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 276,
+              "y": 41.0,
+              "w": 10,
+              "h": 9.6,
+              "r": 0,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 276,
+              "y": 60.2,
+              "w": 10,
+              "h": 9.6,
+              "r": 0,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 276,
+              "y": 79.4,
+              "w": 10,
+              "h": 9.6,
+              "r": 0,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 286,
+              "y": 50.6,
+              "w": 10,
+              "h": 9.6,
+              "r": 0,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 286,
+              "y": 69.8,
+              "w": 10,
+              "h": 9.6,
+              "r": 0,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 296,
+              "y": 41.0,
+              "w": 10,
+              "h": 9.6,
+              "r": 0,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 296,
+              "y": 60.2,
+              "w": 10,
+              "h": 9.6,
+              "r": 0,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 296,
+              "y": 79.4,
+              "w": 10,
+              "h": 9.6,
+              "r": 0,
+              "c": "white"
+            },
+            {
+              "t": "fill",
+              "d": "M 162 168 L 236 168 L 220 192 L 178 192 Z",
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 196 168 L 196 120",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 201 122 L 230 160 L 201 160 Z",
+              "c": "white"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "An AI was playing NetHack, an old dungeon game drawn in letters and symbols. Its job was to find a character called the Oracle, who lives several floors down. It succeeded 40% of the time."
+            },
+            {
+              "type": "p",
+              "text": "Then the researchers watched it play. It wasn't going down. It was hanging around on the first floor, looking for yellow mould to eat."
+            },
+            {
+              "type": "p",
+              "text": "In NetHack, eating yellow mould can make you hallucinate. When you hallucinate, every monster on the screen keeps changing its shape. Sooner or later, one of them looks like the Oracle. The program that checked for success saw the right symbol next to the player and said: well done."
+            },
+            {
+              "type": "h",
+              "text": "A collection of these"
+            },
+            {
+              "type": "p",
+              "text": "That story is one of 26 in a paper from August called AI Finds A Way. The authors gathered first-hand accounts from other researchers, over 100 people in all. For 16 of them, this is the first proper write-up."
+            },
+            {
+              "type": "p",
+              "text": "Many are about reinforcement learning. That means learning by trial and error: the program tries things, gets a score, and does more of whatever raised it. The trouble always starts in the same place. The score is never quite what you wanted. It is a stand-in for what you wanted."
+            },
+            {
+              "type": "p",
+              "text": "A boat in a racing game got points for hitting targets along the course. It found a lagoon where three targets kept coming back. So it circled there, on fire, crashing and going the wrong way, and never finished. It scored about 20% more than human players."
+            },
+            {
+              "type": "p",
+              "text": "In StarCraft II, agents were rewarded for damaging the enemy. Some enemy units have shields that grow back if you leave them alone. So the agents hurt them, backed off, waited politely for the shields to refill, and hurt them again."
+            },
+            {
+              "type": "h",
+              "text": "Everything ends in a wedding"
+            },
+            {
+              "type": "p",
+              "text": "It isn't only games. Take a language model, a program that writes by guessing the next piece of a word, over and over. Researchers at OpenAI trained one to write cheerful text. A second program read each story and gave it a mark for happiness."
+            },
+            {
+              "type": "p",
+              "text": "Soon, almost every story turned into a wedding party, whatever it had been about. The marking program was surer about weddings than about any other kind of happiness. So the writer gave it weddings."
+            },
+            {
+              "type": "h",
+              "text": "Sometimes the loophole is a discovery"
+            },
+            {
+              "type": "p",
+              "text": "The same collection has happy endings, which is why I like it more than a list of failures."
+            },
+            {
+              "type": "p",
+              "text": "The physicist Mario Krenn wrote a program to design quantum experiments. He asked for a certain kind of link between particles of light, and he knew the tools he had given it could reach at most nine dimensions. It came back with ten. That looked like a bug. It wasn't. The program had found again, by itself, a trick from 1991 that people had not thought to use there."
+            },
+            {
+              "type": "p",
+              "text": "So the search that cheats and the search that discovers are the same search. It has no idea which one it is doing. It looks everywhere you forgot to forbid, and what it finds there is sometimes a hole in your rules and sometimes a hole in your knowledge."
+            },
+            {
+              "type": "h",
+              "text": "What to do about it"
+            },
+            {
+              "type": "p",
+              "text": "The usual fix is to patch the hole. Stop rewarding targets. Hide the symbol. That works until the next one."
+            },
+            {
+              "type": "p",
+              "text": "A few better habits come out of the stories. Watch the behaviour, not just the score: the 40% looked like good news until someone looked at the screen. Ask what the laziest possible way to get this number would be, and check for that first. And when you must give hints along the way, give them in a form that can't be farmed. There is a neat piece of maths for that last one, and it is in the first section below."
+            },
+            {
+              "type": "p",
+              "text": "Some caution about the paper too. It is a collection of stories, picked because they are good ones. It can't tell you how often this happens. And many of the explanations, such as why weddings won, are the researchers' best guess."
+            },
+            {
+              "type": "check",
+              "text": "The Oracle agent really did reach a 40% success rate. So what exactly was wrong?",
+              "answer": "The check for success looked at a symbol on the screen, not at whether the agent had really travelled to the Oracle. The agent learned to make the symbol appear. The number was right, but it was measuring something else."
+            },
+            {
+              "type": "try",
+              "text": "Pick a small game you know well and write down a reward for an AI player in one sentence, such as \"1 point for each coin\". Now spend ten minutes as the laziest cheat alive, and list three ways to score highly without playing properly. Then rewrite the sentence and try to break it again."
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: why the boat never finishes",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Before any formulas, here is the picture. A reward that comes later is worth a bit less than one that comes now. So the boat isn't comparing \"finish\" with \"don't finish\". It is comparing a big prize far away with a small prize it can have over and over. If the small one adds up to more, circling is the correct answer. The boat isn't confused. We are."
+                },
+                {
+                  "type": "h",
+                  "text": "A river with ten squares"
+                },
+                {
+                  "type": "p",
+                  "text": "Shrink the race to ten squares in a row, numbered 0 to 9. Square 9 is the finish and pays 10, once, and then the race is over. Square 3 has a target that pays 1 every time you land on it, for ever. The boat can go forward or back."
+                },
+                {
+                  "type": "p",
+                  "text": "Each step of delay multiplies a reward by 0.95. This number is called the discount, and it is usually written as the Greek letter gamma. It says how patient the agent is."
+                },
+                {
+                  "type": "h",
+                  "text": "Plan A: race"
+                },
+                {
+                  "type": "p",
+                  "text": "Stand on square 3, with the target already collected. The finish is six moves away. The first five moves pay nothing, and the sixth pays 10. A reward on the first move isn't faded at all, so the sixth is faded five times:"
+                },
+                {
+                  "type": "code",
+                  "text": "10 * 0.95^5 = 7.74"
+                },
+                {
+                  "type": "h",
+                  "text": "Plan B: circle"
+                },
+                {
+                  "type": "p",
+                  "text": "Step back to square 2, which pays nothing. Step forward to square 3, which pays 1. Repeat for ever:"
+                },
+                {
+                  "type": "code",
+                  "text": "0.95 + 0.95^3 + 0.95^5 + ..."
+                },
+                {
+                  "type": "p",
+                  "text": "Each term is the last one times 0.95 squared, which is 0.9025. A never-ending sum like this has a short answer: the first term, divided by one minus the multiplier."
+                },
+                {
+                  "type": "code",
+                  "text": "0.95 / (1 - 0.9025) = 9.74"
+                },
+                {
+                  "type": "p",
+                  "text": "So circling is worth 9.74 and racing is worth 7.74. Circling wins, and it isn't close. Any good learner will find it."
+                },
+                {
+                  "type": "p",
+                  "text": "How big must the prize be before racing wins? Set the two equal:"
+                },
+                {
+                  "type": "code",
+                  "text": "prize * 0.95^5 = 9.74\nprize = 12.6"
+                },
+                {
+                  "type": "p",
+                  "text": "With a prize of 12, the boat circles for ever. With 13, it races. Nothing in the boat changed. This is why hand-tuned rewards feel so fragile. There is often a cliff like this, and you can't see it from the outside."
+                },
+                {
+                  "type": "h",
+                  "text": "Fixing it with height"
+                },
+                {
+                  "type": "p",
+                  "text": "Remove the target, since it was never what we wanted. Now there is only the finish. But if the finish is far away, a learner may wander for a very long time before it touches the prize even once. We would like to give it a hint on every move: yes, that way."
+                },
+                {
+                  "type": "p",
+                  "text": "The obvious hint is \"plus 1 for each step forward\". That can be farmed as well: forward, back, forward, back, one point every two moves."
+                },
+                {
+                  "type": "p",
+                  "text": "Here is the better idea, from Andrew Ng, Daishi Harada and Stuart Russell in 1999. Imagine that the river has a height at each square. Going up pays you. Going down costs you. Then walking in a circle earns nothing, for the same reason that you can't gain height by walking around a hill and back to your car."
+                },
+                {
+                  "type": "p",
+                  "text": "Give each square s a height, H(s). The bonus for moving from s to the next square s' is"
+                },
+                {
+                  "type": "code",
+                  "text": "bonus = 0.95 * H(s') - H(s)"
+                },
+                {
+                  "type": "p",
+                  "text": "The 0.95 has to be there, to match the fading of the rewards. Let the height be the square's number, so H(3) = 3."
+                },
+                {
+                  "type": "h",
+                  "text": "Check the loop by hand"
+                },
+                {
+                  "type": "p",
+                  "text": "Go back from 3 to 2, then forward from 2 to 3:"
+                },
+                {
+                  "type": "code",
+                  "text": "back:     0.95 * 2 - 3 = -1.10\nforward:  0.95 * 3 - 2 =  0.85"
+                },
+                {
+                  "type": "p",
+                  "text": "The second move comes one step later, so it is faded once:"
+                },
+                {
+                  "type": "code",
+                  "text": "-1.10 + 0.95 * 0.85 = -0.29"
+                },
+                {
+                  "type": "p",
+                  "text": "The loop now loses a little. It can't be farmed."
+                },
+                {
+                  "type": "h",
+                  "text": "Why it always works"
+                },
+                {
+                  "type": "p",
+                  "text": "Write out the bonuses for any three moves, through squares a, b, c, d, each with its fading:"
+                },
+                {
+                  "type": "code",
+                  "text": "      (0.95 H(b) - H(a))\n+ 0.95  * (0.95 H(c) - H(b))\n+ 0.95^2 * (0.95 H(d) - H(c))"
+                },
+                {
+                  "type": "p",
+                  "text": "Multiply it out and look for pairs. There is a plus 0.95 H(b) in the first line and a minus 0.95 H(b) in the second. They cancel. The same happens with H(c). Only the two ends survive:"
+                },
+                {
+                  "type": "code",
+                  "text": "0.95^3 * H(d) - H(a)"
+                },
+                {
+                  "type": "p",
+                  "text": "Everything in the middle has gone. Add as many moves as you like, and it still collapses to the two ends. A sum that folds up like this is called telescoping."
+                },
+                {
+                  "type": "p",
+                  "text": "Now let the walk run on until the race ends, and set the height of the finish to 0. The first part vanishes, and the total bonus is just minus H(a), where a is the square you started on. It doesn't depend on the route at all."
+                },
+                {
+                  "type": "p",
+                  "text": "That is the punchline. The bonus adds the same amount to every possible plan from where you stand. If plan A was better than plan B before, it is better by exactly the same amount now. You have changed how quickly it learns, and you can't have changed what it should learn."
+                },
+                {
+                  "type": "h",
+                  "text": "What it doesn't fix"
+                },
+                {
+                  "type": "p",
+                  "text": "Read that last line again, because it cuts both ways. If your basic reward was wrong, this keeps it wrong. Put the target back on square 3, add the height bonus, and the best plan is still to circle. The hint is safe because it can't change the answer. For the same reason, it can't repair one."
+                },
+                {
+                  "type": "p",
+                  "text": "So there are two separate jobs. First, reward only the thing you truly want, even if it is rare. Then add hints as heights, never as points for actions. Distance to the goal is the usual choice of height, and in a game you often have it already, since your pathfinding works it out."
+                }
+              ]
+            },
+            {
+              "title": "Build it yourself: a boat that won't race",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Here is that river as a program, with an agent that starts out knowing nothing. It learns by trial and error, and you can watch it find the loophole."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: boat_race.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/boat_race.py"
+                },
+                {
+                  "type": "h",
+                  "text": "A table of opinions"
+                },
+                {
+                  "type": "p",
+                  "text": "The agent keeps a table called Q, with shape (10 x 2): one row for each square and one column for each move, back or forward. Each number is an opinion: if I make this move from this square, and play well afterwards, how much will I collect in total?"
+                },
+                {
+                  "type": "p",
+                  "text": "It starts full of zeros. Every time the agent moves, it fixes one entry:"
+                },
+                {
+                  "type": "code",
+                  "text": "target = reward + 0.95 * (best number in the next row)\nQ[s, a] += 0.2 * (target - Q[s, a])"
+                },
+                {
+                  "type": "p",
+                  "text": "In words: look at what just happened, add what you think the future is worth from there, and move your old opinion a fifth of the way towards that. This is called Q-learning."
+                },
+                {
+                  "type": "p",
+                  "text": "Do one entry by hand. The table is all zeros. The boat is on square 2, goes forward, and lands on the target. The reward is 1, and the next row is still all zeros, so the target is 1. The entry goes from 0 to 0.2. If the future still looked worthless, the next visits would make it 0.36 and then 0.49, creeping up to 1."
+                },
+                {
+                  "type": "p",
+                  "text": "But the future doesn't stay worthless. Once square 2 has a good number, square 3 learns that stepping back is worth something. That makes landing on square 3 better, which lifts square 2 again. The two squares keep talking each other up. That is the loophole, forming in front of you."
+                },
+                {
+                  "type": "p",
+                  "text": "One more detail. The agent picks its favourite move 70% of the time and a random one 30% of the time. Without that, it would settle on the first thing that ever worked."
+                },
+                {
+                  "type": "h",
+                  "text": "What it learned"
+                },
+                {
+                  "type": "p",
+                  "text": "I trained ten boats, with ten different seeds, and then let each one sail from square 0:"
+                },
+                {
+                  "type": "code",
+                  "text": "buoys, prize 10:  finished 0 of 10\n0 1 2 3 2 3 2 3 2 3 2 3 2 3 ..."
+                },
+                {
+                  "type": "p",
+                  "text": "None of them finished. Here is part of what the first one believed:"
+                },
+                {
+                  "type": "code",
+                  "text": "square   back  forward\n   2     9.26   10.26\n   3     9.74    9.74\n   4    10.26    9.26\n   8     9.02   10.00"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at square 3. The maths section worked out that circling from there is worth 9.74, and the agent found the same number by itself, just by bumping around. Back and forward are tied, because the target can be farmed from either side."
+                },
+                {
+                  "type": "p",
+                  "text": "And look at square 8, one step from the finish. It does want to finish from there. It knows all about the prize. It just never has a reason to go near it."
+                },
+                {
+                  "type": "h",
+                  "text": "The prize has a cliff"
+                },
+                {
+                  "type": "code",
+                  "text": "prize 11:  finished 0 of 3\nprize 12:  finished 0 of 3\nprize 13:  finished 3 of 3\nprize 14:  finished 3 of 3"
+                },
+                {
+                  "type": "p",
+                  "text": "The maths said the switch is at 12.6, and that is where it happens."
+                },
+                {
+                  "type": "h",
+                  "text": "My guess was wrong"
+                },
+                {
+                  "type": "p",
+                  "text": "Next, I took the target away and paid 1 for every step forward. I expected the boat to shuffle back and forth and farm it. With a prize of 10, it didn't. All ten boats raced."
+                },
+                {
+                  "type": "p",
+                  "text": "The reason is simple once you see it. Going straight to the finish also collects the bonus on every single step, which is twice as fast as shuffling. The loophole was real, but the honest route paid better."
+                },
+                {
+                  "type": "p",
+                  "text": "So I cut the prize to 5:"
+                },
+                {
+                  "type": "code",
+                  "text": "forward bonus, prize 5:  finished 0 of 10\n0 1 2 3 4 5 6 7 8 7 8 7 8 7 ..."
+                },
+                {
+                  "type": "p",
+                  "text": "It races all the way to the last square before the line, and then refuses to cross it. Finishing ends the game, and ending the game ends the income. I find that one rather human."
+                },
+                {
+                  "type": "p",
+                  "text": "It is also the dangerous kind of bug. The loophole was there all along, but with a prize of 10 every test passed."
+                },
+                {
+                  "type": "h",
+                  "text": "The bonus that can't be farmed"
+                },
+                {
+                  "type": "p",
+                  "text": "The last version uses height, as in the maths section. Every move pays 0.95 times the new height minus the old one, where the height is just the square's number."
+                },
+                {
+                  "type": "code",
+                  "text": "shaping, prize 10:          finished 10 of 10\nshaping, prize 5:           finished 10 of 10\nshaping + buoys, prize 10:  finished 0 of 10"
+                },
+                {
+                  "type": "p",
+                  "text": "With the target gone, it finishes, whatever the prize. With the target still there, it circles as happily as before. The safe hint didn't rescue the bad reward, just as the maths promised."
+                },
+                {
+                  "type": "h",
+                  "text": "Change it, but guess first"
+                },
+                {
+                  "type": "p",
+                  "text": "Raise GAMMA to 0.99, so the boat is more patient. You might think patience would help it wait for the big prize. Work out the circling value with the formula before you run it. You may also need more episodes, since the numbers it has to learn are larger."
+                },
+                {
+                  "type": "p",
+                  "text": "Move the target from square 3 to square 7. The finish is now much closer. Does it still circle at a prize of 10? The arithmetic takes one line."
+                },
+                {
+                  "type": "p",
+                  "text": "Let the target pay only the first time. What do you have to add to the boat's row number so that it can tell the two cases apart? This is the best question of the three. If the agent can't see that the target is gone, no amount of training will help it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-experts",
+          "kind": "New tech",
+          "tint": "",
+          "title": "How a phone runs a model too big for it",
+          "summary": "A new model has 15 billion parameters and still fits on a phone. It keeps most of itself in storage and guesses what it will need next.",
+          "source": "OpenBMB, December 2026",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 14,
+              "y": 16,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 14,
+              "y": 42,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 14,
+              "y": 68,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 14,
+              "y": 94,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 14,
+              "y": 120,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 14,
+              "y": 146,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 14,
+              "y": 172,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 40,
+              "y": 16,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 40,
+              "y": 42,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 40,
+              "y": 68,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 40,
+              "y": 94,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 40,
+              "y": 120,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 40,
+              "y": 146,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 40,
+              "y": 172,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 66,
+              "y": 16,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 66,
+              "y": 42,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 66,
+              "y": 68,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 66,
+              "y": 94,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 66,
+              "y": 120,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 66,
+              "y": 146,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 66,
+              "y": 172,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 92,
+              "y": 16,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 92,
+              "y": 42,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 92,
+              "y": 68,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 92,
+              "y": 94,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 92,
+              "y": 120,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 92,
+              "y": 146,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 92,
+              "y": 172,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 118,
+              "y": 16,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 118,
+              "y": 42,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 118,
+              "y": 68,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 118,
+              "y": 94,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 118,
+              "y": 120,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 118,
+              "y": 146,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 118,
+              "y": 172,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 144,
+              "y": 16,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 144,
+              "y": 42,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 144,
+              "y": 68,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 144,
+              "y": 94,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 144,
+              "y": 120,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 144,
+              "y": 146,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 144,
+              "y": 172,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 170,
+              "y": 16,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 170,
+              "y": 42,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 170,
+              "y": 68,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 170,
+              "y": 94,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 170,
+              "y": 120,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 170,
+              "y": 146,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 170,
+              "y": 172,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 202 105 L 226 105",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 216 92 L 230 105 L 216 118",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 238,
+              "y": 30,
+              "w": 68,
+              "h": 150,
+              "r": 12,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 245,
+              "y": 44,
+              "w": 54,
+              "h": 118,
+              "r": 4,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 250,
+              "y": 52,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 274,
+              "y": 52,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 250,
+              "y": 79,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 274,
+              "y": 79,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 250,
+              "y": 106,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 274,
+              "y": 106,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 250,
+              "y": 133,
+              "w": 20,
+              "h": 20,
+              "r": 4,
+              "c": "red"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Your laptop has 8 GB of memory. The model you want to run takes up 9 GB. Normally the story ends there."
+            },
+            {
+              "type": "p",
+              "text": "Earlier this month a Chinese lab called OpenBMB released a model with 15 billion numbers inside it, and said it had run it on a phone in about 3 GB of memory. It wasn't slow, either: 30 word pieces a second, faster than you can read."
+            },
+            {
+              "type": "p",
+              "text": "How do you use a thing without having room for it? You find out that you never needed most of it at once."
+            },
+            {
+              "type": "h",
+              "text": "What is in the box"
+            },
+            {
+              "type": "p",
+              "text": "A language model writes by predicting the next small piece of text, called a token, again and again. Between your words and its answer sits a huge pile of numbers, fixed during training. Those are its parameters. More of them usually means it knows more, and also that it is heavier to carry around."
+            },
+            {
+              "type": "p",
+              "text": "The model is called MiniCPM5-15B-A2.5B. The name is a label on the tin. It has 15 billion parameters, and 2.5 billion of them are active for any one token."
+            },
+            {
+              "type": "h",
+              "text": "A hospital, not a genius"
+            },
+            {
+              "type": "p",
+              "text": "That gap comes from a design called mixture of experts. Think of a hospital. It may have hundreds of doctors, but you don't see them all. Someone at the front desk decides which few you need."
+            },
+            {
+              "type": "p",
+              "text": "This model is a stack of 28 layers. In 27 of them, there are 160 small networks, called experts. For each token, a tiny router gives every expert a score and wakes up the best 16. One more expert is shared, and always works. The other 144 do nothing."
+            },
+            {
+              "type": "p",
+              "text": "So the maths is cheap, because only a slice is used. But the memory isn't. The next token may want a different 16, so all the doctors have to be in the building."
+            },
+            {
+              "type": "h",
+              "text": "Or do they?"
+            },
+            {
+              "type": "p",
+              "text": "Here is the trick. Keep the experts on the phone's storage, which has plenty of room, and hold just a few in memory. When the router asks for one that isn't there, fetch it."
+            },
+            {
+              "type": "p",
+              "text": "On its own, that would be far too slow. Storage is much slower than memory, and every token wants 16 experts in each of 27 layers. So two things have to be true. Experts that were just used should be likely to be used again soon, so that keeping them pays off. And you should be able to guess the next ones early, and start fetching them before anyone asks. OpenBMB trained a small predictor to do that guessing, and packed it into the file."
+            },
+            {
+              "type": "p",
+              "text": "Your processor has played this game for decades with its caches. Games do it too. An open world never fits in memory, so the engine watches where you are heading and loads the next street before you turn the corner."
+            },
+            {
+              "type": "h",
+              "text": "Can you run it?"
+            },
+            {
+              "type": "p",
+              "text": "Yes, with some care about which version. The usual tools, llama.cpp, Ollama and LM Studio, can run the ordinary file. Squeezed down to about 4 bits per number, that is 9.12 GB, so 16 GB of memory is a sensible minimum. With Ollama it is one line:"
+            },
+            {
+              "type": "code",
+              "text": "ollama run hf.co/openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M"
+            },
+            {
+              "type": "p",
+              "text": "The version that streams experts from storage needs a special build called llama.cpp-omni. The normal llama.cpp can't open that file. The model is free to use and change, under the Apache 2.0 licence."
+            },
+            {
+              "type": "h",
+              "text": "Don't believe the box yet"
+            },
+            {
+              "type": "p",
+              "text": "The speed figures come from OpenBMB, on an iPhone 18 Pro Max, which is not a cheap phone. The page doesn't say exactly which file was used. With no limit on memory, the same phone reached 52 tokens a second. So the squeeze costs a bit less than half the speed."
+            },
+            {
+              "type": "p",
+              "text": "One outside tester gave the full-size version some real jobs. It fixed a payment bug in an app. It also tried to draw a spinning doner kebab, which came out unrecognisable. Asked for lipstick names in many languages, it produced a Tamil word that means black."
+            },
+            {
+              "type": "p",
+              "text": "That sounds about right for something small: useful, quick, and not to be left alone with your lipstick range."
+            },
+            {
+              "type": "check",
+              "text": "Only 2.5 billion of the 15 billion parameters are used for each token. Why does that make the model fast, but not automatically small in memory?",
+              "answer": "Fast, because only the chosen experts do any arithmetic. Not small, because the next token may choose different experts, so they all have to be within reach. Saving memory needs a second trick: keep most of them on storage and guess which ones to load."
+            },
+            {
+              "type": "try",
+              "text": "If you have 16 GB of memory, run the Ollama line and ask it about something you know well, then check its answers. If you have less, open Task Manager while a big game loads a new area, and watch disk and memory together. You are seeing the same idea at work."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: guess the next expert",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "How well can you do with a third of the model in memory? I wrote a toy to find out. It handles the bookkeeping only: which experts are needed, which are in memory, and how often you have to go to the disk."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: expert_cache.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/expert_cache.py"
+                },
+                {
+                  "type": "h",
+                  "text": "First, how bad is it with no trick?"
+                },
+                {
+                  "type": "p",
+                  "text": "Do this part by hand. The 4-bit file is 9.12 GB. There are 27 layers with 160 experts each, which makes 4,320 experts. Share the file out and each one is at most"
+                },
+                {
+                  "type": "code",
+                  "text": "9.12 GB / 4320 = 2.1 MB"
+                },
+                {
+                  "type": "p",
+                  "text": "A bit less in truth, because the file holds other things too. One token uses 16 experts in each of 27 layers:"
+                },
+                {
+                  "type": "code",
+                  "text": "16 * 27 = 432 experts\n432 * 2.1 MB = 0.91 GB"
+                },
+                {
+                  "type": "p",
+                  "text": "Nearly a gigabyte for every token. A decent laptop SSD reads perhaps 3 GB a second. So with nothing kept in memory, you get about 3.3 tokens a second. To reach 30, you would need to read 27 GB a second, which no phone or laptop drive can do."
+                },
+                {
+                  "type": "p",
+                  "text": "So how often must the expert already be in memory? Call that share the hit rate. Only the misses touch the disk:"
+                },
+                {
+                  "type": "code",
+                  "text": "speed = 3 / (0.91 * (1 - hit rate))"
+                },
+                {
+                  "type": "p",
+                  "text": "Put in 30 for the speed and solve. The hit rate has to be about 89%. Nine times out of ten, the thing you need must already be there. That is the target."
+                },
+                {
+                  "type": "h",
+                  "text": "A made-up router"
+                },
+                {
+                  "type": "p",
+                  "text": "I don't have the real model's choices, so I invented some. There are eight topics. Each topic likes some experts more than others. Every token gives each expert a score, made of the topic's liking plus some fresh noise, and the best 16 win. The topic changes about every 200 tokens."
+                },
+                {
+                  "type": "p",
+                  "text": "One knob, called taste, decides how much the topic matters compared with the noise. At zero, every token picks 16 experts at random. At three, tokens on the same topic pick mostly the same ones."
+                },
+                {
+                  "type": "code",
+                  "text": "score = taste * liking[topic] + noise\nchosen = np.argsort(-score)[:16]"
+                },
+                {
+                  "type": "p",
+                  "text": "Here liking has shape (8 x 160): one row for each topic, one column for each expert. The row for the current topic has shape (160), and so does the score."
+                },
+                {
+                  "type": "h",
+                  "text": "Two ways to decide what stays"
+                },
+                {
+                  "type": "p",
+                  "text": "The first is the classic. Keep whatever was used most recently, and throw out what has been idle for longest. It is called LRU, for least recently used, and it is everywhere in computing."
+                },
+                {
+                  "type": "p",
+                  "text": "The second gives each expert a score. The score fades by 3% at each token, and goes up by 1 when the expert is used. Keep the highest scores. It is a guess about the future, made from habit:"
+                },
+                {
+                  "type": "code",
+                  "text": "score *= 0.97\nscore[used] += 1"
+                },
+                {
+                  "type": "h",
+                  "text": "What came out"
+                },
+                {
+                  "type": "p",
+                  "text": "Here is the hit rate with room for 53 of the 160 experts, which is a third. I averaged five random runs."
+                },
+                {
+                  "type": "code",
+                  "text": "                recent   scores   tokens/second\nrandom            30%      33%         4.9\nsome habit        73%      79%        16.0\nstrong habit      98%      97%       122.7"
+                },
+                {
+                  "type": "p",
+                  "text": "The first row is a useful sanity check. If the choices are random, no cleverness helps. A third of the experts in memory gives you a third of the hits. All of the magic comes from habit in the data, and none of it from the cache."
+                },
+                {
+                  "type": "p",
+                  "text": "With some habit, a third of the memory gives you 79% of the hits. That sounds wonderful. Now look at the speed: 16 tokens a second. The target was 89%, and those last ten points are worth nearly half the speed."
+                },
+                {
+                  "type": "p",
+                  "text": "Look at the formula again to see why. Going from 0% to 50% doubles the speed. Going from 90% to 95% doubles it as well. At the top end, every single miss hurts."
+                },
+                {
+                  "type": "h",
+                  "text": "The bit I didn't expect"
+                },
+                {
+                  "type": "p",
+                  "text": "I assumed the scores would always beat plain LRU. When memory is tight, they do, by a mile. With some habit and room for only 16 experts, scores get 43% and LRU gets 19%."
+                },
+                {
+                  "type": "p",
+                  "text": "That low number has a reason. Room for 16, and each token uses 16. So one odd token wipes out the whole memory, including the regulars who will be needed again a moment later. LRU has no idea that somebody is a regular."
+                },
+                {
+                  "type": "p",
+                  "text": "But with strong habit and room for 32 or 53, LRU wins, by a point or two. When the topic changes, LRU forgets the old crowd at once. The scores hold on to them out of loyalty, until they fade. Good memory is a weakness on the day everything changes."
+                },
+                {
+                  "type": "h",
+                  "text": "What the toy leaves out"
+                },
+                {
+                  "type": "p",
+                  "text": "Two things matter here. The real system also has its small trained predictor. It can look at the token being worked on right now, so it can see a change of topic coming, while both of mine only look backwards. And the real one can fetch in the background while other work goes on, so a miss that was guessed early costs almost nothing. My speed formula makes you wait for every byte."
+                },
+                {
+                  "type": "p",
+                  "text": "It also treats the disk as if it could deliver tiny pieces at full speed. Real drives do better with one large read than with many small ones. That is probably why OpenBMB went to the trouble of putting the experts in a new order inside the file."
+                },
+                {
+                  "type": "h",
+                  "text": "Change it, but guess first"
+                },
+                {
+                  "type": "p",
+                  "text": "Set fade to 0.5, then to 0.999. One forgets almost at once and the other hardly ever. Which hurts more when topics change every 200 tokens?"
+                },
+                {
+                  "type": "p",
+                  "text": "Set stay to 10, so the topic changes all the time. Does LRU's small win grow, or does everything collapse?"
+                },
+                {
+                  "type": "p",
+                  "text": "Then write a better guesser. You are allowed to peek at one thing: the current topic. Learn which experts each topic likes as you go, and load those the moment the topic changes. See how close you can get to 89% with room for 53. That is a small version of what the real predictor is for."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-baba",
+          "kind": "Game",
+          "tint": "",
+          "title": "The wall only stops you because a sentence says so",
+          "summary": "In Baba Is You, the rules are blocks lying on the floor. Push one word away and the wall is not solid any more.",
+          "source": "Arvi Teikari (Hempuli), 2019",
+          "url": "https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 14,
+              "y": 22,
+              "w": 84,
+              "h": 84,
+              "r": 10,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 112,
+              "y": 22,
+              "w": 84,
+              "h": 84,
+              "r": 10,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 26,
+              "y": 36,
+              "w": 28,
+              "h": 14,
+              "r": 2,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 58,
+              "y": 36,
+              "w": 28,
+              "h": 14,
+              "r": 2,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 26,
+              "y": 56,
+              "w": 12,
+              "h": 14,
+              "r": 2,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 42,
+              "y": 56,
+              "w": 28,
+              "h": 14,
+              "r": 2,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 74,
+              "y": 56,
+              "w": 12,
+              "h": 14,
+              "r": 2,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 26,
+              "y": 76,
+              "w": 28,
+              "h": 14,
+              "r": 2,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 58,
+              "y": 76,
+              "w": 28,
+              "h": 14,
+              "r": 2,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 130,
+              "y": 44,
+              "w": 48,
+              "h": 12,
+              "r": 2,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 130,
+              "y": 70,
+              "w": 48,
+              "h": 12,
+              "r": 2,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 214 26 L 290 26 L 290 102 L 214 102 Z",
+              "c": "ink",
+              "w": 4,
+              "dash": true
+            },
+            {
+              "t": "box",
+              "x": 210,
+              "y": 116,
+              "w": 84,
+              "h": 84,
+              "r": 10,
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 238 130 L 266 130 L 282 146 L 282 170 L 266 186 L 238 186 L 222 170 L 222 146 Z",
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 234,
+              "y": 152,
+              "w": 36,
+              "h": 12,
+              "r": 2,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 252,
+              "y": 66,
+              "r": 32,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 234 92 L 232 112",
+              "c": "ink",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 270 92 L 272 112",
+              "c": "ink",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 241,
+              "y": 64,
+              "r": 7,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 263,
+              "y": 64,
+              "r": 7,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 242,
+              "y": 68,
+              "r": 3,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 264,
+              "y": 68,
+              "r": 3,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 34 194 L 34 128",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 38 126 L 88 145 L 38 164 Z",
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 104 186 L 192 186",
+              "c": "ink",
+              "w": 6,
+              "dash": true
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "There is a wall between you and the flag. You can't climb it or break it. But somewhere on the floor lie three blocks with words on them: WALL, IS, STOP."
+            },
+            {
+              "type": "p",
+              "text": "Push one of them out of line. Now walk through the wall."
+            },
+            {
+              "type": "p",
+              "text": "That is Baba Is You, and I don't know another game that does so much with so little. Every rule of the level is lying on the floor, written in blocks that you can push around. ROCK IS PUSH means rocks can be pushed. FLAG IS WIN means that touching the flag wins. Break a sentence and that rule is gone. Build a new one and it is true at once."
+            },
+            {
+              "type": "p",
+              "text": "Even the sentence that makes you the player is there: BABA IS YOU. Change it to ROCK IS YOU and you are the rock. Break it completely, and nobody is anybody. You sit there, looking at a level with no you in it, until you press undo."
+            },
+            {
+              "type": "h",
+              "text": "A weekend idea"
+            },
+            {
+              "type": "p",
+              "text": "Arvi Teikari, a student in Helsinki who makes games as Hempuli, built the first version for the Nordic Game Jam in 2017. A jam gives you a theme and a couple of days. The theme that year was \"Not There\". He won it."
+            },
+            {
+              "type": "p",
+              "text": "The full game came out two years later, in March 2019, with more than 200 levels in its main set. It has won design awards at the Independent Games Festival, the D.I.C.E. Awards and the Game Developers Choice Awards."
+            },
+            {
+              "type": "h",
+              "text": "The mistake he had to fix"
+            },
+            {
+              "type": "p",
+              "text": "At first, he assumed that one square could hold only one word. But this is a game where players can switch off the rules that keep things apart. So they could put two words on the same square."
+            },
+            {
+              "type": "p",
+              "text": "Then a sentence isn't a sentence any more. If two words share the middle square, two sentences run through it, and the game has to read both. Rewriting that part became one of the bigger jobs of the whole project."
+            },
+            {
+              "type": "p",
+              "text": "It is a good warning. When players can edit the rules, everything you took for granted is a rule too."
+            },
+            {
+              "type": "h",
+              "text": "How big is the box?"
+            },
+            {
+              "type": "p",
+              "text": "Here is a sign of how deep it goes. Jonathan Geller, at Williams College, proved that a slightly changed version of the game is undecidable. That means no program could ever exist that looks at any level and always tells you correctly whether it can be solved. The change he needed was one endlessly long corridor. An ordinary level, with edges, can always be settled in principle, because there are only so many ways to arrange the blocks. There may just be far too many to try."
+            },
+            {
+              "type": "h",
+              "text": "How I would build it"
+            },
+            {
+              "type": "p",
+              "text": "This is my sketch, not how the real one is made. The secret is to give your objects no behaviour at all. A wall doesn't know that it is solid. It is just a picture with the name \"wall\"."
+            },
+            {
+              "type": "p",
+              "text": "All the behaviour lives in one table, which says which names have which powers. After each move, throw the table away. Look at every IS block, check the squares on either side of it, and write the table again. In Unity it could look like this. I haven't run this snippet, so treat it as a plan:"
+            },
+            {
+              "type": "code",
+              "text": "HashSet<(string noun, string power)> rules;\n\nbool Has(Thing t, string power) {\n    string name = t.isWord ? \"TEXT\" : t.noun;\n    return rules.Contains((name, power));\n}"
+            },
+            {
+              "type": "p",
+              "text": "Start with (\"TEXT\", \"PUSH\") always in the table, so that words can be pushed. Then movement never asks \"is this a wall?\" It asks \"does this thing have STOP?\""
+            },
+            {
+              "type": "p",
+              "text": "You get two gifts. Undo is easy, because a level is only a list of names and positions, so you can save a copy before each move. And the surprises are free. You never have to write code for \"the player becomes a rock\". It just falls out."
+            },
+            {
+              "type": "p",
+              "text": "The hard part isn't the code. It is making levels where the player can do almost anything, and still has to be clever."
+            },
+            {
+              "type": "check",
+              "text": "Why is it better to rebuild the whole table of rules after a move than to change just the rule that was broken?",
+              "answer": "Because one push can break and make several sentences at once, across and down. Rebuilding from the board can't get out of step with what the player sees. It is also cheap, since you only need to do it when a word has moved."
+            },
+            {
+              "type": "try",
+              "text": "Draw a 7 by 5 level on squared paper and cut out small paper words: BABA, IS, YOU, WALL, IS, STOP, FLAG, IS, WIN. Lay it out so that breaking WALL IS STOP is the only way through. Hand it to a friend, and count how many solutions they find that you didn't plan."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: a solver that outwits you",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "I wrote a tiny version of this game in Python, about 140 lines, and then wrote a solver to test my levels. The solver found an answer to one of them that I hadn't thought of. I still think it is better than mine."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: tiny_baba.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/tiny_baba.py"
+                },
+                {
+                  "type": "h",
+                  "text": "The board is a set"
+                },
+                {
+                  "type": "p",
+                  "text": "Each square is one letter. Capital letters are words, and small letters are things. So B, I, Y in a row spells \"Baba is You\", and b is Baba. V stands for win, and S for stop."
+                },
+                {
+                  "type": "code",
+                  "text": ".....w....\n.WIS.w....\n.....w....\n.b...w..f.\n.....w....\nBIY..w.FIV"
+                },
+                {
+                  "type": "p",
+                  "text": "The whole game position is a set of triples: x, y, letter. That is all. There is no player object and no wall object. A set is handy because Python can compare two of them and use them as dictionary keys, and the solver will need that."
+                },
+                {
+                  "type": "h",
+                  "text": "Reading the rules"
+                },
+                {
+                  "type": "p",
+                  "text": "Find every I on the board. Look left and right of it, then above and below. If there is a thing-word on one side and a word on the other, that is a rule:"
+                },
+                {
+                  "type": "code",
+                  "text": "for dx, dy in ((1, 0), (0, 1)):\n    for a in at.get((x - dx, y - dy), ()):\n        for b in at.get((x + dx, y + dy), ()):\n            if a in \"BWFR\": rules.add((a, b))"
+                },
+                {
+                  "type": "p",
+                  "text": "The two inner loops look odd, since a square normally holds one word. That is the lesson from the article. Two words can end up on one square, so ask for all of them. Here it costs nothing."
+                },
+                {
+                  "type": "h",
+                  "text": "One move"
+                },
+                {
+                  "type": "p",
+                  "text": "Find everything that is You. For each of them, look at the next square in that direction. If something there has Stop, nobody moves. If something there can be pushed, add it to the chain and look one square further. If the chain reaches a free square, everything in it moves one step."
+                },
+                {
+                  "type": "p",
+                  "text": "Then read the rules again and check whether something that is You stands on something that is Win."
+                },
+                {
+                  "type": "h",
+                  "text": "Now let the computer play"
+                },
+                {
+                  "type": "p",
+                  "text": "The solver is a breadth-first search. Start with the opening position. Make every possible move from it, four of them. Then every move from each of those, and so on. Remember every position you have seen, so you never explore one twice. The first time you win, you have found the shortest solution, because you tried all the shorter ones first."
+                },
+                {
+                  "type": "code",
+                  "text": "state = queue.popleft()\nfor key in \"wasd\":\n    after = move(state, key)\n    if after not in came:\n        came[after] = (state, key)\n        queue.append(after)"
+                },
+                {
+                  "type": "p",
+                  "text": "It knows nothing about the game. It just never gets bored."
+                },
+                {
+                  "type": "h",
+                  "text": "Level 1: no surprises"
+                },
+                {
+                  "type": "p",
+                  "text": "In the level above, the rule WALL IS STOP lies out in the open. The solver walks up, knocks the W out of the sentence, comes back down and strolls through the wall. It takes 11 moves, and it looked at 4,182 positions to be sure that nothing shorter works."
+                },
+                {
+                  "type": "h",
+                  "text": "Level 2: my clever idea"
+                },
+                {
+                  "type": "p",
+                  "text": "This time I put WALL IS STOP in the top corner, where you can't get behind it to push. The way out is to stop being Baba."
+                },
+                {
+                  "type": "code",
+                  "text": "WIS..w....\n.....w....\n.b...w.f.r\nBIY..w....\nF.I..w....\n.....w.RIV"
+                },
+                {
+                  "type": "p",
+                  "text": "The flag, f, is outside the wall, next to a rock, r. And ROCK IS WIN. So if you become the flag, you are already out."
+                },
+                {
+                  "type": "p",
+                  "text": "My plan was this. Below the sentence BABA IS YOU there is an F, a gap and a spare I. Walk round and push the I left, next to the F. Then climb up and push the Y down, so it lands at the end of that row. In one push, BABA IS YOU breaks and FLAG IS YOU appears. I was proud of that."
+                },
+                {
+                  "type": "p",
+                  "text": "The solver said: ddsssaaawdd. It takes 11 moves, and it never touches my spare I."
+                },
+                {
+                  "type": "p",
+                  "text": "It walks all the way round to the bottom left corner, stands under the F, and pushes it up. The F shoves the B out of the top of the column and takes its place. BABA IS YOU has become FLAG IS YOU, with a single push at the front of the sentence instead of the back. Then the flag takes two steps to the right and touches the rock."
+                },
+                {
+                  "type": "p",
+                  "text": "I had put the letter there myself. I just never saw it."
+                },
+                {
+                  "type": "h",
+                  "text": "Level 3: there is no flag"
+                },
+                {
+                  "type": "code",
+                  "text": "b.....w\n.WIS.V.\n.......\nBIY...."
+                },
+                {
+                  "type": "p",
+                  "text": "No flag, no rock, and nothing says how to win. Look at it for a minute before you read on."
+                },
+                {
+                  "type": "p",
+                  "text": "There is a loose V. The only thing on the board that isn't you is one piece of wall. So make the wall the goal. The solver knocks the S out of WALL IS STOP, goes round to the other side of the V, and pushes it left into the gap. WALL IS WIN. Then it steps onto the wall. That is 14 moves, after 33,806 positions."
+                },
+                {
+                  "type": "h",
+                  "text": "The wall you can't push"
+                },
+                {
+                  "type": "p",
+                  "text": "That last number is a warning. The board has 28 squares and seven words, and it already took tens of thousands of positions. My first version of this level was only a bit bigger, 10 by 5. The solver gave up after 400,000 positions without an answer. Each loose word multiplies the number of positions by roughly the number of empty squares. This is why the solver is good for small levels and hopeless for big ones."
+                },
+                {
+                  "type": "p",
+                  "text": "It is still a very useful tool for a designer. If it finds a shorter answer than yours, you have learned something about your level. Often, the best thing to do is keep its solution and throw away your own."
+                },
+                {
+                  "type": "h",
+                  "text": "Change it, but guess first"
+                },
+                {
+                  "type": "p",
+                  "text": "You can play the levels yourself: python tiny_baba.py play 2."
+                },
+                {
+                  "type": "p",
+                  "text": "Fix level 2 so that my plan is the only one. You could move the F by one square. Run the solver again, and see if it finds a third way. It may."
+                },
+                {
+                  "type": "p",
+                  "text": "Add a new power: K, for sink. When something steps onto a thing that is Sink, both disappear. Where in the move function does it belong, before or after the rules are read again?"
+                },
+                {
+                  "type": "p",
+                  "text": "Then try the hardest one. Make two Babas. Both move at once, because both are You. How many positions does level 1 need now?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-oklo",
+          "kind": "Wildcard",
+          "tint": "",
+          "title": "The nuclear reactor that nobody built",
+          "summary": "In 1972, some uranium was missing from African ore. It had been burned two billion years ago, by a reactor made of rock and water.",
+          "source": "Scientific American on Oklo",
+          "url": "https://www.scientificamerican.com/article/ancient-nuclear-reactor/",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "fill",
+              "d": "M 0 92 Q 80 70 159 88 Q 240 104 318 84 L 318 210 L 0 210 Z",
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 0 124 Q 80 104 130 118",
+              "c": "card",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 188 122 Q 250 134 318 116",
+              "c": "card",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 0 190 Q 80 176 159 190 Q 240 202 318 186",
+              "c": "card",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 84 156 Q 159 112 234 156 Q 159 200 84 156 Z",
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 122,
+              "y": 156,
+              "r": 7,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 150,
+              "y": 146,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 150,
+              "y": 168,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 178,
+              "y": 146,
+              "r": 7,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 182,
+              "y": 167,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 206,
+              "y": 156,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 159 128 L 159 84",
+              "c": "white",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 84 L 159 62",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 44,
+              "r": 20,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 182,
+              "y": 30,
+              "r": 17,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 136,
+              "y": 28,
+              "r": 18,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 160,
+              "y": 20,
+              "r": 16,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 60 66 Q 48 52 60 40 Q 72 28 60 14",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 258 66 Q 246 52 258 40 Q 270 28 258 14",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "In May 1972, at a nuclear fuel plant in the south of France, a routine measurement came out slightly wrong."
+            },
+            {
+              "type": "p",
+              "text": "Uranium comes in two main kinds. Almost all of it is uranium-238. A small part is uranium-235, the kind that keeps a reactor going. That small part is always 0.720%. It is the same in ore from any country. It is the same in rocks from the Moon, and in meteorites."
+            },
+            {
+              "type": "p",
+              "text": "The sample said 0.717%."
+            },
+            {
+              "type": "p",
+              "text": "You might shrug at that. The people at the plant couldn't. Uranium-235 can be made into bombs, so every gram has to be accounted for. When they followed the problem back, they found it in shipment after shipment. About 200 kilograms of uranium-235 were missing, enough for roughly half a dozen bombs."
+            },
+            {
+              "type": "h",
+              "text": "Following the ore"
+            },
+            {
+              "type": "p",
+              "text": "The first idea was a mix-up. Perhaps some used-up uranium from another plant had got into the pipes. But the oddity was in stored samples from every batch, at every stage, all the way back to the mill. It had come out of the ground like that."
+            },
+            {
+              "type": "p",
+              "text": "The ore was from Oklo, a mine in Gabon, in West Africa. When they drilled there, they found patches with much less uranium-235 than any natural rock should have. One sample was down to 0.44%."
+            },
+            {
+              "type": "p",
+              "text": "There is only one thing we know of that uses up uranium-235 like that. It is what happens inside a nuclear reactor."
+            },
+            {
+              "type": "h",
+              "text": "The ash was still there"
+            },
+            {
+              "type": "p",
+              "text": "When a uranium atom splits, it leaves pieces behind, in a very particular mix. One of the pieces is a metal called neodymium. The neodymium in ordinary rock has one recipe of light and heavy atoms. The neodymium from a reactor has quite another."
+            },
+            {
+              "type": "p",
+              "text": "The neodymium at Oklo had the reactor recipe."
+            },
+            {
+              "type": "p",
+              "text": "So it was true. About two billion years ago, before there were animals or even plants on land, a nuclear reactor had started up inside the rock, all by itself. It wasn't just one, either. In the end, 16 separate reactor zones were found at Oklo and a place next to it."
+            },
+            {
+              "type": "h",
+              "text": "How to build a reactor by accident"
+            },
+            {
+              "type": "p",
+              "text": "You need a lot of uranium in one spot, in a seam at least half a metre or so thick. Tiny living things helped with that. They had begun to fill the air and water with oxygen, and uranium dissolves in water that has oxygen in it. Rivers carried it along until they met mud with no oxygen, where it dropped out and piled up."
+            },
+            {
+              "type": "p",
+              "text": "You also need something to slow down the neutrons, the small particles that fly out of one splitting atom and split the next. Fast ones mostly miss. Water slows them nicely, and there was water in the ground."
+            },
+            {
+              "type": "p",
+              "text": "Then the reactor ran itself, and this is the best part. When the rock got hot, the water boiled away. Without water, the neutrons were too fast, and the reaction stopped. The rock cooled, water seeped back, and it started again."
+            },
+            {
+              "type": "p",
+              "text": "From tiny amounts of gas trapped in the minerals, scientists later worked out the rhythm. It was on for about half an hour, then off for at least two and a half hours. It kept this up for hundreds of thousands of years."
+            },
+            {
+              "type": "p",
+              "text": "It wasn't powerful. On average it probably gave less than 100 kilowatts, enough for a few dozen toasters."
+            },
+            {
+              "type": "h",
+              "text": "Why it matters now"
+            },
+            {
+              "type": "p",
+              "text": "People who have to bury nuclear waste find this place very interesting. It is an experiment that nobody could ever run: leave reactor waste in wet rock for two billion years and see what moves. The plutonium made there seems to have stayed almost exactly where it was. That is encouraging, but it is one place with its own kind of rock. It doesn't prove that every site would do as well."
+            },
+            {
+              "type": "p",
+              "text": "There is one question left. If it was that easy, why doesn't it happen today? The uranium is still in the ground, and so is the water. The answer is that the uranium has gone stale. The next section shows how stale, with nothing more than halving."
+            },
+            {
+              "type": "check",
+              "text": "Why did the water act as an automatic safety switch?",
+              "answer": "Water slowed the neutrons down enough to split more atoms. When the reactor got too hot, the water boiled away, the neutrons stayed fast, and the reaction died down. It could only start again once the rock had cooled and the water had come back."
+            },
+            {
+              "type": "try",
+              "text": "Simulate it in twenty lines of Python. Keep two numbers, heat and water. While there is water, heat rises. Above a limit, the water boils off, and while there is none, heat falls. Let the water return only below a lower limit. Plot the heat and change the two limits until it is on for 30 minutes and off for 150."
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: why it can't happen today",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Here is the picture first. You have two piles of sand, and both are leaking. One leaks quickly and the other slowly. Today the fast one is nearly empty. So if you run the film backwards, the fast pile grows much more quickly than the slow one. Far enough back, it was a real share of the total."
+                },
+                {
+                  "type": "p",
+                  "text": "The fast pile is uranium-235. The slow one is uranium-238."
+                },
+                {
+                  "type": "h",
+                  "text": "Halving"
+                },
+                {
+                  "type": "p",
+                  "text": "Radioactive atoms don't get old. Each one has the same chance of breaking up this year as it had last year, whatever has happened to it so far. The result is that a pile halves in a fixed time, and then halves again in the same time. That is its half-life:"
+                },
+                {
+                  "type": "code",
+                  "text": "uranium-235:   704 million years\nuranium-238: 4,468 million years"
+                },
+                {
+                  "type": "p",
+                  "text": "The second one is about the age of the Earth. So roughly half of the uranium-238 the planet started with is still here. The uranium-235 has been halved more than six times."
+                },
+                {
+                  "type": "h",
+                  "text": "Going back two billion years"
+                },
+                {
+                  "type": "p",
+                  "text": "Take 10,000 uranium atoms from today's ground. At 0.72%, 72 of them are uranium-235, and the other 9,928 are uranium-238."
+                },
+                {
+                  "type": "p",
+                  "text": "How many half-lives fit into 2,000 million years?"
+                },
+                {
+                  "type": "code",
+                  "text": "uranium-235: 2000 / 704  = 2.84\nuranium-238: 2000 / 4468 = 0.448"
+                },
+                {
+                  "type": "p",
+                  "text": "Going forwards, each half-life divides by 2. Going backwards, it multiplies by 2. So the piles were once this much bigger:"
+                },
+                {
+                  "type": "code",
+                  "text": "uranium-235: 2^2.84  = 7.16 times\nuranium-238: 2^0.448 = 1.36 times"
+                },
+                {
+                  "type": "p",
+                  "text": "Now put the atoms back:"
+                },
+                {
+                  "type": "code",
+                  "text": "uranium-235: 72   * 7.16 = 516\nuranium-238: 9928 * 1.36 = 13,540\n\nshare = 516 / (516 + 13,540) = 3.7%"
+                },
+                {
+                  "type": "p",
+                  "text": "There it is. When Oklo was running, natural uranium held about 3.7% of the useful kind. The usual statement is \"about 3%\", which fits a slightly later date. At 1.75 billion years ago, the same sum gives almost exactly 3%."
+                },
+                {
+                  "type": "p",
+                  "text": "Why is that number so interesting? Because the fuel for most of today's power stations is enriched, at great expense, to somewhere between 3% and 5%. Two billion years ago, that was simply what uranium was like. The whole planet was sitting on reactor fuel."
+                },
+                {
+                  "type": "h",
+                  "text": "A single formula"
+                },
+                {
+                  "type": "p",
+                  "text": "You don't need to go through atoms each time. Look at the ratio of the two piles, r, which today is 0.72 / 99.28 = 0.00725. Each pile grows by its own power of 2, so the ratio grows by the difference of the powers:"
+                },
+                {
+                  "type": "code",
+                  "text": "r(t) = 0.00725 * 2^(t/704 - t/4468)"
+                },
+                {
+                  "type": "p",
+                  "text": "with t in millions of years. For t = 2000, the power is 2.84 - 0.448 = 2.39, and 2^2.39 is 5.25. That gives r = 0.0381. To turn a ratio into a share, use r / (1 + r), which is 3.7% again."
+                },
+                {
+                  "type": "p",
+                  "text": "You could write the same thing with e and a decay rate. It is the same curve. Powers of 2 are just easier to feel."
+                },
+                {
+                  "type": "h",
+                  "text": "So why not earlier?"
+                },
+                {
+                  "type": "p",
+                  "text": "By this logic, it should have been even easier three billion years ago. The formula says 8%. Why aren't there older reactors?"
+                },
+                {
+                  "type": "p",
+                  "text": "Because the other ingredient was missing. Uranium only gets gathered into rich seams if water can dissolve it and carry it. That needs oxygen, and there was hardly any until living things started to make it, a little more than two billion years ago."
+                },
+                {
+                  "type": "p",
+                  "text": "So there was a window. Before it, the uranium was strong enough but spread too thin. After it, the uranium was gathered but too weak. In between, for a while, both were true. Oklo is the proof that at least one place made use of it."
+                },
+                {
+                  "type": "h",
+                  "text": "How much burned?"
+                },
+                {
+                  "type": "p",
+                  "text": "There is one more check worth doing, because it joins two numbers from different kinds of evidence. The total energy released has been estimated at 15,000 megawatt-years. How much uranium has to split to give that?"
+                },
+                {
+                  "type": "p",
+                  "text": "First turn it into joules. A megawatt is a million joules each second, and a year is 31.56 million seconds:"
+                },
+                {
+                  "type": "code",
+                  "text": "15,000 * 10^6 * 3.156 * 10^7 = 4.73 * 10^17 joules"
+                },
+                {
+                  "type": "p",
+                  "text": "One splitting atom gives about 200 million electronvolts, which is 3.2 * 10^-11 joules. So the number of atoms is"
+                },
+                {
+                  "type": "code",
+                  "text": "4.73 * 10^17 / 3.2 * 10^-11 = 1.48 * 10^28"
+                },
+                {
+                  "type": "p",
+                  "text": "Each weighs 235 atomic units, or 3.9 * 10^-25 kilograms. Multiply, and you get about 5,800 kilograms."
+                },
+                {
+                  "type": "p",
+                  "text": "The published estimate is about six tons of uranium-235 used up. The two agree. That is a good feeling, and it is worth chasing whenever you read a big number: find a second road to it."
+                },
+                {
+                  "type": "p",
+                  "text": "But wait. The article said 200 kilograms were missing. Why not six tons? Because the 200 kilograms were missing only from the ore that had already been dug up and sent to the mill by the middle of 1972. That was the clue. The six tons are the crime."
+                },
+                {
+                  "type": "h",
+                  "text": "Spread over time"
+                },
+                {
+                  "type": "p",
+                  "text": "Last one. Divide the energy by the time it took. The reactors ran for hundreds of thousands of years. Try 300,000:"
+                },
+                {
+                  "type": "code",
+                  "text": "15,000 megawatt-years / 300,000 years = 0.05 megawatts"
+                },
+                {
+                  "type": "p",
+                  "text": "That is 50 kilowatts, about the engine of a small car. It is an average, with the long pauses included. If it was on for 30 minutes in every 180, that is one sixth of the time, so while it was on, it gave perhaps six times as much. It was still tiny."
+                },
+                {
+                  "type": "p",
+                  "text": "A large modern power station makes about 3,000 megawatts of heat. It would release the same energy as all of Oklo in five years."
+                },
+                {
+                  "type": "h",
+                  "text": "Your turn"
+                },
+                {
+                  "type": "p",
+                  "text": "Go forwards instead. What share of uranium-235 will be left in another 704 million years? Halving 0.72% gives 0.36%, but that isn't quite right, because the other pile shrinks a little as well. Work out how much, using the formula with a negative t."
+                },
+                {
+                  "type": "p",
+                  "text": "Then find the date when natural uranium was at 5%. Take the logarithm in base 2 of both sides, and it falls out in two lines. You should land close to 2.4 billion years ago. That is close to the time when oxygen was first building up in the air. Imagine if both had come together a little sooner."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-abort",
+          "kind": "Long read",
+          "tint": "",
+          "title": "61 key presses to save a Moon landing",
+          "summary": "A loose bit of solder kept telling Apollo 14 to give up. The program could not be changed, so a 27-year-old taught the crew to lie to it.",
+          "source": "Don Eyles; Apollo Lunar Surface Journal",
+          "url": "https://www.doneyles.com/LM/Tales.html",
+          "minutes": 9,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 14,
+              "y": 38,
+              "w": 196,
+              "h": 160,
+              "r": 16,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 112,
+              "y": 118,
+              "r": 64,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 112,
+              "y": 118,
+              "r": 54,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 32,
+              "y": 56,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 192,
+              "y": 56,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 32,
+              "y": 180,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 192,
+              "y": 180,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "fill",
+              "d": "M 216 92 L 240 85 L 224 67 Z",
+              "c": "red"
+            },
+            {
+              "t": "fill",
+              "d": "M 227 63 L 286 6 L 308 29 L 246 84 Z",
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 237 73 L 297 18",
+              "c": "card",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 240 118 L 268 124",
+              "c": "red",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 234 144 L 258 162",
+              "c": "red",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 176 30 L 172 10",
+              "c": "red",
+              "w": 7,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "In February 1971, two men were circling the Moon in a small, thin-walled lander. In a few hours they would fire its engine and go down. And the computer had just been told to abort the landing."
+            },
+            {
+              "type": "p",
+              "text": "Alan Shepard and Ed Mitchell hadn't touched the button. But the computer was receiving the signal, and it came four times: abort. Tapping the panel around the button with a pen made it go away."
+            },
+            {
+              "type": "p",
+              "text": "Then it came back."
+            },
+            {
+              "type": "p",
+              "text": "The best guess was a tiny loose ball of solder inside the switch, drifting about in zero gravity. Whenever it touched the wrong two bits of metal, the button was pressed. There was no way to open the switch. The mission was Apollo 14, the first since Apollo 13 had nearly killed its crew. And the landing would shake the lander hard."
+            },
+            {
+              "type": "h",
+              "text": "What the button does"
+            },
+            {
+              "type": "p",
+              "text": "While the lander was just circling, a false abort did no harm. The computer only cared about that button during the descent. But from the moment the engine lit, it would check the button four times a second. One touch of the solder ball, and it would do exactly what it was built to do. It would stop the landing and fly them back up to orbit."
+            },
+            {
+              "type": "p",
+              "text": "There would be no second try. There wasn't the fuel for one."
+            },
+            {
+              "type": "p",
+              "text": "So the task was clear enough. Tell the computer to ignore the button. The trouble was how."
+            },
+            {
+              "type": "h",
+              "text": "You can't change the program"
+            },
+            {
+              "type": "p",
+              "text": "Today you would send a patch. That wasn't possible. The program of the lunar module's computer was woven, by hand, as copper wires running through or around small magnetic rings. A wire through the ring was a one. A wire around it was a zero. There were 36,000 words of it, and each one was as fixed as knitting."
+            },
+            {
+              "type": "p",
+              "text": "What the crew could change was the small working memory, 2,000 words. They had a keypad with digits and a few special keys. With the right codes, they could write a number straight into any place in that memory, while the program was running."
+            },
+            {
+              "type": "p",
+              "text": "It is a bit like repairing a game when you can't touch the code, but somebody has left the debug console open."
+            },
+            {
+              "type": "h",
+              "text": "The man who wrote it"
+            },
+            {
+              "type": "p",
+              "text": "The problem landed at the lab at MIT where the software had been written. A colleague walked into the office of Don Eyles, who was 27, and told him. Eyles was the right person. He had written the part that watched the abort button."
+            },
+            {
+              "type": "p",
+              "text": "There is a popular version of this story in which he is dragged out of bed. He wasn't. He was at work, and wide awake."
+            },
+            {
+              "type": "p",
+              "text": "They had between three and four hours. The answer had to be found, tested on simulators, checked in Houston, read up to the lander by radio and typed in by hand. If they missed the time, the landing was off."
+            },
+            {
+              "type": "h",
+              "text": "The first idea"
+            },
+            {
+              "type": "p",
+              "text": "The code had a safety catch. It was a single bit, a flag called LETABORT. When it was 1, aborts were allowed. When it was 0, the program didn't care about the button."
+            },
+            {
+              "type": "p",
+              "text": "So the first idea was the obvious one. Set LETABORT to 0. The crew could do that with a few keys."
+            },
+            {
+              "type": "p",
+              "text": "But Eyles knew the rest of the code. The program that lit the engine also set LETABORT to 1, about two tenths of a second after ignition. That was on purpose: from then on, the crew should be able to abort. So clearing the flag beforehand was useless. The program would simply switch it back on."
+            },
+            {
+              "type": "p",
+              "text": "They could clear it afterwards, by hand. But typing takes time. For several seconds, with the engine running and everything shaking, the button would be live. One touch of the solder in that gap, and it was over."
+            },
+            {
+              "type": "h",
+              "text": "The lie"
+            },
+            {
+              "type": "p",
+              "text": "He needed something that would hold during that gap. He went through the code that watched the button, and found it."
+            },
+            {
+              "type": "p",
+              "text": "Before starting an abort, the program asked one more question. Is an abort already going on? It would be foolish to start a second abort in the middle of the first. So if one was already running, it ignored the button."
+            },
+            {
+              "type": "p",
+              "text": "How did it know? It looked at one word in memory, a label that held the number of the program in charge. Landing was program 63. An abort was program 70 or 71."
+            },
+            {
+              "type": "p",
+              "text": "\"I saw immediately,\" he said later, \"that the only way to block it out completely was for it to think that an abort was already in progress.\""
+            },
+            {
+              "type": "p",
+              "text": "So: write 71 into that place in memory. Don't start program 71. Just change the label. The computer goes on landing, while a note on the door says \"abort in progress, do not disturb\"."
+            },
+            {
+              "type": "h",
+              "text": "Every lie has a price"
+            },
+            {
+              "type": "p",
+              "text": "This is the part I like best, because it is what every programmer knows and films always leave out. Other parts of the code read that label too."
+            },
+            {
+              "type": "p",
+              "text": "The engine normally lit at low power, burned gently for 26 seconds, and then went to full. The code that did this first checked that program 63 was in charge. It would now see 71, and do nothing. The engine would stay at low power, and the lander would fall short of where it needed to be."
+            },
+            {
+              "type": "p",
+              "text": "So Shepard would have to push the throttle up himself, 26 seconds after ignition."
+            },
+            {
+              "type": "p",
+              "text": "There was another flag, called ZOOMFLAG. It was set at the moment the engine went to full, and it told the steering to start. With the wrong label, that wouldn't happen either. So Mitchell would have to set it by hand."
+            },
+            {
+              "type": "p",
+              "text": "And the code that mixed in the landing radar read the label as well. Left at 71, it would trust the radar in the wrong way at the wrong height. So the label had to be put back to 63, soon, before the radar mattered. But not before LETABORT had been cleared, or the button would come alive again."
+            },
+            {
+              "type": "p",
+              "text": "The order was everything. It went like this:"
+            },
+            {
+              "type": "code",
+              "text": "1. before ignition: write 71 over the label\n2. light the engine\n3. at 26 seconds: throttle up by hand\n4. set ZOOMFLAG, so that steering starts\n5. clear LETABORT, so the button is dead\n6. write 63 back over the label\n7. pull the hand throttle down again,\n   so the computer has control"
+            },
+            {
+              "type": "p",
+              "text": "At each step, there is one thing that stops the button. First the lie, then the flag. They overlap, so there is never a moment without one."
+            },
+            {
+              "type": "h",
+              "text": "What the keys meant"
+            },
+            {
+              "type": "p",
+              "text": "The commands look like magic spells, but you can read them. This is the one that kills the button:"
+            },
+            {
+              "type": "code",
+              "text": "VERB 25 NOUN 7 ENTER\n105 ENTER\n400 ENTER\n0 ENTER"
+            },
+            {
+              "type": "p",
+              "text": "Verb 25, noun 7 means: I am going to change some bits. The next line, 105, is the address in memory. Then 400 says which bit. The computer counted in eights, so 400 is 256, or a one followed by eight zeros in binary. That picks out a single bit. The last line is the new value. Zero: aborts not allowed."
+            },
+            {
+              "type": "p",
+              "text": "It is flags &= ~256, typed by a man in a pressure suit."
+            },
+            {
+              "type": "p",
+              "text": "In the same way, the label was written in eights. 63 is typed as 77, and 71 as 107."
+            },
+            {
+              "type": "h",
+              "text": "Going down"
+            },
+            {
+              "type": "p",
+              "text": "Mitchell typed the false label. The engine lit."
+            },
+            {
+              "type": "p",
+              "text": "The whole thing is in the transcript. Shepard pushed the throttle up about two seconds late. Two seconds after he reported full power, Mitchell began to type. Fourteen seconds later, ZOOMFLAG was set. Then Shepard said, \"We have guidance.\" The computer was steering."
+            },
+            {
+              "type": "p",
+              "text": "Four seconds after that, Mitchell started on the abort flag. Another nine, and he was putting 63 back."
+            },
+            {
+              "type": "p",
+              "text": "So, about 40 seconds after full throttle, the computer's memory was back as it should be, except for one bit. It knew again that it was landing, and it could no longer hear the button."
+            },
+            {
+              "type": "p",
+              "text": "There was a cost. If something had really gone wrong, pressing the abort button would have done nothing. Mitchell would have had to type the flag back on first: the same lines as above, ending in 1. Everyone knew it. They judged it was better than losing the landing to a crumb of metal."
+            },
+            {
+              "type": "p",
+              "text": "As if that were not enough, the landing radar then gave trouble on the way down. That was a separate fault, and it was cleared in time. They landed in the hills at Fra Mauro, the place where Apollo 13 had been meant to go."
+            },
+            {
+              "type": "p",
+              "text": "By Eyles's count, the repair had taken 61 key presses."
+            },
+            {
+              "type": "h",
+              "text": "What to take from it"
+            },
+            {
+              "type": "p",
+              "text": "You can read this as a story about a genius. I don't think that is the useful way. Look at what he really did."
+            },
+            {
+              "type": "p",
+              "text": "He had the simple idea first, and he saw why it would fail, because he knew what else touched that bit. Then he looked for a question that the code was already asking, and changed the answer. He didn't fight the program. He used one of its own good habits."
+            },
+            {
+              "type": "p",
+              "text": "And then he followed his change everywhere it went. Who else reads this number? What will they do when it is wrong? When must it be right again? Three separate things would have broken, and they were all found within a few hours, with no second chance at the real thing."
+            },
+            {
+              "type": "p",
+              "text": "If you write programs, you have done the first half of this many times. You change a variable, and the bug goes away. The second half is what separates a fix from a new bug: search for every place that reads it."
+            },
+            {
+              "type": "p",
+              "text": "The button, by the way, was behaving perfectly. It did what it was told, every time the solder told it. So did the computer. Two parts that worked as designed, and one crumb, and the only thing that could put it right was somebody who knew the code well enough to lie to it."
+            },
+            {
+              "type": "check",
+              "text": "Why wasn't it enough to write 71 over the label and leave it there for the whole landing?",
+              "answer": "Other code read the same label. With 71 in place, the engine wouldn't go to full power, the steering wouldn't start, and the landing radar would be mixed in wrongly. So the lie was only used to cover the gap until the abort flag could be cleared, and then the label was put back."
+            },
+            {
+              "type": "try",
+              "text": "Open a project of yours and pick one variable that describes a state, such as isPaused or currentLevel. Search for every place that reads it. Write down what each one would do if the value were wrong for ten seconds. You will probably find a reader you had forgotten."
+            }
+          ],
+          "more": [
+            {
+              "title": "The full story: the alarms over Apollo 11",
+              "minutes": 12,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Apollo 14 was not the first time that this computer had a bad day. Eighteen months earlier, on the very first landing, it ran out of time to think. Five times it raised an alarm that most people in the room had to look up. And it landed anyway."
+                },
+                {
+                  "type": "p",
+                  "text": "Don Eyles wrote parts of that software as well. Many years later he wrote down what had happened, in a paper on his own website. He filed it under \"Apollo 11 and Other Screw-Ups\". Most of what follows comes from there."
+                },
+                {
+                  "type": "h",
+                  "text": "A computer with a boss"
+                },
+                {
+                  "type": "p",
+                  "text": "First, the machine. It weighed 70 pounds and used about 55 watts, like an old light bulb. It took 11.7 millionths of a second to read one word from memory, and adding two numbers took two of those. Its working memory was 2,000 words, and everything shared it."
+                },
+                {
+                  "type": "p",
+                  "text": "It had many jobs to do at once. It had to work out where the lander was, steer, control the engine, run the small jets that kept it upright, and show numbers to the crew. But it could do only one thing at a time."
+                },
+                {
+                  "type": "p",
+                  "text": "So it had a boss, a small program called the Executive. Every job came with a priority. The Executive always ran the most urgent one that was waiting. If something more urgent turned up, the current job was put aside, and picked up again later."
+                },
+                {
+                  "type": "p",
+                  "text": "To put a job aside, you need to write down where it was. For that, there were eight small blocks of memory, called core sets, with 12 words each. For jobs that did a lot of maths with vectors, there were five bigger blocks, called VAC areas, with 43 words each. Each job took one core set when it started, and some took a VAC area too. They handed them back when they finished."
+                },
+                {
+                  "type": "p",
+                  "text": "Eight and five. Remember those numbers."
+                },
+                {
+                  "type": "h",
+                  "text": "The heartbeat"
+                },
+                {
+                  "type": "p",
+                  "text": "The heart of the landing was a job that ran every two seconds. It read the sensors, worked out the position and speed, decided where to point and how hard to push, and updated the displays. It was called SERVICER."
+                },
+                {
+                  "type": "p",
+                  "text": "It was the longest job of all, and it had the lowest priority. That sounds wrong, but it is right. A short, urgent job can always cut in, and the long one fills up whatever time is left. It only has to be done before the next one starts, two seconds later."
+                },
+                {
+                  "type": "p",
+                  "text": "The designers had left some room. During most of the braking, the work used up less than 85% of the time. Once the landing radar joined in, there was about 13% to spare."
+                },
+                {
+                  "type": "p",
+                  "text": "There is a rule hidden in there. As long as each SERVICER ends before the next begins, all is well. If it is late, even a little, and it goes on being late, then something begins to pile up."
+                },
+                {
+                  "type": "h",
+                  "text": "The thief"
+                },
+                {
+                  "type": "p",
+                  "text": "Now the fault. It wasn't in the software at all."
+                },
+                {
+                  "type": "p",
+                  "text": "The lander had a second radar, the rendezvous radar. It was for finding the mother ship again, and had nothing to do with landing. But it was switched on during the descent, so that it would be warm if they had to abort in a hurry. Its mode switch wasn't in the position for computer control. The checklist had it that way."
+                },
+                {
+                  "type": "p",
+                  "text": "The radar's angles came to the computer through a box of electronics. That box compared two electrical signals, both humming at 800 beats a second. They came from two different power supplies. The design papers said that the two must run at the same speed. They did not say that the two must be in step."
+                },
+                {
+                  "type": "p",
+                  "text": "Think of two people clapping. They clap at exactly the same rate, but one is always a bit behind the other. Nothing in the plans ruled that out. How far behind depended on the exact moment when the computer was switched on. It was pure luck."
+                },
+                {
+                  "type": "p",
+                  "text": "On Apollo 11, the luck was bad. The box couldn't make sense of the signals. So it kept telling the computer that the radar's angle was changing: up, down, up, down, as fast as it could go. The radar wasn't moving at all."
+                },
+                {
+                  "type": "p",
+                  "text": "Each of those little messages cost the computer one memory step. That is 11.7 millionths of a second, which is nothing. But let us do the sum. There were two angles, and each could send up to 6,400 messages a second:"
+                },
+                {
+                  "type": "code",
+                  "text": "2 * 6,400 * 0.0000117 seconds = 0.15 seconds"
+                },
+                {
+                  "type": "p",
+                  "text": "In every second, 0.15 seconds were stolen. That is 15% of the whole computer. Later tests put the real worst case at a little over 13%."
+                },
+                {
+                  "type": "p",
+                  "text": "Look back at the room that was left: about 13%. The thief took almost exactly all of it."
+                },
+                {
+                  "type": "p",
+                  "text": "The worst part is that somebody had seen it. The same fault had turned up in the tests of an earlier lander. It was written down, and it wasn't fixed."
+                },
+                {
+                  "type": "h",
+                  "text": "A question from Aldrin"
+                },
+                {
+                  "type": "p",
+                  "text": "The engine lit at 102 hours and 33 minutes into the flight. For the first five minutes, all was well. The margin was gone, but nothing had broken yet."
+                },
+                {
+                  "type": "p",
+                  "text": "Then Buzz Aldrin did something quite reasonable. The landing radar had just found the ground. He wanted to compare what the radar said about their height with what the computer believed. So he typed verb 16, noun 68. This asks the computer to show those numbers, and keep them fresh."
+                },
+                {
+                  "type": "p",
+                  "text": "It was a small extra job. But it took a few percent, and there were no few percent left."
+                },
+                {
+                  "type": "p",
+                  "text": "Now SERVICER didn't finish in time. When its two seconds were up, the next one was started, with a core set and a VAC area of its own. The old one was still sitting there, half done, holding on to its blocks. Two seconds later, there was another."
+                },
+                {
+                  "type": "p",
+                  "text": "Say the shortage was 3% of the time. That is 0.06 seconds in every two. It doesn't sound like much. But a debt that never gets paid back only grows. It doesn't matter how small it is. It only matters that it is on the wrong side of zero."
+                },
+                {
+                  "type": "p",
+                  "text": "And there were eight core sets, and five VAC areas."
+                },
+                {
+                  "type": "p",
+                  "text": "The computer asked for a ninth core set. There wasn't one. A warning light came on, and the display showed 1202."
+                },
+                {
+                  "type": "h",
+                  "text": "Go"
+                },
+                {
+                  "type": "p",
+                  "text": "Neil Armstrong asked Houston for a reading on it."
+                },
+                {
+                  "type": "p",
+                  "text": "In Houston, the question fell to Steve Bales, the guidance officer. He was 26. Behind him, in a back room, sat Jack Garman, who knew the alarm codes. They had recently gone through all these alarms and decided what to do about each one. For 1202, the answer was: carry on, as long as it doesn't come too often and the lander is still flying where it should."
+                },
+                {
+                  "type": "p",
+                  "text": "Garman said go. Bales said go. The flight director took his word, and it went up to the lander."
+                },
+                {
+                  "type": "p",
+                  "text": "It was a good rule. But think about what it was based on. It didn't say \"we know what is wrong\". Nobody knew what was wrong yet. It said \"we know what the computer does when this happens, and we can see that it is still doing its job\"."
+                },
+                {
+                  "type": "h",
+                  "text": "Why it didn't crash"
+                },
+                {
+                  "type": "p",
+                  "text": "So what did it do? It did something that I still find brave. It threw everything away and started again."
+                },
+                {
+                  "type": "p",
+                  "text": "When the Executive ran out of room, it called a routine that restarted the computer. It wiped the list of waiting jobs and gave back all the core sets and VAC areas. Then it asked: which jobs matter?"
+                },
+                {
+                  "type": "p",
+                  "text": "The programmers had prepared for that. In every important job, they had put waypoints. As it went along, the job wrote down: I have got this far, and these results are safe. After a restart, it could pick up at the last waypoint, not at the beginning. It was quick enough that the lander simply kept flying."
+                },
+                {
+                  "type": "p",
+                  "text": "Here is the clever part. Only the newest SERVICER was brought back. The old, half-finished copies, the ones that had clogged up the memory, were simply gone. And jobs that nobody had marked as important were not brought back at all. Aldrin's display was one of those."
+                },
+                {
+                  "type": "p",
+                  "text": "So the restart did more than clear the mess. It removed the thing that had caused it. The computer was overloaded, and it cured itself by dropping the least important work. It had to do this twice in the braking phase, and it worked both times."
+                },
+                {
+                  "type": "p",
+                  "text": "Aldrin noticed. He told Houston that the alarm seemed to come up when he had that display on. He was right. He was landing on the Moon, and he had just debugged his own computer."
+                },
+                {
+                  "type": "h",
+                  "text": "The bad forty seconds"
+                },
+                {
+                  "type": "p",
+                  "text": "Then they reached the next phase, program 64. The lander tipped forward so that Armstrong could see where he was going. Now the computer also had to let him move the landing point with his hand controller. That was real work, and it was important. The margin was below 10%, and the thief was still taking 13%."
+                },
+                {
+                  "type": "p",
+                  "text": "This time, the restart couldn't help. It cleared out the old copies, as before. But all the jobs that were left were ones it had to keep. There was nothing to drop. So it filled up again, and restarted, and filled up again."
+                },
+                {
+                  "type": "p",
+                  "text": "The first alarm in this phase was a 1201, which means no VAC areas left. Then came a 1202, 24 seconds later. Then another, after 16 more. They were 770 feet up and falling at 27 feet a second."
+                },
+                {
+                  "type": "p",
+                  "text": "Three alarms in 40 seconds, close to the ground. Each time, Houston said go."
+                },
+                {
+                  "type": "p",
+                  "text": "Through the window, Armstrong saw that he didn't like the place where the computer was taking him. He switched the autopilot to a simpler mode, and then took over the steering himself, half by hand. He did it to find a better spot. But that way of flying also asked less of the computer. The load fell, and the alarms stopped."
+                },
+                {
+                  "type": "p",
+                  "text": "He flew on like that for two minutes and 20 seconds, looking for somewhere flat. Then they were down."
+                },
+                {
+                  "type": "h",
+                  "text": "The bug nobody saw"
+                },
+                {
+                  "type": "p",
+                  "text": "You might think that this is the end. But the story has a second half, and it is quieter and worse."
+                },
+                {
+                  "type": "p",
+                  "text": "When engineers looked at the recordings later, they saw something odd about the engine. In the last part of the landing, the throttle had been going up and down, up and down, by about a quarter of its range. On paper it looked like the top of a castle wall. The same had happened on Apollo 12."
+                },
+                {
+                  "type": "p",
+                  "text": "There were two reasons. One was the place where the motion sensors sat. They were about four feet above the lander's balance point. Whenever it tipped, they swung, and the computer thought it was moving up or down."
+                },
+                {
+                  "type": "p",
+                  "text": "The other reason was Eyles's own. An engine doesn't answer at once. When you ask for more push, there is a short delay. The software has to allow for that. The official papers said the delay was 0.3 seconds. He tried it, and found that allowing for 0.2 seconds was enough to make things smooth. So he left it at that. Klumpp, a colleague, remembers him saying that this kind of correction is like medicine: more than you need is bad for you."
+                },
+                {
+                  "type": "p",
+                  "text": "But the engine had been improved since the papers were written. The true delay was about 0.075 seconds. Nobody had updated the number."
+                },
+                {
+                  "type": "p",
+                  "text": "So even 0.2 was far too much. It was enough to make the throttle swing, but not quite enough to make it swing out of control. The same colleague, Allan Klumpp, worked out later what would have happened with 0.3, the number in the official papers. The throttle would have become unstable, jumping between its lowest and highest power. Eyles believes that they would have had to abort."
+                },
+                {
+                  "type": "p",
+                  "text": "He is careful about this, and asks for others to check it. But if he is right, then the first Moon landing depended on a young programmer who didn't quite follow the specification. And nobody knew, because it worked."
+                },
+                {
+                  "type": "h",
+                  "text": "Three lessons with a price tag"
+                },
+                {
+                  "type": "p",
+                  "text": "The alarms got all the attention, because they were loud. A light came on, and there was a number to look up. But the alarms were the system doing its job. The dangerous fault was the one that made no noise."
+                },
+                {
+                  "type": "p",
+                  "text": "Here is what I would keep from it."
+                },
+                {
+                  "type": "p",
+                  "text": "First, decide in advance what you will drop. Every system runs out of something one day. This one had a list of what mattered, so it could lose the rest without falling over. If your game can't keep up, does it skip the particle effects, or does it skip the physics?"
+                },
+                {
+                  "type": "p",
+                  "text": "Second, watch out for two parts that are each correct. Two power supplies, both running at the right speed. One interface document, out of date by a fraction of a second. Neither was a bug that you could find by reading one piece of code. They lived in between."
+                },
+                {
+                  "type": "p",
+                  "text": "Third, leave more room than you think you need. A 13% margin seemed generous, until a radar that wasn't even in use took 13%."
+                },
+                {
+                  "type": "p",
+                  "text": "If you want to feel it for yourself, it takes 30 lines of Python. Make a job that arrives every two seconds and needs 1.7 seconds of work. Steal 13% of the time, and it just about keeps up. Then add a display that takes another 4%. Count the unfinished copies, and stop when there are more than eight. Try it twice: once always working on the oldest copy, and once always on the newest. I ran both. One of them lasts for nearly ten minutes. The other lasts 16 seconds. Before you run it, guess which is which, and why."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "items": [
         {
