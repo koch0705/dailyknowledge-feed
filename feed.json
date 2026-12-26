@@ -2,6 +2,3099 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "id": "2026-12-26-shrinkage",
+          "kind": "ML paper",
+          "tint": "",
+          "title": "They ignored his record and predicted him better",
+          "summary": "To guess how 18 baseball players would do, statisticians trusted each one less. It worked for 16 of them, and it explains regularisation.",
+          "source": "Efron and Morris, Scientific American, 1977",
+          "url": "https://gwern.net/doc/statistics/bayes/1977-efron.pdf",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 149,
+              "y": 8,
+              "w": 20,
+              "h": 194,
+              "r": 10,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 290,
+              "y": 32,
+              "r": 15,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 269 32 L 216 32",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 224 23 L 214 32 L 224 41",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 192,
+              "y": 32,
+              "r": 14,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 34,
+              "y": 69,
+              "r": 15,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 55 69 L 94 69",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 86 60 L 96 69 L 86 78",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 118,
+              "y": 69,
+              "r": 14,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 270,
+              "y": 106,
+              "r": 15,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 249 106 L 211 106",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 219 97 L 209 106 L 219 115",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 187,
+              "y": 106,
+              "r": 14,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 20,
+              "y": 143,
+              "r": 15,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 41 143 L 89 143",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 81 134 L 91 143 L 81 152",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 113,
+              "y": 143,
+              "r": 14,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 250,
+              "y": 180,
+              "r": 15,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 229 180 L 214 180",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 222 171 L 212 180 L 222 189",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 190,
+              "y": 180,
+              "r": 14,
+              "c": "red"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Early in the 1970 baseball season, Roberto Clemente was having a dream start. He had batted 45 times and got a hit 18 times. That is an average of .400, which almost nobody keeps up for a season. How many hits per try would you predict for the rest of his year?"
+            },
+            {
+              "type": "p",
+              "text": "The obvious answer is .400. It is the only thing you have seen him do. The statisticians Bradley Efron and Carl Morris had a different answer: .294. It came from a formula that also looked at 17 other players, who had nothing to do with his swing."
+            },
+            {
+              "type": "p",
+              "text": "Clemente finished the rest of the season at .346. So the odd guess was closer. And it wasn't luck. For 16 of the 18 players, the formula beat the player's own average."
+            },
+            {
+              "type": "h",
+              "text": "Drag everyone to the middle"
+            },
+            {
+              "type": "p",
+              "text": "The recipe is short. Take the average of all 18 players, which is .265. Then move each player most of the way towards it. In this data, each one keeps only 21% of their gap from the middle."
+            },
+            {
+              "type": "p",
+              "text": "Clemente was .135 above the middle, so he keeps about .029 of that and lands on .294. Thurman Munson had started badly at .178, so he gets pulled up to .247. He finished at .316."
+            },
+            {
+              "type": "p",
+              "text": "Add up the squared mistakes over all 18 players. Using their own averages gives .077. Using the pulled ones gives .022. That is about 3.5 times better, for free."
+            },
+            {
+              "type": "h",
+              "text": "Why would other people help?"
+            },
+            {
+              "type": "p",
+              "text": "Think about who is at the top of a table after only 45 tries. Some are really good. Some are ordinary and had a lucky fortnight. You can't tell which, but you know that the top is where the lucky ones collect. The bottom collects the unlucky ones."
+            },
+            {
+              "type": "p",
+              "text": "So a noisy table is always too stretched. The best look better than they are and the worst look worse. Pulling everyone in undoes some of the stretch."
+            },
+            {
+              "type": "p",
+              "text": "How much to pull? Look at the whole group. If 18 players of equal skill each batted 45 times, luck alone would spread them out by nearly as much as the real table was spread. That tells you most of what you see is luck, so pull hard. If the gaps were far bigger than luck could make, you would pull gently."
+            },
+            {
+              "type": "h",
+              "text": "The part that upset people"
+            },
+            {
+              "type": "p",
+              "text": "In 1955, Charles Stein proved something stronger. With several unknown numbers to estimate, using each one's own average is not the best you can do. In 1961 he and Willard James gave a formula that beats it for any three numbers or more. Not just sometimes. For any true values at all, its total error is smaller on average."
+            },
+            {
+              "type": "p",
+              "text": "The numbers don't even have to be related. Efron and Morris threw in the share of foreign cars seen in a group of 45: nine cars, or .200. The formula happily dragged it towards the baseball players, to .249. They called this silly themselves. The promise covers the total error, not each single guess. Mixing cars with batters gives the promise nothing useful to work with."
+            },
+            {
+              "type": "p",
+              "text": "That is the fine print. The method is right about the crowd and can be wrong about a person. Clemente really was special, and the formula had no way to know. It undersold him. If you only care about one star, think before you pull."
+            },
+            {
+              "type": "h",
+              "text": "You have probably met it already"
+            },
+            {
+              "type": "p",
+              "text": "When you train a model and add a penalty on large weights, you are doing this. The data says \"this weight should be 7\". The penalty says \"big weights are usually luck, come closer to zero\". It is called regularisation, and it helps for the same reason: a little doubt, spread over everything, beats trusting each noisy number."
+            },
+            {
+              "type": "p",
+              "text": "It is handy with small tables too. Say you predict the closing rank of a college course, and one course is new with only two years of data. Its own average is shaky. Pull it towards similar courses, hard at first, and less as the years add up."
+            },
+            {
+              "type": "check",
+              "text": "Two shops have a perfect 5.0 rating. One has 3 reviews and the other has 900. If you pull both towards the average shop, which moves more, and why?",
+              "answer": "The one with 3 reviews. Its score is mostly luck so far, so it deserves less trust. 900 reviews leave little room for luck, so that score should hardly move."
+            },
+            {
+              "type": "try",
+              "text": "Take any ranking with small counts: goals per match early in a season, or ratings of small shops. Compute the group average, move everyone halfway to it, and save both lists. Check in a month which one was closer."
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: a prior is just a second measurement",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Pulling towards the middle looks like a trick. It is really Bayes' rule, and the sums fit on one page. The picture first."
+                },
+                {
+                  "type": "p",
+                  "text": "Two people tell you Clemente's true skill. One is the data, which says .400 but is shaky. The other is your experience of baseball, which says \"players are usually near .270\" and is quite sure of itself. You believe both, in proportion to how sure each one is. That is the whole idea."
+                },
+                {
+                  "type": "h",
+                  "text": "Three names for three things"
+                },
+                {
+                  "type": "p",
+                  "text": "Call the true skill t. It is one number and we never see it."
+                },
+                {
+                  "type": "p",
+                  "text": "The likelihood asks: if his skill were t, how likely is the .400 we saw? It is a bell curve around t. Its width comes from having only 45 tries. For a yes-or-no event with chance p, the variance after 45 tries is p(1-p)/45. With p = .265 that is .00433, so the width is .066. That is huge. A .265 player will quite often show .330 or .200."
+                },
+                {
+                  "type": "p",
+                  "text": "The prior asks: before seeing any data, which values of t are common? Efron and Morris used a bell curve centred on .270 with a width of .015."
+                },
+                {
+                  "type": "p",
+                  "text": "The posterior is the two multiplied together: what to believe after seeing the data. MAP, short for maximum a posteriori, means \"take the top of that curve\"."
+                },
+                {
+                  "type": "h",
+                  "text": "Finding the top"
+                },
+                {
+                  "type": "p",
+                  "text": "A bell curve has an e to the power of minus something. Multiplying two of them adds the somethings. So instead of the highest product, we look for the smallest sum:"
+                },
+                {
+                  "type": "code",
+                  "text": "cost(t) = (y - t)^2 / (2 v)  +  (t - m)^2 / (2 s)\n\ny = .400    what we saw\nv = .00433  variance of the data\nm = .270    centre of the prior\ns = .000225 variance of the prior (.015 squared)"
+                },
+                {
+                  "type": "p",
+                  "text": "Read it as two springs. One pulls t towards the data and the other towards the usual value. A smaller variance makes a stiffer spring. Set the slope to zero:"
+                },
+                {
+                  "type": "code",
+                  "text": "-(y - t)/v + (t - m)/s = 0\n\nt = m + k * (y - m)     where k = s / (s + v)"
+                },
+                {
+                  "type": "p",
+                  "text": "With the numbers: k = .000225 / (.000225 + .00433) = .049. So t = .270 + .049 * .130 = .276."
+                },
+                {
+                  "type": "p",
+                  "text": "The shape is exactly the pull from before. Start at the middle and keep a share k of the gap. When the data is noisy, v is large and k is small. After 4,500 tries instead of 45, v would be a hundred times smaller, k would be about .84, and the data would win."
+                },
+                {
+                  "type": "h",
+                  "text": "Where did .294 come from, then?"
+                },
+                {
+                  "type": "p",
+                  "text": "This prior was handed to us by people who know baseball. What if you don't have one? Then look at the 18 players. Their spread is made of two parts:"
+                },
+                {
+                  "type": "code",
+                  "text": "spread you see = real differences + luck"
+                },
+                {
+                  "type": "p",
+                  "text": "The luck part you can work out: .00433. The spread you see is the average squared gap from the middle, which is .00485 if you divide the total, .0824, by 17. So real differences explain only about .0005, or a width of .023. Nearly all of the table was luck."
+                },
+                {
+                  "type": "p",
+                  "text": "Now k is real / (real + luck), which is the same as 1 - luck / seen. James and Stein's version is:"
+                },
+                {
+                  "type": "code",
+                  "text": "k = 1 - 15 * v / S\nS = total squared gap = .0824\nk = 1 - 15 * .00433 / .0824 = .21"
+                },
+                {
+                  "type": "p",
+                  "text": "Why 15 and not 17? We are dividing by S, and S is itself noisy. When S comes out small, 1/S shoots up a lot. When it comes out large, 1/S drops only a little. So 1/S is too big on average, and using k - 3 instead of k - 1 for a group of k things corrects it exactly."
+                },
+                {
+                  "type": "p",
+                  "text": "This is called empirical Bayes: the crowd supplies the prior."
+                },
+                {
+                  "type": "h",
+                  "text": "The same thing with weights"
+                },
+                {
+                  "type": "p",
+                  "text": "Now swap players for the weights of a linear model. The prior says each weight is probably near 0, with variance s. The data has noise with variance v. Add up the two kinds of spring and multiply by 2v:"
+                },
+                {
+                  "type": "code",
+                  "text": "cost(w) = sum of (y - prediction)^2  +  L * sum of w^2\nL = v / s"
+                },
+                {
+                  "type": "p",
+                  "text": "That is ridge regression. The penalty L was never a magic knob. It is noise divided by how large you expect the weights to be. Noisy data or small expected weights mean a bigger L."
+                },
+                {
+                  "type": "p",
+                  "text": "Try a tiny one. Three rows, two features:"
+                },
+                {
+                  "type": "code",
+                  "text": "X (3 x 2) = 1 1      y (3 x 1) = 3\n            1 2                  4\n            2 1                  6"
+                },
+                {
+                  "type": "p",
+                  "text": "Write the slope for the first weight alone. Each row gives an error, and each error is multiplied by that row's first feature:"
+                },
+                {
+                  "type": "code",
+                  "text": "w1:  (1*1 + 1*1 + 2*2) w1\n   + (1*1 + 1*2 + 2*1) w2\n   + L w1  =  1*3 + 1*4 + 2*6\n\n    6 w1 + 5 w2 + L w1 = 19\nw2: 5 w1 + 6 w2 + L w2 = 17"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at the numbers 6, 5, 5, 6. They are what you get from X-transpose times X. The shapes are (2 x 3) times (3 x 2), so (2 x 2). And 19, 17 is X-transpose times y, (2 x 3) times (3 x 1), so (2 x 1). The two lines become one:"
+                },
+                {
+                  "type": "code",
+                  "text": "(X^T X + L I) w = X^T y\n(2 x 2)         (2 x 1) = (2 x 1)"
+                },
+                {
+                  "type": "p",
+                  "text": "With L = 0 you get w = (2.64, 0.64). With L = 1 you get exactly (2, 1). Check it: 7*2 + 5*1 = 19, and 5*2 + 7*1 = 17."
+                },
+                {
+                  "type": "p",
+                  "text": "Something odd happened. The first weight shrank, but the second one grew. The two features overlap, so they share the work. The penalty dislikes one big weight more than two medium ones, because it squares them. With L = 10 both are smaller: (0.95, 0.77)."
+                },
+                {
+                  "type": "h",
+                  "text": "What to take away"
+                },
+                {
+                  "type": "p",
+                  "text": "A penalty is a prior, and a prior is a second opinion with a stated confidence. If your opinion is bad, you pull towards the wrong place. If it is too confident, the data can't speak. That is why people choose L by cross-validation: let held-out rows decide how much doubt was right."
+                }
+              ]
+            },
+            {
+              "title": "Build it yourself: who gains from being pulled?",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "The claim is bold enough that you should not take it on trust. This program redoes the baseball table and then makes up thousands of others."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: shrink_the_star.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/shrink_the_star.py"
+                },
+                {
+                  "type": "h",
+                  "text": "The whole method is four lines"
+                },
+                {
+                  "type": "code",
+                  "text": "middle = y.mean()\nspread = ((y - middle) ** 2).sum()\nkeep = max(0.0, 1 - (len(y) - 3) * noise / spread)\nguess = middle + keep * (y - middle)"
+                },
+                {
+                  "type": "p",
+                  "text": "Here y has shape (18,), one number per player. The noise is the variance that luck alone would give. The max with zero matters. If the table is less spread out than luck should make it, the formula would go negative and flip the ranking, with the best player predicted to be the worst. Efron and Morris point out this flaw, and stopping at zero is the easy repair."
+                },
+                {
+                  "type": "h",
+                  "text": "First, the real players"
+                },
+                {
+                  "type": "p",
+                  "text": "Run it and you get this, among others:"
+                },
+                {
+                  "type": "code",
+                  "text": "player       first 45   pulled   rest\nClemente        .400     .294     .346\nF. Robinson     .378     .289     .298\nJohnstone       .333     .280     .222\nSwoboda         .244     .261     .230\nMunson          .178     .247     .316\nAlvis           .156     .242     .200"
+                },
+                {
+                  "type": "p",
+                  "text": "The pulled guess wins for 16 of 18. The two that lose are Swoboda and Rodriguez. Both looked weak, really were weak, and got pulled up for nothing."
+                },
+                {
+                  "type": "p",
+                  "text": "My totals came out as .075 and .021, where the paper has .077 and .022. The printed table is rounded to three digits, so a small difference is expected."
+                },
+                {
+                  "type": "p",
+                  "text": "Then I added a third contestant that I hadn't planned: ignore the players completely and guess .265 for everybody. Its error is .024. That is almost as good as the clever formula! It surprised me, and it is worth a minute of thought. After 45 tries, knowing who the player is was worth nearly nothing. The formula had worked that out by itself, which is why it threw away 79% of every gap."
+                },
+                {
+                  "type": "h",
+                  "text": "Then, made-up things"
+                },
+                {
+                  "type": "p",
+                  "text": "One table proves little. So the second half invents groups. It picks true values, adds noise of size 1, and compares both guesses. It does this 4,000 times for each group, with five different sets of true values. If the own average scores 100, the pulled guess scores:"
+                },
+                {
+                  "type": "code",
+                  "text": "         size of the true gaps (noise = 1)\nthings   0.5      1      3      10\n   4      74     85     97    99.8\n   6      55     74     94    99.5\n  18      30     56     90    99.0\n  50      24     53     91    99.0"
+                },
+                {
+                  "type": "p",
+                  "text": "Read the columns first. When the real differences are small next to the noise, pulling cuts the error to a third or a quarter. When they are huge, it hardly helps. It barely pulls at all then, because it can see that the spread is too big to be luck."
+                },
+                {
+                  "type": "p",
+                  "text": "Now look for a number above 100. There isn't one. That is Stein's result, right there. The formula notices when it isn't needed and gets out of the way."
+                },
+                {
+                  "type": "p",
+                  "text": "The rows tell you how much company you need. With 4 things it already helps, and 4 is the minimum here: finding the middle uses up one, and Stein's result needs three more. By 18 you have most of the gain. A bigger crowd gives a better estimate of how much of the spread is luck."
+                },
+                {
+                  "type": "h",
+                  "text": "Why your own test might disagree"
+                },
+                {
+                  "type": "p",
+                  "text": "If you try this on one small table, the pulled guess may lose. The promise is about the average over many repeats. One table is one roll of the dice. The baseball example is famous partly because it worked out so well."
+                },
+                {
+                  "type": "p",
+                  "text": "It also needs a decent guess of the noise. For counts of successes that is easy: p(1-p)/n. For other things, measure each item more than once and look at how much the repeats disagree."
+                },
+                {
+                  "type": "h",
+                  "text": "Use it on your own problem"
+                },
+                {
+                  "type": "p",
+                  "text": "Take past closing ranks for a few courses, say five years each. Pretend you know only the first two. Average them, pull the averages towards the group, and check both guesses against the other three years. Work with the logarithm of the rank. A jump from 100 to 200 is a big deal and from 9,100 to 9,200 is nothing, and the log treats them that way."
+                },
+                {
+                  "type": "p",
+                  "text": "One warning. The same noise for every item is assumed here. If one course has two years and another has ten, each needs its own share to keep: real / (real + noise / years)."
+                },
+                {
+                  "type": "h",
+                  "text": "Now change it"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess each result before you run it."
+                },
+                {
+                  "type": "p",
+                  "text": "Remove the max with 0 and use 4 things with small gaps. How often does the ranking flip?"
+                },
+                {
+                  "type": "p",
+                  "text": "Pull towards 0 instead of the group average, with true values around 100. Does the promise still hold? Does it still help?"
+                },
+                {
+                  "type": "p",
+                  "text": "Add one freak whose true value is 50 to a group of small ones. What happens to everyone else's gain?"
+                },
+                {
+                  "type": "p",
+                  "text": "Count how often each single item gets worse, rather than the total. Who pays for the crowd's success?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-flybrain",
+          "kind": "ML paper",
+          "tint": "blue",
+          "title": "They taught a fruit fly's wiring to add",
+          "summary": "Researchers copied the wiring of a real fly into a computer and gave it sums. It beat every scrambled copy of itself.",
+          "source": "Cho, Kang and Kim, KAIST, arXiv, October 2026",
+          "url": "https://arxiv.org/abs/2610.10014",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 189 78 L 237 52 L 271 18",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 193 104 L 245 112 L 291 96",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 189 130 L 235 160 L 263 200",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 129 78 L 81 52 L 47 18",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 125 104 L 73 112 L 27 96",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 129 130 L 83 160 L 55 200",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 173 84 C 229 84 271 130 251 176 C 229 190 185 150 173 84 Z",
+              "c": "white"
+            },
+            {
+              "t": "fill",
+              "d": "M 145 84 C 89 84 47 130 67 176 C 89 190 133 150 145 84 Z",
+              "c": "white"
+            },
+            {
+              "t": "fill",
+              "d": "M 159 56 C 204 56 206 120 196 160 C 190 188 176 204 159 204 C 142 204 128 188 122 160 C 112 120 114 56 159 56 Z",
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 38,
+              "r": 27,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 137,
+              "y": 32,
+              "r": 15,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 181,
+              "y": 32,
+              "r": 15,
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 159 76 L 136 100",
+              "c": "white",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 76 L 182 100",
+              "c": "white",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 136 100 L 159 124",
+              "c": "white",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 182 100 L 159 124",
+              "c": "white",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 136 100 L 136 150",
+              "c": "white",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 182 100 L 182 150",
+              "c": "white",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 124 L 136 150",
+              "c": "white",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 124 L 182 150",
+              "c": "white",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 136 150 L 159 182",
+              "c": "white",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 182 150 L 159 182",
+              "c": "white",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 136 100 L 182 100",
+              "c": "white",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 76,
+              "r": 8,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 136,
+              "y": 100,
+              "r": 8,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 182,
+              "y": 100,
+              "r": 8,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 124,
+              "r": 8,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 136,
+              "y": 150,
+              "r": 8,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 182,
+              "y": 150,
+              "r": 8,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 182,
+              "r": 8,
+              "c": "red"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "A fruit fly's brain and nerve cord hold about 167,000 nerve cells. It is good at finding fruit, landing on ceilings and escaping your hand. Nobody ever asked it what 37 plus 45 is."
+            },
+            {
+              "type": "p",
+              "text": "Three researchers at KAIST in South Korea did, in a way. They took a complete wiring map of a male fruit fly, which says which cell connects to which. They loaded that map into a computer as an artificial neural network. Then they trained it to add numbers."
+            },
+            {
+              "type": "p",
+              "text": "It learned. On sums it had never seen, it averaged 93% right."
+            },
+            {
+              "type": "h",
+              "text": "Keep the roads, change the traffic"
+            },
+            {
+              "type": "p",
+              "text": "You know the usual kind of network: numbers go in, pass through a hidden layer and come out. Here there are no layers. The cells form one big tangle, and many of them connect in loops."
+            },
+            {
+              "type": "p",
+              "text": "So it runs in steps, like a crowd passing on a rumour. At each step, every cell looks at the cells that connect to it, mixes what they said with what it was saying before, and speaks again. A network that feeds its own output back in like this is called a recurrent neural network, or RNN. The loops give it a memory. What you told it five steps ago is still going round."
+            },
+            {
+              "type": "p",
+              "text": "The map fixed which connections exist: about 25.6 million of them. Training was only allowed to change how strong each one is, and those strengths started out random. Think of a city where you can't build a road, but you can change the speed limits."
+            },
+            {
+              "type": "h",
+              "text": "Is it the fly, or just the size?"
+            },
+            {
+              "type": "p",
+              "text": "This is the good part of the paper. A network that big can learn plenty of things. So maybe the fly has nothing to do with it."
+            },
+            {
+              "type": "p",
+              "text": "To check, they made scrambled flies. Take two connections, A to B and C to D, and swap their ends: A to D and C to B. Do that again and again, until about 99% of the original connections are gone. Every cell still has as many inputs and outputs as before. Only the pattern is destroyed."
+            },
+            {
+              "type": "p",
+              "text": "Then they trained the scrambled ones in the same way. They averaged 68% on the additions, against 93% for the real wiring."
+            },
+            {
+              "type": "h",
+              "text": "It also learned a few words"
+            },
+            {
+              "type": "p",
+              "text": "The second task was closer to a fly's life. The network got signals on the nerve cells that come from its legs, and had to describe them in a made-up language of 100 words. Guessing would give about 17%. The real wiring scored 71%, and 20 scrambled versions averaged 47%. The best scrambled one reached 59%."
+            },
+            {
+              "type": "p",
+              "text": "So out of 21 wirings, evolution's came first. If the pattern didn't matter, that would happen by luck about once in 21 tries. Decent evidence, not proof."
+            },
+            {
+              "type": "p",
+              "text": "Shuffling the leg signals made the score collapse to 19%. So it really was using what it \"felt\"."
+            },
+            {
+              "type": "h",
+              "text": "Why would a fly's wiring help with sums?"
+            },
+            {
+              "type": "p",
+              "text": "The honest answer is that nobody knows yet. One clue is in the counts. In the real fly, about 30% of connections go both ways: A talks to B and B talks back. In the scrambled versions it is about half a percent. Two-way pairs are small loops, and small loops are a way to hold on to a thought. That link is my guess. The paper measures the difference but does not show that it is the cause."
+            },
+            {
+              "type": "h",
+              "text": "Don't picture a fly with a calculator"
+            },
+            {
+              "type": "p",
+              "text": "This isn't a fly's mind. The model throws away a lot: whether each connection excites or calms, which chemical it uses, how long signals take. The strengths come from training, not from the animal. The real fly gave only the map."
+            },
+            {
+              "type": "p",
+              "text": "The results wobble too. The addition average comes from four training runs, and one of them reached only 79%. The team tested one fly and two toy tasks. When they changed how fast a leg signal moved, the network mostly didn't notice."
+            },
+            {
+              "type": "p",
+              "text": "Still, it is a lovely idea. That map was shaped for walking, mating and dodging. Somebody handed it a school exercise, and it beat a random tangle of the same size."
+            },
+            {
+              "type": "check",
+              "text": "Why did the team compare with scrambled wirings that keep the number of inputs and outputs of every cell, instead of with any random network?",
+              "answer": "To change one thing only. If the scrambled version also had different numbers of connections, a lower score could come from that. Keeping the counts equal means the difference must come from the pattern itself."
+            },
+            {
+              "type": "try",
+              "text": "Take a small neural network you have trained and set a random 80% of its weights to zero, then keep training only the rest. Try three different random patterns. How much does the score depend on which connections survived?"
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: one step inside the fly",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "The model with 167,000 cells and the one with three cells use the same formula. So let us do three cells by hand, and then grow it."
+                },
+                {
+                  "type": "h",
+                  "text": "In words"
+                },
+                {
+                  "type": "p",
+                  "text": "Each cell holds one number: how active it is. At every step it does four things. It listens to the cells that connect to it. It adds any signal from outside. It squeezes the total into the range from -1 to 1. Then it moves half of the way from its old value to that new one."
+                },
+                {
+                  "type": "p",
+                  "text": "The half is called the leak. A cell with a leak doesn't jump around. It drifts, and so it remembers a little."
+                },
+                {
+                  "type": "h",
+                  "text": "Three cells, four wires"
+                },
+                {
+                  "type": "p",
+                  "text": "Our tiny fly has these wires, with their strengths before any scaling:"
+                },
+                {
+                  "type": "code",
+                  "text": "2 -> 1   strength  0.8\n3 -> 1   strength -0.5\n1 -> 2   strength  1.2\n2 -> 3   strength  0.9"
+                },
+                {
+                  "type": "p",
+                  "text": "Right now the activities are h = (0.2, -0.4, 0.6), and somebody pokes cell 1 with 0.5. What will cell 1 do?"
+                },
+                {
+                  "type": "p",
+                  "text": "It has two incoming wires. Before adding, the model divides each strength by the square root of the number of incoming wires. Here that is the square root of 2, or 1.414. So 0.8 becomes 0.566 and -0.5 becomes -0.354."
+                },
+                {
+                  "type": "code",
+                  "text": "from cell 2:   0.566 * -0.4 = -0.226\nfrom cell 3:  -0.354 *  0.6 = -0.212\nfrom outside:                  0.500\ntotal:                         0.062"
+                },
+                {
+                  "type": "p",
+                  "text": "Squeeze it with tanh, a smooth S-shaped curve from -1 to 1. Near zero it does almost nothing, so tanh(0.062) = 0.061. Then go half of the way:"
+                },
+                {
+                  "type": "code",
+                  "text": "new h1 = 0.5 * 0.2 + 0.5 * 0.061 = 0.131"
+                },
+                {
+                  "type": "h",
+                  "text": "The same thing with matrices"
+                },
+                {
+                  "type": "p",
+                  "text": "Now put the wires in a table. Row i holds what cell i hears, and column j holds who is talking:"
+                },
+                {
+                  "type": "code",
+                  "text": "W (3 x 3) =   0     0.566  -0.354\n              1.2   0       0\n              0     0.9     0"
+                },
+                {
+                  "type": "p",
+                  "text": "The first row times h is exactly the sum we just did. All three rows at once give the total for all three cells:"
+                },
+                {
+                  "type": "code",
+                  "text": "new h = 0.5 h + 0.5 tanh(u + W h)\n(3 x 1)  (3 x 1)      (3 x 1) (3 x 3)(3 x 1)\n\nu = (0.5, 0, 0)\nnew h = (0.131, -0.082, 0.127)"
+                },
+                {
+                  "type": "p",
+                  "text": "That is equation 1 of the paper. For the real fly, h is (166700 x 1) and W is (166700 x 166700)."
+                },
+                {
+                  "type": "p",
+                  "text": "Look at the zeros. They are the anatomy. A zero means \"there is no wire here\", and training may never change it. Only the numbers that aren't zero can learn."
+                },
+                {
+                  "type": "h",
+                  "text": "Why you can't store that matrix"
+                },
+                {
+                  "type": "p",
+                  "text": "A full W would have 166,700 times 166,700 places. That is 27.8 billion numbers. At 4 bytes each you need 111 GB, and that is before training."
+                },
+                {
+                  "type": "p",
+                  "text": "But the fly has only 25.6 million wires. That is 0.09% of the table, or about 153 incoming wires per cell. Store just those and you need about 102 MB, plus a note of where each one goes. Then the whole thing fits on a gaming graphics card. The team used an RTX 3090."
+                },
+                {
+                  "type": "p",
+                  "text": "This is called a sparse matrix. You keep a list of (row, column, value) and never touch the zeros."
+                },
+                {
+                  "type": "h",
+                  "text": "Why divide by the square root?"
+                },
+                {
+                  "type": "p",
+                  "text": "At the start, all strengths are random with an average size of about 1. A cell with d wires adds up d random terms. Some are positive and some negative, so they partly cancel. The size of such a sum grows like the square root of d, not like d. It is the same reason that 100 coin flips are usually off by about 5 and not by 50."
+                },
+                {
+                  "type": "p",
+                  "text": "With 153 wires the total would be about 12 times too big. Then tanh is pressed flat against 1 or -1. On the flat part the slope is almost zero, and since backprop multiplies by the slope, nothing would learn. Dividing by the square root of d keeps every cell in the part of the curve where it can still move, whether it has 5 wires or 5,000."
+                },
+                {
+                  "type": "h",
+                  "text": "How a mistake travels back in time"
+                },
+                {
+                  "type": "p",
+                  "text": "You have done backprop through a hidden layer. Here is the only new idea: treat each time step as another layer, and let every layer share the same W. To send blame back one step, you need to know how the new h changes when the old h changes a bit."
+                },
+                {
+                  "type": "p",
+                  "text": "Take cell 1. If its own old value rises by 0.1, half of that survives through the leak: 0.05. If cell 2 rises by 0.1, the effect goes through the wire, the slope and the other half: 0.5 * slope * 0.566. The slope of tanh at 0.062 is 1 - 0.061 squared, which is 0.996. So the factor is 0.282. For all pairs together:"
+                },
+                {
+                  "type": "code",
+                  "text": "J (3 x 3) = 0.5 I + 0.5 * diag(slope) * W\n\n     0.5     0.282  -0.176\n     0.567   0.5     0\n     0       0.396   0.5"
+                },
+                {
+                  "type": "p",
+                  "text": "Going back ten steps means multiplying ten of these together. If they tend to shrink things, the blame fades away. If they grow things, it explodes. That is the old headache with RNNs."
+                },
+                {
+                  "type": "p",
+                  "text": "The leak helps with it. Look at the 0.5 on the diagonal. It is a direct path back in time that needs no wire at all. It fades too, though. After five steps 0.5 to the power 5 is 3%, and after ten steps it is 0.1%. Anything older has to be kept alive by loops of wires, such as our pair 1 to 2 and 2 to 1."
+                },
+                {
+                  "type": "p",
+                  "text": "That is one reason to be curious about the two-way connections. The real map has 58 times as many of them as the scrambled ones."
+                },
+                {
+                  "type": "h",
+                  "text": "Is 71 against 47 a real difference?"
+                },
+                {
+                  "type": "p",
+                  "text": "You train 20 scrambled networks and get scores that vary. The average is 46.6 and the spread, one standard deviation, is 7.0. The fly has 71.4. So it is (71.4 - 46.6) / 7.0 = 3.5 spreads above the average. If the scores followed a bell curve, that would be very rare."
+                },
+                {
+                  "type": "p",
+                  "text": "But do they? With 20 numbers you can't check the far end of a curve. So the authors use a humbler argument. Suppose the real wiring were nothing special. Then it would be just one more ticket in a bag of 21, and each ticket is equally likely to be on top. The chance is 1 in 21, or 4.8%."
+                },
+                {
+                  "type": "p",
+                  "text": "That is as strong as this test can ever be with 20 scrambles, even if the fly had scored 100%. Want a stronger claim? Train 99 scrambles and beat them all, and you get 1 in 100. It would cost five times the computer time, and that is the usual reason why nobody does it."
+                },
+                {
+                  "type": "p",
+                  "text": "You can use the same trick on your own models. Is your clever feature any good? Shuffle that column 19 times, retrain, and see whether the true one beats all 19. You need no formula, only patience."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-nesformer",
+          "kind": "New tech",
+          "tint": "",
+          "title": "A game console hiding in a language model",
+          "summary": "Nobody trained it. A compiler wrote the weights, and now the model plays Mario by predicting the next word.",
+          "source": "Drew Breunig, nesformer, October 2026",
+          "url": "https://github.com/dbreunig/nesformer",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 8,
+              "y": 20,
+              "w": 302,
+              "h": 170,
+              "r": 30,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 84,
+              "y": 36,
+              "w": 150,
+              "h": 138,
+              "r": 10,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 90,
+              "y": 42.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 110,
+              "y": 42.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 130,
+              "y": 42.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 150,
+              "y": 42.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 170,
+              "y": 42.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 190,
+              "y": 42.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 210,
+              "y": 42.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 90,
+              "y": 63.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 110,
+              "y": 63.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 130,
+              "y": 63.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 150,
+              "y": 63.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 170,
+              "y": 63.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 190,
+              "y": 63.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 210,
+              "y": 63.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 90,
+              "y": 85.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 110,
+              "y": 85.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 130,
+              "y": 85.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 150,
+              "y": 85.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 170,
+              "y": 85.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 190,
+              "y": 85.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 210,
+              "y": 85.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 90,
+              "y": 106.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 110,
+              "y": 106.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 130,
+              "y": 106.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 150,
+              "y": 106.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 170,
+              "y": 106.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 190,
+              "y": 106.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 210,
+              "y": 106.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 90,
+              "y": 128.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 110,
+              "y": 128.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 130,
+              "y": 128.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 150,
+              "y": 128.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 170,
+              "y": 128.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 190,
+              "y": 128.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 210,
+              "y": 128.0,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 90,
+              "y": 149.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 110,
+              "y": 149.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 130,
+              "y": 149.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 150,
+              "y": 149.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 170,
+              "y": 149.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 190,
+              "y": 149.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 210,
+              "y": 149.5,
+              "w": 17,
+              "h": 18,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 37,
+              "y": 72,
+              "w": 16,
+              "h": 54,
+              "r": 4,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 18,
+              "y": 91,
+              "w": 54,
+              "h": 16,
+              "r": 4,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 272,
+              "y": 78,
+              "r": 16,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 272,
+              "y": 126,
+              "r": 16,
+              "c": "red"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Somebody has put a game console inside a language model. You load the model with the same code as any other, give it a cartridge, and Mario starts to walk. Very, very slowly."
+            },
+            {
+              "type": "p",
+              "text": "It is called nesformer. Drew Breunig, who made it, released it on 30 October. The strangest part is how it was trained. It wasn't."
+            },
+            {
+              "type": "h",
+              "text": "What a language model does all day"
+            },
+            {
+              "type": "p",
+              "text": "A language model guesses the next piece of text. It gets a string of pieces, called tokens, and pushes them through a stack of layers. Each layer multiplies by big tables of numbers, the weights. Out comes the next token, and round it goes."
+            },
+            {
+              "type": "p",
+              "text": "Normally those weights are found by training on mountains of text. Breunig used a program that works them out directly instead, the way a compiler turns code into a chip's instructions. What it compiled was the processor of the old Nintendo console: all 151 of its official instruction codes, its 2 KB of memory and the game itself."
+            },
+            {
+              "type": "p",
+              "text": "So when this model \"writes\", it writes a diary of a processor. Each line says what the last instruction did: put 40 in register X, move on. The next line follows from the ones before. If the weights are right, predicting the next token is the same as running the game."
+            },
+            {
+              "type": "p",
+              "text": "A small helper program outside reads the diary, draws the screen and passes on your button presses."
+            },
+            {
+              "type": "h",
+              "text": "Where do you put memory in a language model?"
+            },
+            {
+              "type": "p",
+              "text": "This is the clever bit, and it comes from an earlier project. In October, Divyansh Agrawal published Qwenputer, which put a different processor inside Qwen 3.5, an ordinary open model from Alibaba."
+            },
+            {
+              "type": "p",
+              "text": "Some layers in that model keep a running notebook: a square table of numbers, updated with each token. Usually the notes are fuzzy. Old ones fade a bit, new ones are blended in, and everything overlaps."
+            },
+            {
+              "type": "p",
+              "text": "Agrawal turned the knobs to the extreme. Fading: off. Writing strength: full. And each note goes on exactly one line of the table, touching no other line. The fuzzy notebook becomes a perfect one. Write a number on line 12, come back a million steps later, and it is still there. That is RAM."
+            },
+            {
+              "type": "p",
+              "text": "His processor then ran 18 million instructions without a single error."
+            },
+            {
+              "type": "h",
+              "text": "How slow is very slow?"
+            },
+            {
+              "type": "p",
+              "text": "On one processor core, nesformer makes about 1,650 tokens per second. A real console would need about 700,000. So one picture takes 1 to 6 seconds, and ten seconds of play takes about 25 minutes."
+            },
+            {
+              "type": "p",
+              "text": "But it is right. In one test it ran 1.9 million tokens with nobody correcting it, and all 300 saved pictures matched a normal emulator."
+            },
+            {
+              "type": "p",
+              "text": "Of its 467 million weights, all but 9.3 million are zero. Zipped, the whole thing is 3.3 MB."
+            },
+            {
+              "type": "h",
+              "text": "So what is it good for?"
+            },
+            {
+              "type": "p",
+              "text": "For playing, nothing. A normal emulator runs the same game at full speed. This one has no sound, and it only runs the simplest kind of cartridge."
+            },
+            {
+              "type": "p",
+              "text": "Still, it shows something. People often say that language models are bad at arithmetic because of how they are built. Here the same kind of machine is perfect at it. So the design was never the limit. The limit is what training finds. Exact, step-by-step behaviour is possible in there. Learning from text just doesn't tend to land on it."
+            },
+            {
+              "type": "p",
+              "text": "And Agrawal's version has a use. His Qwen can still chat, and it can send a hard sum to the processor in its own head. On one set of long multiplications, it went from 55% right to 97.5%."
+            },
+            {
+              "type": "h",
+              "text": "Run it on your laptop"
+            },
+            {
+              "type": "p",
+              "text": "You don't need a graphics card. The project needs Python 3.11 or newer with numpy, scipy, numba and pillow. Unpack the code and the weights into the same folder and run it with a game file:"
+            },
+            {
+              "type": "code",
+              "text": "python -m nesformer run roms/thwaite.nes --frames 600 --show"
+            },
+            {
+              "type": "p",
+              "text": "It comes with three test files. I haven't run it myself, so check the project page for the exact steps. Commercial games aren't included, and copying them from the web isn't legal. Use a free homebrew game such as Thwaite, the one in the command above."
+            },
+            {
+              "type": "check",
+              "text": "Nesformer's notebook never fades and always overwrites one line completely. Why does a normal language model not work that way?",
+              "answer": "For text, blending is useful. A model wants old details to fade and similar things to share space, so that it can generalise. Perfect memory with one line per item is exact, but it fits only as many items as there are lines."
+            },
+            {
+              "type": "try",
+              "text": "Before you open the next section, take squared paper and design an adding machine. Inputs a and b are lists of zeros with a single 1. You may only multiply by fixed tables, add, and replace negatives with 0. How would you get a + b?"
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: a computer made of matrices",
+              "minutes": 11,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "We are going to build the same kind of thing, small enough to understand completely. It is a computer with 16 memory cells. It uses only matrix products and max(0, x), which is the ReLU you know from neural networks. Nothing is trained. We write every weight by hand. At the end, a ball bounces across the screen."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: memory_machine.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/memory_machine.py"
+                },
+                {
+                  "type": "h",
+                  "text": "Numbers as positions"
+                },
+                {
+                  "type": "p",
+                  "text": "First, how do we store a number? You could put 5 in a cell as the value 5.0. That turns out to be fragile. A tiny error makes it 5.02, and errors pile up."
+                },
+                {
+                  "type": "p",
+                  "text": "So we store it as a position. The number 5 becomes a row of 64 zeros with a single 1 at place 5. This is called one-hot, and you may have used it for categories. It looks wasteful, but it means every question about a number becomes \"is this place a 1 or a 0?\""
+                },
+                {
+                  "type": "p",
+                  "text": "Memory is then one matrix, M (16 x 64). Each row is a cell. Row 3 holds a 1 at place 63 if cell 3 contains the number 63."
+                },
+                {
+                  "type": "h",
+                  "text": "Reading"
+                },
+                {
+                  "type": "p",
+                  "text": "To read cell 2, we need to pick out row 2. Make a key: a list of 16 zeros with a 1 at place 2. Multiply:"
+                },
+                {
+                  "type": "code",
+                  "text": "key @ M\n(16,) (16 x 64)  gives  (64,)"
+                },
+                {
+                  "type": "p",
+                  "text": "Every row is multiplied by 0, except row 2, which is multiplied by 1. So row 2 comes out. No search, no if. This is the bare bones of what people call attention: compare a key with every row, then take a mix of the rows. Usually the mix is blurry. Ours takes 100% from one row."
+                },
+                {
+                  "type": "h",
+                  "text": "Writing"
+                },
+                {
+                  "type": "p",
+                  "text": "Writing is the notebook trick from the article. Let us do it with a tiny memory of 3 cells and numbers from 0 to 3, so M is (3 x 4). Cell 1 holds the number 2, and we want it to hold 3:"
+                },
+                {
+                  "type": "code",
+                  "text": "key = 0 1 0          which row\nold = 0 0 1 0        what is there now (the number 2)\nnew = 0 0 0 1        what we want (the number 3)\n\nnew - old = 0 0 -1 1"
+                },
+                {
+                  "type": "p",
+                  "text": "Now build a table with one row per cell, where each row is the key's entry times (new - old). That is called an outer product:"
+                },
+                {
+                  "type": "code",
+                  "text": "0 * (0 0 -1 1)  =  0 0  0 0\n1 * (0 0 -1 1)  =  0 0 -1 1\n0 * (0 0 -1 1)  =  0 0  0 0\n(3 x 1) times (1 x 4) gives (3 x 4)"
+                },
+                {
+                  "type": "p",
+                  "text": "Add this to M. Row 1 changes from 0 0 1 0 to 0 0 0 1. The other rows get zeros added, so they don't move at all. In full, with the two knobs:"
+                },
+                {
+                  "type": "code",
+                  "text": "M = forget * M + write * outer(key, new - old)"
+                },
+                {
+                  "type": "p",
+                  "text": "With forget = 1 and write = 1, this is exact memory. Now set write to 0.5 and do it again. Row 1 becomes 0 0 0.5 0.5. It is half 2 and half 3. That is the fuzzy notebook a normal model has. Keep it in mind, because later we will break our machine that way."
+                },
+                {
+                  "type": "h",
+                  "text": "Adding with a table of ANDs"
+                },
+                {
+                  "type": "p",
+                  "text": "The harder part is a + b. Take the smallest case first. Let a and b be 0 or 1, and let the result wrap round, so 1 + 1 gives 0. As one-hot, a is (a0, a1) and b is (b0, b1)."
+                },
+                {
+                  "type": "p",
+                  "text": "Make four units, one for each possible pair. The unit for the pair (i, j) should light up only if a is i and b is j:"
+                },
+                {
+                  "type": "code",
+                  "text": "unit 00 = max(0, a0 + b0 - 1)\nunit 01 = max(0, a0 + b1 - 1)\nunit 10 = max(0, a1 + b0 - 1)\nunit 11 = max(0, a1 + b1 - 1)"
+                },
+                {
+                  "type": "p",
+                  "text": "Try a = 1 and b = 0, so a = (0, 1) and b = (1, 0). Unit 10 gives 1 + 1 - 1 = 1. Unit 00 gives 0 + 1 - 1 = 0. Unit 11 gives 1 + 0 - 1 = 0. Unit 01 gives 0 + 0 - 1, which is negative, so 0. Exactly one unit is on."
+                },
+                {
+                  "type": "p",
+                  "text": "That \"minus 1\" is what makes it an AND. One match isn't enough. You need both."
+                },
+                {
+                  "type": "p",
+                  "text": "Then wire each unit to its answer. Units 00 and 11 go to \"0\". Units 01 and 10 go to \"1\". You have just built XOR, the classic problem that a network without a hidden layer can't solve, and you didn't need gradient descent."
+                },
+                {
+                  "type": "p",
+                  "text": "For numbers up to 63 we need 64 * 64 = 4,096 units. In matrix form:"
+                },
+                {
+                  "type": "code",
+                  "text": "hidden = relu(A_IN @ a + B_IN @ b - 1)\n(4096,)       (4096 x 64)(64,)\n\nsum = hidden @ SUM_OUT\n(64,)  (4096,)(4096 x 64)"
+                },
+                {
+                  "type": "p",
+                  "text": "It is a network with one hidden layer, the kind you have trained yourself. But here each hidden unit has a job you can name. The three tables have 786,432 places, and only 12,288 of them are not zero. That is under 2%. Nesformer is the same: 9.3 of its 467 million weights."
+                },
+                {
+                  "type": "p",
+                  "text": "Numbers wrap round at 64, so 63 + 1 = 0. That gives us subtraction for free. To subtract 1, add 63."
+                },
+                {
+                  "type": "h",
+                  "text": "A program is a matrix too"
+                },
+                {
+                  "type": "p",
+                  "text": "Our computer knows two instructions:"
+                },
+                {
+                  "type": "code",
+                  "text": "ADD x y z    cell x = cell y + cell z\nJZ  y z      if cell y holds 0, jump to line z"
+                },
+                {
+                  "type": "p",
+                  "text": "It sounds too poor to do anything. It is enough for a game."
+                },
+                {
+                  "type": "p",
+                  "text": "The program is stored in tables with one row per line. One table says which instruction it is, others say which cells to use. And the current line is another one-hot list, called pc for \"program counter\", with shape (64,). So fetching an instruction is the same as reading memory:"
+                },
+                {
+                  "type": "code",
+                  "text": "x = pc @ P_x        which cell to write\n(16,) (64,)(64 x 16)"
+                },
+                {
+                  "type": "p",
+                  "text": "To move on to the next line, multiply pc by a table that shifts everything one place. That is all \"next\" means."
+                },
+                {
+                  "type": "h",
+                  "text": "The if without an if"
+                },
+                {
+                  "type": "p",
+                  "text": "JZ is the tricky one. It has to jump only when two things are true: this instruction is a JZ, and the cell holds 0. That is an AND, and we have one of those:"
+                },
+                {
+                  "type": "code",
+                  "text": "jump = max(0, is_JZ + cell_is_0 - 1)\npc = jump * target + (1 - jump) * next"
+                },
+                {
+                  "type": "p",
+                  "text": "Whether the cell is 0 is easy to see. In one-hot form, it is simply the first number in its row."
+                },
+                {
+                  "type": "p",
+                  "text": "If jump is 1, the first half survives. If it is 0, the second half does. Both paths are always computed, and one is multiplied away. Graphics cards handle branches in shaders in much the same way."
+                },
+                {
+                  "type": "p",
+                  "text": "A small problem remains. Every step writes something to memory, but JZ has nothing to write. So it sends its write to cell 15, a cell that nobody reads. It is a rubbish bin. I like that trick: when you can't say \"do nothing\", say \"do it over there\"."
+                },
+                {
+                  "type": "h",
+                  "text": "A ball"
+                },
+                {
+                  "type": "p",
+                  "text": "Here is the whole game. Cell 1 is the place, cell 2 the speed, and cell 3 the opposite speed. Cell 4 is the distance to the far wall. Cell 0 always holds 0."
+                },
+                {
+                  "type": "code",
+                  "text": "0  ADD place = place + speed\n1  ADD room  = room + opposite\n2  JZ  place, 5      hit the near wall?\n3  JZ  room, 5       hit the far wall?\n4  JZ  zero, 0       next frame\n5  ADD spare = speed + zero\n6  ADD speed = opposite + zero\n7  ADD opposite = spare + zero\n8  JZ  zero, 0       next frame"
+                },
+                {
+                  "type": "p",
+                  "text": "Line 4 looks odd, but it is a plain \"go to line 0\", since cell 0 is always 0. Lines 5 to 7 swap the two speeds. Run it and the helper outside the machine draws the place, once per frame:"
+                },
+                {
+                  "type": "code",
+                  "text": "|...o......|\n|....o.....|\n|.....o....|\n|......o...|\n|.......o..|\n|........o.|\n|.........o|\n|........o.|"
+                },
+                {
+                  "type": "p",
+                  "text": "Every one of those pictures came out of one matrix formula, repeated."
+                },
+                {
+                  "type": "h",
+                  "text": "Is it really exact?"
+                },
+                {
+                  "type": "p",
+                  "text": "I wrote a second version of the machine in plain Python, with ordinary ifs, and compared all 16 cells and the current line after each step. Over 5,000 steps of the ball game there was no difference. Then I made 20 random programs and ran 500 steps of each. No difference there either."
+                },
+                {
+                  "type": "p",
+                  "text": "This is the test that nesformer's author ran, with a real emulator as the judge."
+                },
+                {
+                  "type": "h",
+                  "text": "Now spoil it"
+                },
+                {
+                  "type": "p",
+                  "text": "Here is the part I enjoyed most. Turn the forget knob from 1 to 0.9999. Each step now loses one part in ten thousand. How long does the ball last? I expected thousands of steps."
+                },
+                {
+                  "type": "code",
+                  "text": "forget 0.9999   first mistake at step 26\nforget 0.999    step 20\nforget 0.99     step 11\nforget 0.9      step 6"
+                },
+                {
+                  "type": "p",
+                  "text": "Twenty-six! And making the leak ten times smaller, from 0.999 to 0.9999, buys only six more steps. Something is growing."
+                },
+                {
+                  "type": "p",
+                  "text": "Look at how bright the 1 in the \"place\" cell is after each frame:"
+                },
+                {
+                  "type": "code",
+                  "text": "frame 1   0.9999\nframe 2   0.998\nframe 3   0.986\nframe 4   0.926\nframe 5   0.655"
+                },
+                {
+                  "type": "p",
+                  "text": "From the second frame on, the loss gets about five or six times bigger every frame. The reason is the AND. If a is 0.99 and b is 0.98, the unit gives 0.99 + 0.98 - 1 = 0.97. The two losses add up. The weaker result goes into the next addition and into the jump, which makes pc weaker, which weakens everything that pc looks up. The error feeds itself. By the next frame the machine is wrong."
+                },
+                {
+                  "type": "p",
+                  "text": "So a machine like this has to be perfect, or it is broken within seconds. There is no \"nearly\"."
+                },
+                {
+                  "type": "h",
+                  "text": "How real chips cope"
+                },
+                {
+                  "type": "p",
+                  "text": "Real chips are full of noise too, and they don't fall over. They have a cure: at every gate, a voltage that is nearly high gets pushed fully high. We can do the same with two ReLUs:"
+                },
+                {
+                  "type": "code",
+                  "text": "snap(v) = relu(10 v - 4.5) - relu(10 v - 5.5)"
+                },
+                {
+                  "type": "p",
+                  "text": "Put in 0.93: 4.8 - 3.8 = 1. Put in 0.2: 0 - 0 = 0. Anything above 0.55 becomes exactly 1, and anything below 0.45 becomes exactly 0. I applied it to each number as it is read:"
+                },
+                {
+                  "type": "code",
+                  "text": "               without snap    with snap\nforget 0.9999        26           5,995\nforget 0.999         20             613\nwrite 0.9            30           never, in 5,000 steps\nwrite 0.7            11           never, in 5,000 steps\nwrite 0.5             1               1"
+                },
+                {
+                  "type": "p",
+                  "text": "With a weak write, snapping cures it completely. With a leak, it only buys time. The reason is a nice one. Cell 5 and the zero cell are read, but they are not refreshed. Their 1 keeps fading, and once it drops below 0.55 no amount of snapping on reading will bring it back. You can predict the moment: 0.9999 multiplied by itself reaches 0.55 after about 5,980 steps. The program failed at 5,995."
+                },
+                {
+                  "type": "p",
+                  "text": "The memory chips in your laptop have exactly this problem. Their cells leak, so the whole memory is read and rewritten many times per second. It is the \"dynamic\" in dynamic RAM. You could add it here: use one extra write per step to refresh one row, in turn."
+                },
+                {
+                  "type": "p",
+                  "text": "And it explains why both projects set the knobs to exactly 1. A floating-point number can hold 1 and 0 perfectly. A trained model would land on something like 0.9997, and you have seen what happens then."
+                },
+                {
+                  "type": "h",
+                  "text": "Now change it"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess before you run each one."
+                },
+                {
+                  "type": "p",
+                  "text": "Add the refresh. Each step, read one row, snap it and write it back, going round all 16. Does forget 0.99 survive now? What about 0.9?"
+                },
+                {
+                  "type": "p",
+                  "text": "Write a program that multiplies two small numbers with only ADD and JZ. Mine would need a loop and a counter that goes down by adding 63."
+                },
+                {
+                  "type": "p",
+                  "text": "Add a paddle. The helper program may write one cell from the keyboard before each frame, exactly as nesformer's helper does."
+                },
+                {
+                  "type": "p",
+                  "text": "Start from random weights and train the adding part with gradient descent on all 4,096 pairs. Does it find a table of ANDs, or something else?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-blink",
+          "kind": "Game",
+          "tint": "",
+          "title": "Blink, and years of your life are gone",
+          "summary": "Before Your Eyes watches you through your webcam. Every time you blink, the story jumps ahead, whether you are ready or not.",
+          "source": "Game Developer on Before Your Eyes, 2021",
+          "url": "https://www.gamedeveloper.com/design/gone-before-you-blink-the-webcam-driven-gameplay-of-before-your-eyes",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "fill",
+              "d": "M 12 112 C 70 26 248 26 306 112 C 248 188 70 188 12 112 Z",
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 110,
+              "r": 58,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 110,
+              "r": 46,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 110,
+              "r": 37,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 159 110 L 159 84",
+              "c": "white",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 110 L 178 122",
+              "c": "white",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 12 112 C 70 26 248 26 306 112",
+              "c": "ink",
+              "w": 10,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 12 112 C 70 188 248 188 306 112",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 50 70 L 32 46",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 92 45 L 80 18",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 37 L 159 6",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 226 45 L 238 18",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 268 70 L 286 46",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Imagine a scene like this one. A boy is sitting on a beach with his mother, and she is about to tell him something. You want to hear it. Your eyes start to sting. You blink."
+            },
+            {
+              "type": "p",
+              "text": "Years have passed. The beach is gone, and she never finished the sentence."
+            },
+            {
+              "type": "p",
+              "text": "That is Before Your Eyes, a game from 2021 that watches you through your webcam. You play a man who has died and is telling his life story to a ferryman. Each memory plays in front of you. When you blink, time jumps ahead."
+            },
+            {
+              "type": "h",
+              "text": "A button you can't stop pressing"
+            },
+            {
+              "type": "p",
+              "text": "Every other control in games waits for you. You decide when to jump. Here the button is attached to your body, and sooner or later your body will press it."
+            },
+            {
+              "type": "p",
+              "text": "So the game never needs to tell you that time runs out and that you can't hold on to a moment. You feel it. You sit there with watering eyes, trying to keep somebody on the screen for two more seconds, and you lose. The mechanic is the message."
+            },
+            {
+              "type": "p",
+              "text": "The makers did think about sore eyes. Lead designer Bela Messex said that the point of the game is to let it go. Their practical answer was to keep it short."
+            },
+            {
+              "type": "h",
+              "text": "Making it fair"
+            },
+            {
+              "type": "p",
+              "text": "A blink isn't always dangerous. In some moments you look at an object and blink to use it, like a click. A metronome appears at the bottom of the screen when the next blink will carry you away. That small sign does a lot of work. Without it you would feel cheated. With it, you feel responsible."
+            },
+            {
+              "type": "p",
+              "text": "It was a nightmare for the writers. A player might blink half a second into a scene. So the important lines were moved to the start, and people who hold out are rewarded with extra ones. Every scene had to make sense when cut at any point."
+            },
+            {
+              "type": "h",
+              "text": "Seven years to notice a blink"
+            },
+            {
+              "type": "p",
+              "text": "It started as a student project with a prototype that won awards in 2014 and 2015. The finished game came out in April 2021."
+            },
+            {
+              "type": "p",
+              "text": "A good part of that was spent on one question: did the player just blink? They began with a ready-made face-tracking plugin, but it wanted you to sit in exactly the right place. Then Richard Beare, an electrical engineer who had never worked on a game, rewrote it to adapt to each face. He got most of the way in a few weeks. Fine-tuning went on for about three years."
+            },
+            {
+              "type": "p",
+              "text": "Everything gets in the way. Glasses reflect the screen. Turning your head makes your eyes look smaller to the camera. Squinting looks like half a blink. And every pair of eyes is a different shape."
+            },
+            {
+              "type": "h",
+              "text": "How you might build it"
+            },
+            {
+              "type": "p",
+              "text": "This is my own plan, not the studio's. A free face-tracking library gives you dots around each eye in every camera frame. Measure the height of the eye and divide it by the width. Open eyes give about 0.3. Shut eyes give close to 0."
+            },
+            {
+              "type": "p",
+              "text": "The obvious next step is \"below 0.2 means a blink\", and it is a trap. Somebody with narrow eyes, or somebody leaning back, may be under 0.2 all the time. Compare each player with themselves instead: a blink is a sudden drop to well below what has been normal for this person in the last few seconds."
+            },
+            {
+              "type": "p",
+              "text": "Then treat blinking like any other input. Give it a cooldown, so that one blink can't count twice. Allow a normal button as well, for people who can't use a camera. And say clearly that the video never leaves the computer."
+            },
+            {
+              "type": "p",
+              "text": "You can use other body signals in the same way. A microphone hears you hold your breath. A phone feels your hand shake. In a horror game, that could be the thing that gives you away."
+            },
+            {
+              "type": "check",
+              "text": "The story had to make sense even if a player blinked almost at once. How did the writers solve that?",
+              "answer": "They put the important lines at the start of each scene and made the later ones a bonus. A player who blinks early still gets the story, and one who holds out gets something extra."
+            },
+            {
+              "type": "try",
+              "text": "Make a screen in your engine that shows one sentence, one word at a time. Pressing space skips to the next sentence. Ask a friend to press it every time they blink. Did they start fighting their own eyes?"
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: a blink detector that isn't fooled",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Detecting a blink sounds like one line of code. I tried that line on 200 invented players, and it was awful. Here is how to get from awful to good."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: blink_detector.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/blink_detector.py"
+                },
+                {
+                  "type": "p",
+                  "text": "There is no camera in this program. It makes up the signal that a camera would give you. That has a big advantage: we know exactly when each blink happened, so we can mark the detector's homework."
+                },
+                {
+                  "type": "h",
+                  "text": "One number per frame"
+                },
+                {
+                  "type": "p",
+                  "text": "Face trackers put six points on each eye: the two corners, two on the upper lid and two on the lower lid. Tereza Soukupova and Jan Cech at the Czech Technical University turned them into one number in 2016, the eye aspect ratio. Height divided by width:"
+                },
+                {
+                  "type": "code",
+                  "text": "corners   (0, 0)    (30, 0)\nupper lid (10, 4)   (20, 4)\nlower lid (10, -5)  (20, -5)\n\nheights: 9 and 9      width: 30\nratio = (9 + 9) / (2 * 30) = 0.30"
+                },
+                {
+                  "type": "p",
+                  "text": "Now close the eye until it is only 15% as high. The heights become 1.35, the width stays 30, and the ratio is 0.045."
+                },
+                {
+                  "type": "p",
+                  "text": "Why divide by the width? If you lean towards the camera, everything gets twice as big, and the ratio stays the same. You don't want a player to blink by sitting back."
+                },
+                {
+                  "type": "h",
+                  "text": "Two hundred awkward players"
+                },
+                {
+                  "type": "p",
+                  "text": "Each invented player gets a minute at 30 frames per second and exactly 10 real blinks, each between 0.1 and 0.4 seconds long. Then I add trouble. Every player has their own eye shape, from 0.20 to 0.36 when open. The head turns slowly, which shrinks the eye by up to 30%. There are three squints of one to two and a half seconds. The camera adds noise, and in four single frames the tracker loses its mind."
+                },
+                {
+                  "type": "h",
+                  "text": "Try 1: below 0.2 is a blink"
+                },
+                {
+                  "type": "code",
+                  "text": "low = eye < 0.2"
+                },
+                {
+                  "type": "p",
+                  "text": "It caught 94% of the blinks. Not bad! But it also reported 43 blinks per minute that never happened. For one poor player it was 362."
+                },
+                {
+                  "type": "p",
+                  "text": "That average hides two groups. Players with wide eyes were mostly fine. For players whose normal openness sat near 0.2, the noise pushed the signal over and under the line all the time, and each crossing counted as a blink. In a game where a blink ends the scene, those people couldn't play at all."
+                },
+                {
+                  "type": "p",
+                  "text": "This isn't only a problem of my invented data. When Soukupova looked for the best fixed line on three real video collections, it came out as 0.27 on one, 0.15 on another and 0.08 on the third. No single number works for everybody."
+                },
+                {
+                  "type": "h",
+                  "text": "Try 2: compare players with themselves"
+                },
+                {
+                  "type": "p",
+                  "text": "What does \"open\" look like for this person, right now? Look at the last four seconds and take a high value, one that 80% of the frames are below:"
+                },
+                {
+                  "type": "code",
+                  "text": "normal = quantile(last 4 seconds, 0.8)\nlow = eye < 0.7 * normal"
+                },
+                {
+                  "type": "p",
+                  "text": "Why not the average? Because blinks and squints would drag it down. A high quantile ignores them. As long as the eye was open for a good part of those four seconds, you get the open value."
+                },
+                {
+                  "type": "p",
+                  "text": "That catches every one of the 2,000 blinks, and the false ones fall from 43 to 6.7 per minute. The worst player has 13. Head turns are slow, so the normal value follows them. Now almost all that is left comes from squints and single bad frames."
+                },
+                {
+                  "type": "h",
+                  "text": "Try 3: a blink has a length"
+                },
+                {
+                  "type": "p",
+                  "text": "Real blinks take about 0.1 to 0.4 seconds. A glitch lasts one frame. A squint lasts seconds. So look at how long the dip was:"
+                },
+                {
+                  "type": "code",
+                  "text": "keep it if   2 frames <= length <= 15 frames"
+                },
+                {
+                  "type": "p",
+                  "text": "Fifteen frames is half a second. Now there are 0.1 false blinks per minute, and still every real one is caught. For 186 of the 200 players there wasn't a single false one."
+                },
+                {
+                  "type": "code",
+                  "text": "detector              caught    false per minute   worst\nbelow 0.2              94.4%         43.0          362\nbelow 70% of usual    100.0%          6.7           13\n... and timed         100.0%          0.1            7"
+                },
+                {
+                  "type": "p",
+                  "text": "I ran it with three other sets of 200 players, and the table looked almost the same. Still, don't trust that 100%. I wrote both the test and the detector, and my fake squints are tidier than your face. It tells you which idea is better, not how good it will be on your webcam."
+                },
+                {
+                  "type": "h",
+                  "text": "The price: it is late"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at what try 3 really does. To know that a dip lasted less than half a second, you have to wait until it is over. So the game reacts when the eye opens again, up to 0.4 seconds late."
+                },
+                {
+                  "type": "p",
+                  "text": "For counting blinks that is fine. For a game, you have to choose. You could react at the start of the dip and sometimes be wrong. Or wait, and feel slow. Or be clever: cut to black as soon as the eye shuts, since the player can't see it anyway, and make the real decision when it opens. If it was a squint, fade back in as if nothing had happened."
+                },
+                {
+                  "type": "p",
+                  "text": "The blink itself is your loading screen. No other input device gives you a moment in which the player is guaranteed not to be looking."
+                },
+                {
+                  "type": "h",
+                  "text": "On the way to a real camera"
+                },
+                {
+                  "type": "p",
+                  "text": "For a real version you need the six points. MediaPipe is a free library from Google that finds face points in webcam pictures, and it works from Python. Use it in a small program that sends one number per frame to your engine over a local socket. The logic in Unity is then short. I haven't run this piece, so treat it as a sketch:"
+                },
+                {
+                  "type": "code",
+                  "text": "// C#, called once for each new camera value\nhistory.Enqueue(eye);\nif (history.Count > 120) history.Dequeue();\nfloat normal = Quantile(history, 0.8f);\nbool low = eye < 0.7f * normal;\nif (low) lowFrames++;\nelse {\n  if (lowFrames >= 2 && lowFrames <= 15) OnBlink();\n  lowFrames = 0;\n}"
+                },
+                {
+                  "type": "p",
+                  "text": "Quantile is a function you write yourself: copy the values, sort them, and take the one 80% of the way along."
+                },
+                {
+                  "type": "p",
+                  "text": "Use frame counts only if the camera keeps a steady 30 pictures per second. Cheap ones slow down in the dark, so it is safer to measure in seconds."
+                },
+                {
+                  "type": "h",
+                  "text": "Now change it"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess what happens each time, then run it."
+                },
+                {
+                  "type": "p",
+                  "text": "Set FPS to 10. In my run the best detector dropped to 70% of the blinks. Work out why before you look: how many frames does a blink of 0.15 seconds get? Then fix it."
+                },
+                {
+                  "type": "p",
+                  "text": "Shorten the window from four seconds to one. What does a long squint do to \"normal\" now?"
+                },
+                {
+                  "type": "p",
+                  "text": "Give one player a nervous habit: three quick blinks in a row. Are they counted as three?"
+                },
+                {
+                  "type": "p",
+                  "text": "Swap the 80% quantile for the average, and find the player who suffers most."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-pyramid",
+          "kind": "Wildcard",
+          "tint": "",
+          "title": "The pyramid that only lands one way up",
+          "summary": "Put it down on any side and it rolls over to the same one. It took decades to prove, and one blob of glue nearly ruined it.",
+          "source": "Quanta Magazine; Almádi, Dawson and Domokos, 2025",
+          "url": "https://www.quantamagazine.org/a-new-pyramid-like-shape-always-lands-the-same-side-up-20250625/",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 6 190 L 312 190",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 92 186 L 24 116 L 262 34 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 92 186 L 262 34 L 150 172 Z",
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 92 186 L 262 34 L 150 172 Z",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 92 186 L 24 116 L 60 103.6 L 112 168.2 Z",
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 286 48 C 306 84 300 128 270 160",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 268 138 L 268 163 L 293 160",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Picture a thin, lopsided pyramid on a table. It has four faces. Put it down on any of them and let go. It wobbles, tips over, maybe tips again, and always ends up lying on the same one."
+            },
+            {
+              "type": "p",
+              "text": "You can try to be sneaky and set it down gently. It makes no difference. Three of its faces are simply not places where it can rest."
+            },
+            {
+              "type": "p",
+              "text": "It is not a trick with magnets. It is the answer to a question about shapes that was asked in 1966 and settled with a working model only in 2025."
+            },
+            {
+              "type": "h",
+              "text": "Why this should be hard"
+            },
+            {
+              "type": "p",
+              "text": "Making something that always stands up is easy if it is round. Think of a toy with a heavy, curved bottom that bounces back when you push it. It rolls, so it can always find its way."
+            },
+            {
+              "type": "p",
+              "text": "A pyramid with flat sides can't roll. It has edges to climb over. And with only four faces, it has the fewest sides a solid can have. Each face is big, so each one looks like a comfortable place to sit."
+            },
+            {
+              "type": "p",
+              "text": "In 1966, the mathematicians John Conway and Richard Guy asked whether a solid pyramid of one material could have a single resting face. A few years later came the answer: no. However you shape it, there are always at least two."
+            },
+            {
+              "type": "p",
+              "text": "But Conway thought there was a loophole. What if the weight inside isn't spread evenly? He believed it could work, and never published a proof."
+            },
+            {
+              "type": "h",
+              "text": "A pyramid of bamboo and lead"
+            },
+            {
+              "type": "p",
+              "text": "In the 1980s he mentioned it to Robert Dawson, who tried to build one from split bamboo and lead foil. It seemed to work. Then the model was lost. Later it turned out that its edges may have been bent by the weight, which would be cheating, even if by accident."
+            },
+            {
+              "type": "p",
+              "text": "The question woke up again with Gabor Domokos in Budapest. He is known for the Gömböc, a smooth, rounded shape from 2006 that rights itself like a tortoise. In 2022 one of his students, Gergő Almádi, wrote a program that tried huge numbers of pyramids until it found one that worked. In 2023 the team had a proof of what such a pyramid must look like."
+            },
+            {
+              "type": "p",
+              "text": "On paper it was finished. Then they decided to build it."
+            },
+            {
+              "type": "h",
+              "text": "Denser than the Sun"
+            },
+            {
+              "type": "p",
+              "text": "The problem is how lopsided the weight must be. The centre of mass has to sit inside a tiny zone near one end. In one version of the design, the heavy part would have needed to be about 1.5 times as dense as the core of the Sun."
+            },
+            {
+              "type": "p",
+              "text": "They picked another version, where the pyramid falls in a different order. That one needed a heavy part thousands of times as dense as the rest. It is still absurd, but there is a way to get there: make the rest out of almost nothing."
+            },
+            {
+              "type": "p",
+              "text": "So the pyramid is mostly air. Its frame is made of carbon-fibre tubes 1 mm thick, and they are hollow too. The heavy part is a chunk of tungsten carbide, which is denser than lead. The longest side is 50 cm, and the whole thing weighs 120 grams. It had to be correct to a tenth of a gram and a tenth of a millimetre."
+            },
+            {
+              "type": "h",
+              "text": "The blob"
+            },
+            {
+              "type": "p",
+              "text": "It took months and thousands of euros. The model arrived, they put it down, and it didn't work."
+            },
+            {
+              "type": "p",
+              "text": "Then Domokos and the engineer noticed a small lump of dried glue on one corner. A technician spent about twenty minutes taking it off. They tried again. Domokos sent Almádi a message: \"It works.\""
+            },
+            {
+              "type": "h",
+              "text": "What is it for?"
+            },
+            {
+              "type": "p",
+              "text": "Mostly it is for the pleasure of knowing. But there is a real problem close by. Several Moon landers in recent years touched down and fell over. A lander that gets back up by itself, with no motors, only by its shape and the place of its weight, would be worth a lot. The team is working on that. There is a catch: rough ground is not a flat table, and there a shape alone may not be enough."
+            },
+            {
+              "type": "check",
+              "text": "A solid pyramid of one material always has at least two resting faces. How does the new one get away with only one?",
+              "answer": "Its weight isn't spread evenly. Almost all of it sits in a small, very dense part near one end, so the centre of mass is in a place where only one face can hold it up."
+            },
+            {
+              "type": "try",
+              "text": "Fold a long, thin pyramid from stiff paper and tape coins inside one corner. Test all four faces and count how many it will rest on. Move the coins and see if you can get down to two. Getting to one needs a very special shape."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: hunt for a one-sided pyramid",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Almádi found the first one with a brute-force search. You can do the same with numpy, in less than a hundred lines. The heart of it is a single question: if I put this pyramid on this face, does it stay?"
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: one_sided_pyramid.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/one_sided_pyramid.py"
+                },
+                {
+                  "type": "h",
+                  "text": "When does a thing stay up?"
+                },
+                {
+                  "type": "p",
+                  "text": "Stand up and lean to one side. You are fine until your middle is no longer above your feet. Then you fall."
+                },
+                {
+                  "type": "p",
+                  "text": "A pyramid follows the same rule. Its feet are the triangle it stands on. Draw a line straight down from the centre of mass. If it lands inside the triangle, the pyramid stays. If it lands outside an edge, the pyramid tips over that edge."
+                },
+                {
+                  "type": "p",
+                  "text": "So each face gets a yes or a no, and we count the yeses."
+                },
+                {
+                  "type": "h",
+                  "text": "Inside or outside, by hand"
+                },
+                {
+                  "type": "p",
+                  "text": "Take a triangle on the floor with corners A (0, 0), B (4, 0) and C (0, 3). The centre of mass is above the point P. Is P inside?"
+                },
+                {
+                  "type": "p",
+                  "text": "Walk around the triangle: A to B, B to C, C to A. If P is always on your left, it is inside. \"On your left\" is a cross product. For the walk from B to C:"
+                },
+                {
+                  "type": "code",
+                  "text": "step = C - B = (-4, 3)\n\nP = (1, 1):  P - B = (-3, 1)\n  -4 * 1  -  3 * (-3)  =  5    left, fine\n\nP = (3, 3):  P - B = (-1, 3)\n  -4 * 3  -  3 * (-1)  = -9    right, outside"
+                },
+                {
+                  "type": "p",
+                  "text": "So a weight above (1, 1) passes this edge, and one above (3, 3) tips over it. You may know this test from games. It is how you check whether a mouse click hit a triangle."
+                },
+                {
+                  "type": "p",
+                  "text": "In 3D the face is tilted, so \"left\" needs a direction to look from. That is the face's normal, the arrow standing straight up on it. The code takes the 3D cross product and multiplies it with the normal. The sign means the same thing as before."
+                },
+                {
+                  "type": "code",
+                  "text": "inside &= (cross(q - p, mass - p) * normal).sum(axis=1) > 0"
+                },
+                {
+                  "type": "p",
+                  "text": "Here p and q are the ends of an edge, each with shape (n, 3). One line tests n pyramids at once."
+                },
+                {
+                  "type": "h",
+                  "text": "First, check the old theorem"
+                },
+                {
+                  "type": "p",
+                  "text": "I made a million random pyramids of one solid material. For those, the centre of mass is just the average of the four corners. Then I counted resting faces:"
+                },
+                {
+                  "type": "code",
+                  "text": "resting faces      1        2        3        4\npyramids           0  390,535  238,565  370,900"
+                },
+                {
+                  "type": "p",
+                  "text": "Not a single one with only one face, as the proof says. A million misses is not a proof, of course. A random search can overlook something rare, and we are about to see how rare things can get."
+                },
+                {
+                  "type": "h",
+                  "text": "Now hide a weight"
+                },
+                {
+                  "type": "p",
+                  "text": "Next, the same number of random pyramids, but with the centre of mass at a random place inside. This stands for a pyramid of almost no weight, with something very heavy hidden in it."
+                },
+                {
+                  "type": "code",
+                  "text": "resting faces      1        2        3        4\npyramids          10  493,675  331,500  174,815"
+                },
+                {
+                  "type": "p",
+                  "text": "Ten in a million. They exist! Conway was right. And you can see why nobody found one by playing with paper."
+                },
+                {
+                  "type": "p",
+                  "text": "To pick a random point inside a pyramid, take four random positive numbers that add up to 1 and use them as the weights of an average of the four corners. That is what the Dirichlet line in the code does. Every possible place inside is equally likely."
+                },
+                {
+                  "type": "h",
+                  "text": "Climb instead of guessing"
+                },
+                {
+                  "type": "p",
+                  "text": "Ten lucky finds are not something you could build. In a real model the weight is never exactly where you want it. So we want a shape with a large safe zone."
+                },
+                {
+                  "type": "p",
+                  "text": "Give each pyramid a score: try 4,000 places for the weight and count how many leave only one resting face. Then improve it. Move all the corners a little at random. If the score is at least as good, keep the change, otherwise go back. Make the moves smaller over time. This is called hill climbing, and it is evolution with a single animal."
+                },
+                {
+                  "type": "p",
+                  "text": "Four runs with different random starts gave these zones, measured afterwards with 200,000 fresh points:"
+                },
+                {
+                  "type": "code",
+                  "text": "run 0    0.21% of the inside\nrun 1    0.39%\nrun 2    0.34%\nrun 3    0.46%"
+                },
+                {
+                  "type": "p",
+                  "text": "So the best I found leaves less than half a percent of the space inside. For comparison, the zone in the pyramid that was really built is 1.43 cubic centimetres out of 669, which is 0.21%. Mine isn't better. The real team had to think about materials and tubes too, and a big zone in an impossible place is useless."
+                },
+                {
+                  "type": "p",
+                  "text": "All my winners look alike: long and thin, with the longest edge three to five times the shortest. The paper explains it. The shape needs three edges in a row with a wide angle, more than 90 degrees, between their faces. It has to be able to roll over them like a badly made barrel."
+                },
+                {
+                  "type": "h",
+                  "text": "Why the winners measured again"
+                },
+                {
+                  "type": "p",
+                  "text": "Did you notice the 200,000 fresh points? It matters. The search picked the shape that did best on its own 4,000 points, so part of that score is luck with those points. It is the same trap as choosing a model by its score on the test set. Fresh points give an honest number."
+                },
+                {
+                  "type": "h",
+                  "text": "Where the glue comes in"
+                },
+                {
+                  "type": "p",
+                  "text": "Now the story of the blob makes sense. In a pyramid that weighs 120 grams, one gram of glue on a corner 25 cm away from the middle moves the centre of mass by about 2 mm. A zone of 1.43 cubic centimetres is about as big as a cube with sides of 11 mm. If you are close to its wall, 2 mm is enough to leave it. My one gram is a guess, but it shows the scale."
+                },
+                {
+                  "type": "h",
+                  "text": "Now change it"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess first, then run."
+                },
+                {
+                  "type": "p",
+                  "text": "Print the order of faces. For each face that fails, find the edge that is crossed and see which face it lands on next. Does your pyramid go straight home, or through the others?"
+                },
+                {
+                  "type": "p",
+                  "text": "Move the weight by 1% of the longest side in a random direction. How often does your best shape still work?"
+                },
+                {
+                  "type": "p",
+                  "text": "Force the weight to sit on one corner. Can that ever work?"
+                },
+                {
+                  "type": "p",
+                  "text": "Do it in 2D with a flat triangle and its three sides, with a weight hidden anywhere inside. Can you find a triangle that rests on only one side? In a million tries I didn't, so think about why."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-larson",
+          "kind": "Long read",
+          "tint": "",
+          "title": "He beat a game show with a pause button",
+          "summary": "The lights on the board looked random. An ice-cream truck driver taped them, found five patterns, and won $110,237 live on set.",
+          "source": "The Strong National Museum of Play; Wikipedia",
+          "url": "https://www.museumofplay.org/blog/luckiest-man-in-game-shows/",
+          "minutes": 8,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 12,
+              "y": 7,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 62,
+              "y": 7,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 112,
+              "y": 7,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 162,
+              "y": 7,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 212,
+              "y": 7,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 262,
+              "y": 7,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 262,
+              "y": 47,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 262,
+              "y": 87,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 262,
+              "y": 127,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 262,
+              "y": 167,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 212,
+              "y": 167,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 162,
+              "y": 167,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 112,
+              "y": 167,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 62,
+              "y": 167,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 12,
+              "y": 167,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 12,
+              "y": 127,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 12,
+              "y": 87,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 12,
+              "y": 47,
+              "w": 44,
+              "h": 34,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 104,
+              "r": 46,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 141,
+              "y": 80,
+              "w": 13,
+              "h": 48,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 164,
+              "y": 80,
+              "w": 13,
+              "h": 48,
+              "r": 3,
+              "c": "card"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "On 19 May 1984, a man in a television studio in Los Angeles hit a red button and won thousands of dollars. He should have stopped. The board in front of him was about to take it all away, as it did to nearly everyone."
+            },
+            {
+              "type": "p",
+              "text": "He hit the button again. And again. Up in the control room, people were starting to wonder. The man's name was Michael Larson, he drove an ice-cream truck in Ohio, and he was doing something that couldn't be done."
+            },
+            {
+              "type": "h",
+              "text": "The board"
+            },
+            {
+              "type": "p",
+              "text": "The show was called Press Your Luck. The board was a ring of 18 squares. A light jumped around it, faster than you could follow, while the prizes in the squares kept changing. You hit a red button and the light stopped. You won whatever it was on."
+            },
+            {
+              "type": "p",
+              "text": "Or you met a Whammy, a little cartoon thief who took everything you had. On average, one spin in six was a Whammy."
+            },
+            {
+              "type": "p",
+              "text": "So the sensible plan was to spin a few times, be grateful and pass. The longer you went on, the more you had to lose. That was the whole show, and it was in the name."
+            },
+            {
+              "type": "p",
+              "text": "It looked random. The light, the noise and the shouting all said so."
+            },
+            {
+              "type": "h",
+              "text": "A man with a lot of televisions"
+            },
+            {
+              "type": "p",
+              "text": "Larson was in his thirties and had spent his life looking for the crack in things. When a bank offered a bonus for opening an account, he opened one after another under different names. He once registered a small company, hired himself and fired himself, so that he could collect unemployment money."
+            },
+            {
+              "type": "p",
+              "text": "He also had a wall of television sets, all running at once. His girlfriend, Teresa Dinwitty, said they gave off so much heat that the paint came off the wall. He was looking for a chance, and he thought it might come through the screen."
+            },
+            {
+              "type": "p",
+              "text": "In November 1983 it did. He saw Press Your Luck, which was only about two months old, and something bothered him about that light. He bought a video recorder."
+            },
+            {
+              "type": "p",
+              "text": "Then he did what nobody at the network seems to have expected. He taped the show day after day and went through it one frame at a time."
+            },
+            {
+              "type": "h",
+              "text": "Five"
+            },
+            {
+              "type": "p",
+              "text": "The light was not random. It followed a fixed path around the board. When it got to the end, it followed another. There were five of these paths, and that was all."
+            },
+            {
+              "type": "p",
+              "text": "It is a mistake every games programmer will recognise. Real randomness is a nuisance to make, so you record a few good-looking sequences and play them in turn. For a player who watches one episode, five is as good as infinity. For a man with a pause button and no job, five is a list to learn by heart."
+            },
+            {
+              "type": "p",
+              "text": "He found something better still. Two of the 18 squares never held a Whammy: number 4 and number 8. In the second half of the show, both of them always gave money plus one more spin."
+            },
+            {
+              "type": "p",
+              "text": "Think about what that means. Land there and you get paid, and your turn doesn't end. Land there every time and it never ends."
+            },
+            {
+              "type": "p",
+              "text": "So he didn't need to understand the whole board. He needed to know when the light would reach two squares. He practised at home for months, sitting in front of the tape with the pause button as his red button."
+            },
+            {
+              "type": "p",
+              "text": "And here is the detail that I can't get over. The network had been warned. The show's creator, Bill Carruthers, had asked for a computer that could run twelve patterns. He was given five. He said that a contestant would memorise the board. Somebody answered that a viewer would have to care an awful lot to memorise the lights."
+            },
+            {
+              "type": "h",
+              "text": "\"There's something about this guy\""
+            },
+            {
+              "type": "p",
+              "text": "In May 1984 Larson spent the last of his money on getting to Los Angeles and tried out for the show. He told them about his daughter's sixth birthday, and that he couldn't afford a present."
+            },
+            {
+              "type": "p",
+              "text": "Carruthers was charmed. The man who chose contestants, Bob Edwards, was not. \"There's something about this guy that worries me,\" he said. Carruthers overruled him."
+            },
+            {
+              "type": "p",
+              "text": "When the cameras started, it all went wrong. Larson buzzed in too early on the first question. On his very first spin he hit a Whammy. By the half-way point he had $2,500 and was in last place. The other two, a minister named Ed Long and a dental assistant named Janie Litras, had over $4,000 each."
+            },
+            {
+              "type": "p",
+              "text": "But he had seen the real board now, and had his timing. In the second half he had seven spins to begin with."
+            },
+            {
+              "type": "h",
+              "text": "It doesn't stop"
+            },
+            {
+              "type": "p",
+              "text": "He hit square 4. Money, and another spin. He hit it again. Then 8. Then 4."
+            },
+            {
+              "type": "p",
+              "text": "$20,000. $40,000. To see how strange this was, look at Ed Long next to him. Long was the returning champion, and he had won $11,516 in his last game. The half-hour show was running far over its time, because one man's turn would not end."
+            },
+            {
+              "type": "p",
+              "text": "At $80,000 he had broken the record for a daytime show on that network, and he kept going. At one point he landed on his two squares 29 times in a row."
+            },
+            {
+              "type": "p",
+              "text": "Upstairs, everybody could see that something was wrong. Nobody could say what. He wasn't touching the machine, and there was no signal from the audience. He was playing the game by its rules. There was no reason to stop him, and so the tape kept rolling. Carruthers watched his prediction come true and said: \"He's done it.\""
+            },
+            {
+              "type": "p",
+              "text": "Then, after passing $100,000, he let go. It wasn't greed that he had run out of. He was tired, and the patterns had started to slip away from him. He passed his remaining spins to the others."
+            },
+            {
+              "type": "p",
+              "text": "It nearly went wrong even then. The rules let the others pass spins back, and Litras gave him three that he had to play. He got two right. On the third he pressed too soon and missed. The square he landed on held a trip to the Bahamas. It could have been a Whammy, and then he would have had nothing."
+            },
+            {
+              "type": "p",
+              "text": "The final count was $110,237. Out of 47 spins, 41 had landed on his two squares."
+            },
+            {
+              "type": "h",
+              "text": "Was it cheating?"
+            },
+            {
+              "type": "p",
+              "text": "The network certainly thought so. Lawyers and managers went through the tape and the rule book, looking for the rule he had broken. They didn't find one. The rules didn't say that you couldn't pay attention."
+            },
+            {
+              "type": "p",
+              "text": "A few weeks later they posted him the cheque. One of the people involved said later that the general feeling was that he hadn't cheated. He was just smarter than the network."
+            },
+            {
+              "type": "p",
+              "text": "The board was reprogrammed with many more patterns, and winnings were capped. The game was shown in June, split over two days and without any fuss. For years afterwards it wasn't repeated."
+            },
+            {
+              "type": "h",
+              "text": "What happened to the money"
+            },
+            {
+              "type": "p",
+              "text": "You might hope that he took his cheque and lived quietly. That wasn't who he was. He had beaten a system, and he wanted the next one."
+            },
+            {
+              "type": "p",
+              "text": "A good part went on tax. Another part went into a property deal that turned out to be a fraud. Then he heard a radio station promise $30,000 to anyone with a dollar bill whose serial number matched the one read out on air. Most people would keep an eye on their wallet. Larson went to the bank and took out tens of thousands of dollars, in single dollar bills."
+            },
+            {
+              "type": "p",
+              "text": "He went through them one at a time, for about two weeks. No match. The bills lay in the house in grocery bags. One evening they went to a Christmas party, and when they came back, about $50,000 was gone. Nobody was ever caught. He suspected her, she left with the children, and that was the end of it."
+            },
+            {
+              "type": "p",
+              "text": "Ten years later he was in trouble again, and then on the run. He was accused of selling shares in a lottery that didn't exist, and thousands of people had lost money. He died of cancer in Florida in February 1999, aged 49, having fled there from Ohio."
+            },
+            {
+              "type": "h",
+              "text": "The honest part"
+            },
+            {
+              "type": "p",
+              "text": "It is tempting to see him as a hero, and it is easy to see him as a crook. For most of his life the second is closer to the truth. He took money from people who trusted him."
+            },
+            {
+              "type": "p",
+              "text": "But for one afternoon in May he did something else. He did six months of dull, careful work that nobody asked for, on a thing that everyone else took to be luck. Then he stood up in front of the cameras and did it live, with one mistake costing everything."
+            },
+            {
+              "type": "p",
+              "text": "If you write games, there is a small lesson too. Somewhere in your code there is a line that you think nobody will ever look at closely. A shuffle that isn't quite a shuffle, or a seed that is always the same. Most players won't notice. You are not writing it for most players. You are writing it for the one with the pause button."
+            },
+            {
+              "type": "check",
+              "text": "Larson's two squares never held a Whammy. Why was the free extra spin on them just as important?",
+              "answer": "Without it, each good hit would have used up a turn, and he would have run out after seven. The extra spin replaced the one he had used, so he could go on for as long as his timing held."
+            },
+            {
+              "type": "try",
+              "text": "Look in one of your own games for the thing that players believe is random: enemy spawns, loot, a shuffle. Record 30 rounds and try to predict the next one. If you can do better than chance, so can they."
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: when should the control room have known?",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "The people upstairs saw a man win, and win, and win. At what point is it no longer luck? You can answer that with Bayes' rule and a pencil. It is also a good way to get a feel for prior, likelihood and posterior, because each of them is somebody's opinion in that room."
+                },
+                {
+                  "type": "h",
+                  "text": "Two stories"
+                },
+                {
+                  "type": "p",
+                  "text": "There are two explanations. Story L: he is lucky. The light stops anywhere, and each of the 18 squares is equally likely. Story K: he knows. He is aiming for squares 4 and 8, and he hits them 95% of the time. The 95% is my own guess, and so is the simple version of luck."
+                },
+                {
+                  "type": "p",
+                  "text": "The likelihood is how well each story predicts what you see. For a single spin that lands on 4 or 8:"
+                },
+                {
+                  "type": "code",
+                  "text": "if lucky:   2 / 18 = 0.111\nif he knows:       0.95\nratio = 0.95 / 0.111 = 8.55"
+                },
+                {
+                  "type": "p",
+                  "text": "So each such spin speaks for K by a factor of 8.55. It doesn't prove anything. It just makes K 8.55 times more believable compared with L than it was before."
+                },
+                {
+                  "type": "p",
+                  "text": "What if he misses? Then it goes the other way:"
+                },
+                {
+                  "type": "code",
+                  "text": "if lucky:   16 / 18 = 0.889\nif he knows:       0.05\nratio = 0.05 / 0.889 = 0.056"
+                },
+                {
+                  "type": "p",
+                  "text": "A miss makes K about 18 times less believable. Good evidence has to be able to hurt your theory too."
+                },
+                {
+                  "type": "h",
+                  "text": "The opinion you came in with"
+                },
+                {
+                  "type": "p",
+                  "text": "Before the first spin, how likely is it that a contestant has the board in his head? Nobody had ever done it. Say one in a million. This is the prior. Written as odds, it is 1 to 1,000,000, or 0.000001."
+                },
+                {
+                  "type": "p",
+                  "text": "The rule for updating is one line:"
+                },
+                {
+                  "type": "code",
+                  "text": "new odds = old odds * ratio"
+                },
+                {
+                  "type": "p",
+                  "text": "Now just keep multiplying:"
+                },
+                {
+                  "type": "code",
+                  "text": "hits in a row    odds for \"he knows\"\n     1            0.0000086\n     3            0.00063\n     5            0.046\n     6            0.39\n     7            3.3\n     8            29\n    10            2,088"
+                },
+                {
+                  "type": "p",
+                  "text": "After six hits you should still bet on luck. After seven you should bet that he knows, with 77% (that is 3.3 divided by 4.3). After eight it is 97%. That last number, what to believe after seeing the data, is the posterior."
+                },
+                {
+                  "type": "p",
+                  "text": "I find the speed of it surprising. You start out thinking the idea is absurd, a million to one against. Eight spins later, you should be nearly sure."
+                },
+                {
+                  "type": "h",
+                  "text": "Add instead of multiply"
+                },
+                {
+                  "type": "p",
+                  "text": "Multiplying long rows of numbers is unpleasant, so take logarithms. With base 10, one in a million is -6. A hit adds log(8.55) = 0.93. A miss adds log(0.056) = -1.25."
+                },
+                {
+                  "type": "code",
+                  "text": "score = -6 + 0.93 * hits - 1.25 * misses"
+                },
+                {
+                  "type": "p",
+                  "text": "Above zero, bet on K. Seven hits and no miss give 0.52. Add one miss and you are at -0.73, back on the side of luck."
+                },
+                {
+                  "type": "p",
+                  "text": "You know this formula. It is a starting value plus a number times a count plus another number times a count. That is what is inside logistic regression before the squeeze, with the prior as the bias. And adding up one term for each piece of evidence is what Naive Bayes does. The \"naive\" part is treating the spins as independent. That is fair for luck, and a bit less fair for a man who gets tired."
+                },
+                {
+                  "type": "p",
+                  "text": "Now the whole game: 41 hits and 6 misses."
+                },
+                {
+                  "type": "code",
+                  "text": "-6 + 0.93 * 41 - 1.25 * 6 = about 25"
+                },
+                {
+                  "type": "p",
+                  "text": "That is odds of ten to the power of 25. The one in a million that we began with hardly matters any more. Somebody who came in with one in a billion would end at 22, and agree with us. With enough data, the prior is washed away. With little data, it decides everything."
+                },
+                {
+                  "type": "h",
+                  "text": "The control room watched the wrong thing"
+                },
+                {
+                  "type": "p",
+                  "text": "But the people upstairs didn't think about squares 4 and 8. What they noticed was that he never met a Whammy. How strong is that as evidence?"
+                },
+                {
+                  "type": "p",
+                  "text": "A lucky player avoids it with a chance of 5/6 = 0.833. Somebody who knows avoids it nearly always, say 0.99. The ratio is only 1.19. So each safe spin makes you a tiny bit more suspicious:"
+                },
+                {
+                  "type": "code",
+                  "text": "1.19 multiplied by itself 81 times  is just over  1,000,000"
+                },
+                {
+                  "type": "p",
+                  "text": "Eighty-one spins, against seven! It is the same man and the same evening. The difference is only in what you count. \"He didn't lose\" is something that happens to lucky people all the time. \"He landed on the same two squares again\" is not."
+                },
+                {
+                  "type": "p",
+                  "text": "That is worth remembering when you hunt a bug or a cheater. Don't only ask whether something is strange. Ask what one explanation predicts and the other doesn't, and count that."
+                },
+                {
+                  "type": "h",
+                  "text": "A trap: the number that sounds like proof"
+                },
+                {
+                  "type": "p",
+                  "text": "You will read that the chance of 45 spins without a Whammy is about 0.027%. That is right: 5/6 to the power of 45 is 0.00027. It is tempting to go on and say \"so there is a 0.027% chance that he was just lucky\"."
+                },
+                {
+                  "type": "p",
+                  "text": "That second sentence is wrong, and it is one of the most common mistakes in statistics. The first number is the chance of the data if he is lucky. The second would be the chance that he is lucky, given the data. To get from one to the other you need the prior, and how well the other story predicts the data."
+                },
+                {
+                  "type": "p",
+                  "text": "Try it: start at one in a million and use the 45 safe spins. The ratio is 1.19 to the power of 45, about 2,300. The odds go from 0.000001 to 0.0023. You should still believe in luck, even though the thing you saw was so unlikely. Knowing the board was more unlikely still."
+                },
+                {
+                  "type": "p",
+                  "text": "Something has to be the explanation. A rare event only counts against luck if something else explains it better and isn't even rarer."
+                },
+                {
+                  "type": "h",
+                  "text": "What the numbers can't tell you"
+                },
+                {
+                  "type": "p",
+                  "text": "By spin ten, the maths is sure that he knows. But knows how? He may have learned the patterns. He may have a friend at the controls. The machine may be broken. All three predict the same hits, so each hit raises all three together, and their order stays as it was in the prior."
+                },
+                {
+                  "type": "p",
+                  "text": "That was exactly the network's problem. They were certain that it wasn't luck, and had no evidence for anything against the rules. To tell those stories apart you need a different observation, something only one of them predicts. For example, change the patterns and let him play again. If he is a memory man, he falls back to luck. They did change the patterns. They never let him try again."
+                },
+                {
+                  "type": "p",
+                  "text": "Work this one out yourself. Suppose you think he hits his squares only 60% of the time when he knows. What are the two ratios now, and after how many straight hits do you change your mind? I get 5.4 and 0.45, and nine hits."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "items": [
         {
