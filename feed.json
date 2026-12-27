@@ -2,6 +2,2785 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "id": "2026-12-27-kinect",
+          "kind": "ML paper",
+          "tint": "",
+          "title": "Kinect found your elbow by playing twenty questions",
+          "summary": "An Xbox had to spot your elbow in a messy living room, 200 times a second. It did it with three decision trees and some almost silly questions.",
+          "source": "Shotton et al., Microsoft Research, CVPR 2011",
+          "url": "https://www.microsoft.com/en-us/research/?p=160924",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 137 142 L 108 196",
+              "c": "white",
+              "w": 26,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 181 142 L 210 196",
+              "c": "ink",
+              "w": 26,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 126 74 L 78 78",
+              "c": "ink",
+              "w": 22,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 78 78 L 40 28",
+              "c": "red",
+              "w": 20,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 192 74 L 240 78",
+              "c": "white",
+              "w": 22,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 240 78 L 278 28",
+              "c": "red",
+              "w": 20,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 124,
+              "y": 62,
+              "w": 70,
+              "h": 40,
+              "r": 10,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 124,
+              "y": 106,
+              "w": 70,
+              "h": 40,
+              "r": 10,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 32,
+              "r": 25,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 32,
+              "y": 18,
+              "r": 14,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 286,
+              "y": 18,
+              "r": 14,
+              "c": "ink"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "In 2010, people stood in front of a TV and waved. An Xbox with a camera called Kinect knew which blob was a hand and which was a knee. There were no markers and no controller. It had to work on the first try, for a stranger, in a messy living room."
+            },
+            {
+              "type": "p",
+              "text": "Following a body from frame to frame sounds sensible, but once such a system loses you, it stays lost. So the Microsoft team did something that sounds worse. They forgot the past completely. Every single frame was solved from scratch, about 200 times a second."
+            },
+            {
+              "type": "p",
+              "text": "The brain doing it was three decision trees."
+            },
+            {
+              "type": "h",
+              "text": "Twenty questions, for every pixel"
+            },
+            {
+              "type": "p",
+              "text": "You know the game of twenty questions. A decision tree is that game, written down. You start at the top, answer yes or no, move down a branch, and ask the next question. At the bottom sits a guess."
+            },
+            {
+              "type": "p",
+              "text": "Kinect's camera gave a depth picture: each pixel says how far away that spot is. The trees played the game for each pixel on the player. The goal was to name one of 31 body parts, such as \"left elbow\" or \"right knee\"."
+            },
+            {
+              "type": "p",
+              "text": "And the questions were almost silly. Take this pixel. Look at the depth at some spot above it and another spot to the side. Is the difference bigger than some number? That's all. If the spot above is the far wall, you may be on top of a head. If the spot below is far away, you may be on a hand or a foot."
+            },
+            {
+              "type": "p",
+              "text": "One question like that tells you very little. Twenty in a row, each chosen because of the earlier answers, tell you a lot. Each tree asked at most twenty, and three trees voted. So a pixel was named after at most 60 tiny comparisons."
+            },
+            {
+              "type": "h",
+              "text": "One neat trick"
+            },
+            {
+              "type": "p",
+              "text": "A person far away looks small. \"Look 40 pixels up\" would land on the ceiling. So the question divides the jump by the pixel's own depth. Twice as far away means half the jump. The same question now works at two metres and at four."
+            },
+            {
+              "type": "h",
+              "text": "Who picks the questions?"
+            },
+            {
+              "type": "p",
+              "text": "Nobody wrote them by hand. For every branch, the computer tried 2,000 random pairs of spots, each with 50 cut-off values. It kept the one that sorted the training pixels best. Then it did the same for the next branch."
+            },
+            {
+              "type": "p",
+              "text": "This needs a huge pile of labelled bodies, and nobody was going to colour in elbows by hand. So the team made fake people. They recorded real movement, about 500,000 frames of dancing, kicking and driving. They put it on computer-made bodies of many shapes, with different clothes and hair. The computer drew each body, so it knew every label for free. Training three trees on a million pictures took about a day on 1,000 processor cores."
+            },
+            {
+              "type": "h",
+              "text": "When 20 questions is too many"
+            },
+            {
+              "type": "p",
+              "text": "With only 15,000 pictures, the trees began to get worse after about 17 levels. They had started to memorise. You know this as overfitting. With 900,000 pictures it didn't show up, and deeper kept helping right up to 20."
+            },
+            {
+              "type": "p",
+              "text": "My toy version with stick people shows the same thing. A tree trained on 10 people scored about 97% on them and 86% on new people. Trained on 300 people, it scored about 96% on new ones."
+            },
+            {
+              "type": "h",
+              "text": "Where it fails"
+            },
+            {
+              "type": "p",
+              "text": "The trees never see \"a person\". They see one pixel and a few spots near it. When arms are crossed over the chest, the depth barely changes and the clue is gone. A tree can also be sure and wrong. That's why the system didn't trust single pixels. It looked for places where many pixels agreed, and called that the joint."
+            },
+            {
+              "type": "h",
+              "text": "Why it matters to you"
+            },
+            {
+              "type": "p",
+              "text": "A decision tree wants no scaling, no gradient and no matrix. It works on a table of mixed columns: a college, a branch, a year, a category. If you ever predict cutoff ranks from such a table, a forest of trees is a strong first model to try."
+            },
+            {
+              "type": "check",
+              "text": "Why did the team divide the jump by the pixel's depth? What would go wrong without it?",
+              "answer": "A far person covers fewer pixels, so a fixed jump would land on different body parts at different distances. Dividing makes the jump match the same real distance on the body. Without it, the tree must spend questions, and training data, on learning each distance separately."
+            },
+            {
+              "type": "try",
+              "text": "Play twenty questions with a friend about animals, and write down each question. After each one, ask: did it split the animals still possible into two fair halves? The best questions do. That is the rule a tree uses, and the first deeper section puts a number on it."
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: how a tree picks its questions",
+              "minutes": 11,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "A tree is a pile of questions. So there is really only one thing to understand: what makes one question better than another? After that, everything else follows, including why three trees beat one."
+                },
+                {
+                  "type": "h",
+                  "text": "The picture first"
+                },
+                {
+                  "type": "p",
+                  "text": "Imagine a bag of 8 pixels, 4 from arms and 4 from the body. You put in your hand and guess. You will be wrong half the time. The bag is as mixed as it can be."
+                },
+                {
+                  "type": "p",
+                  "text": "A question pours the bag into two smaller bags. A good question leaves you with two boring bags, where you already know what will come out. So we need a number for how mixed a bag is. Then the best question is the one that lowers it most."
+                },
+                {
+                  "type": "h",
+                  "text": "A number for mixed"
+                },
+                {
+                  "type": "p",
+                  "text": "The usual number is entropy. For a bag where a share p1 is arm and a share p2 is body:"
+                },
+                {
+                  "type": "code",
+                  "text": "H = -(p1 log2 p1 + p2 log2 p2)"
+                },
+                {
+                  "type": "p",
+                  "text": "Try three bags:"
+                },
+                {
+                  "type": "code",
+                  "text": "4 arm, 4 body:  p = .5, .5    H = 1\n3 arm, 1 body:  p = .75, .25  H = .811\n2 arm, 0 body:  p = 1, 0      H = 0"
+                },
+                {
+                  "type": "p",
+                  "text": "Read H as \"how many yes-or-no questions am I still missing, on average?\" A fair coin needs one. A sure thing needs none."
+                },
+                {
+                  "type": "p",
+                  "text": "You have met this number before, in logistic regression. Suppose you must give one fixed probability for the whole bag and get scored by log loss. For the 3 and 1 bag, the best you can say is .75. Your average loss is then:"
+                },
+                {
+                  "type": "code",
+                  "text": "-(.75 ln .75 + .25 ln .25) = .562"
+                },
+                {
+                  "type": "p",
+                  "text": "And .811 times ln 2 is also .562. It is the same thing in different units. So entropy is the log loss of the best lazy guess. A tree lowers log loss, just like logistic regression. It only does it by cutting the data into pieces, where logistic regression tilts a line."
+                },
+                {
+                  "type": "h",
+                  "text": "Two questions, by hand"
+                },
+                {
+                  "type": "p",
+                  "text": "Back to the bag of 8. Here are two questions we could ask."
+                },
+                {
+                  "type": "code",
+                  "text": "Question 1:  yes -> 3 arm, 1 body\n             no  -> 1 arm, 3 body\n\nQuestion 2:  yes -> 2 arm, 0 body\n             no  -> 2 arm, 4 body"
+                },
+                {
+                  "type": "p",
+                  "text": "Which is better? Count mistakes first. After question 1, you say \"arm\" for yes and \"body\" for no, and you get 2 wrong. After question 2, you do the same and also get 2 wrong. A tie."
+                },
+                {
+                  "type": "p",
+                  "text": "Now use entropy. After the split we average the two bags, and a bigger bag counts more. The drop is called information gain."
+                },
+                {
+                  "type": "code",
+                  "text": "Q1:  1 - (4/8 * .811 + 4/8 * .811) = .189\nQ2:  1 - (2/8 * 0    + 6/8 * .918) = .311"
+                },
+                {
+                  "type": "p",
+                  "text": "Question 2 wins clearly. Why? It has finished part of the job. Two pixels are settled for good, and nobody needs to ask about them again. Counting mistakes can't see this, because it only looks at today's score. Entropy rewards progress that later questions can use."
+                },
+                {
+                  "type": "p",
+                  "text": "Many libraries use Gini instead: 1 minus the sum of the squared shares. For 3 and 1 it is 1 - .5625 - .0625 = .375. For half and half it is .5. It behaves nearly the same way, and it skips the logarithm."
+                },
+                {
+                  "type": "h",
+                  "text": "From one question to thousands"
+                },
+                {
+                  "type": "p",
+                  "text": "The Kinect team tried 2,000 pairs of spots with 50 cut-offs at each branch. You can't loop over that slowly in Python. Here is the table version, on our 8 pixels."
+                },
+                {
+                  "type": "p",
+                  "text": "Put the answers in a table called hot, with one row per pixel and one column per class. Pixels 1 to 4 are arms."
+                },
+                {
+                  "type": "code",
+                  "text": "hot (8 x 2) = 1 0\n              1 0\n              1 0\n              1 0\n              0 1\n              0 1\n              0 1\n              0 1"
+                },
+                {
+                  "type": "p",
+                  "text": "Put the questions in a table called yes, with one row per question and one column per pixel. A 1 means this pixel answers yes."
+                },
+                {
+                  "type": "code",
+                  "text": "yes (2 x 8) = 1 1 1 0 1 0 0 0    question 1\n              1 1 0 0 0 0 0 0    question 2"
+                },
+                {
+                  "type": "p",
+                  "text": "Do one entry by hand. How many arms say yes to question 1? Go along the first row of yes and down the first column of hot, multiply, and add up: 1 + 1 + 1 + 0 + 0 + 0 + 0 + 0 = 3. That \"along and down\" is matrix multiplication. So all the counts come in one go:"
+                },
+                {
+                  "type": "code",
+                  "text": "left = yes @ hot     (2 x 8)(8 x 2) = (2 x 2)\n\nleft  = 3 1\n        2 0\n\nright = [4 4] - left = 1 3\n                       2 4"
+                },
+                {
+                  "type": "p",
+                  "text": "The 8 disappears because we added over the pixels. What's left is questions by classes, which is what you want. With 150 questions, 6 parts and N pixels, the shapes are (150 x N)(N x 6) = (150 x 6). That is one line in the program below."
+                },
+                {
+                  "type": "h",
+                  "text": "The tree is greedy"
+                },
+                {
+                  "type": "p",
+                  "text": "A tree picks the best question now and never goes back. This can fail badly. Say you win when exactly one of two coins shows heads. Asking about the first coin tells you nothing: you still win half the time. The second coin alone also tells you nothing. The gain is 0 for both, yet together they decide the game completely. A greedy tree sees no reason to start."
+                },
+                {
+                  "type": "p",
+                  "text": "Real data is rarely that mean. But this is why \"stop when the gain is small\" is a risky rule. It is often safer to grow the tree big and then cut it back, or to grow many."
+                },
+                {
+                  "type": "h",
+                  "text": "Now predict a number"
+                },
+                {
+                  "type": "p",
+                  "text": "For a closing rank, the bag holds numbers, not classes. The lazy guess is the average, and \"mixed\" means the squared distance from the average. Here are six made-up courses, sorted by how popular they are:"
+                },
+                {
+                  "type": "code",
+                  "text": "popularity:    1     2     3     4     5     6\nclosing rank:  1200  1500  1800  5200  6000  8300"
+                },
+                {
+                  "type": "p",
+                  "text": "With one bag, the average is 4,000. The squared errors add up to 42.86 million. Now try all five places to cut:"
+                },
+                {
+                  "type": "code",
+                  "text": "cut after 1:  33.45 million\ncut after 2:  21.79 million\ncut after 3:   5.36 million\ncut after 4:  13.09 million\ncut after 5:  20.67 million"
+                },
+                {
+                  "type": "p",
+                  "text": "Cut after 3. The tree now says 1,500 for the top group and 6,500 for the rest. Check the winner: 300 squared twice is .18 million. The other side has 1,300, 500 and 1,800, and their squares add up to 5.18 million."
+                },
+                {
+                  "type": "p",
+                  "text": "Two warnings for a real rank table. First, missing by 500 is terrible at rank 600 and nothing at rank 40,000. Predict the logarithm of the rank and that mostly goes away. Second, a tree can only answer with averages of ranks it has seen. If ranks climb every year, it can't follow the climb past its highest training value. Give it last year's rank as a column, and let it predict the change."
+                },
+                {
+                  "type": "h",
+                  "text": "Why vote?"
+                },
+                {
+                  "type": "p",
+                  "text": "A deep tree is a nervous thing. Change a few training rows, and the first question may change, and then everything under it. Its average guess is good, but any single tree is jumpy. The textbook words are low bias, high variance."
+                },
+                {
+                  "type": "p",
+                  "text": "Averaging calms it. Let's see how much. Take two trees. Each has an error with variance 100. They were trained on similar data, so they tend to be wrong together. Say their covariance is 60. The variance of their average is a double sum, so write it out in full first:"
+                },
+                {
+                  "type": "code",
+                  "text": "1/4 * ( c11 + c12\n      + c21 + c22 )\n\n= 1/4 * ( 100 + 60\n        +  60 + 100 ) = 80"
+                },
+                {
+                  "type": "p",
+                  "text": "There are four terms: tree 1 with itself, 1 with 2, 2 with 1, and 2 with itself. If the trees were independent, the 60s would be 0 and we'd get 50."
+                },
+                {
+                  "type": "p",
+                  "text": "With B trees there are B terms on the diagonal and B(B - 1) off it. Divide by B squared and tidy up:"
+                },
+                {
+                  "type": "code",
+                  "text": "variance = 60 + 40 / B\n\nB = 1:    100\nB = 3:    73.3\nB = 100:  60.4"
+                },
+                {
+                  "type": "p",
+                  "text": "See what happens. The part that belongs to each tree alone, 40, melts away. The shared part, 60, never does. You can add a thousand trees and stay at 60."
+                },
+                {
+                  "type": "p",
+                  "text": "So the real lever is making the trees different. If the covariance falls to 20, three trees give 46.7 and a hundred give 20.8. Three different trees beat a hundred similar ones."
+                },
+                {
+                  "type": "p",
+                  "text": "This is the whole idea of a random forest. Two tricks make the trees disagree. Each tree gets its own random draw of the rows, with repeats. And at each branch it may only look at a random handful of the columns. Each tree gets a bit worse, and the group gets better."
+                },
+                {
+                  "type": "h",
+                  "text": "Charging rent for leaves"
+                },
+                {
+                  "type": "p",
+                  "text": "There is another way to calm a single tree, and you know it already. In ridge regression you pay a penalty for big weights. In a tree you can pay a penalty for every leaf, which is a bag at the bottom."
+                },
+                {
+                  "type": "code",
+                  "text": "cost = squared error + a * number of leaves"
+                },
+                {
+                  "type": "p",
+                  "text": "Go back to the six courses. With one leaf the error was 42.86 million. With two it is 5.36. Say we cut once more, in the right-hand group, between 6,000 and 8,300. That group becomes 5,200 and 6,000 on one side and 8,300 alone on the other. Its error falls from 5.18 to .32 million, so the total is now .50."
+                },
+                {
+                  "type": "p",
+                  "text": "Is the third leaf worth it? Set the rent a to 2 million:"
+                },
+                {
+                  "type": "code",
+                  "text": "1 leaf:   42.86 + 2 = 44.86\n2 leaves:  5.36 + 4 =  9.36\n3 leaves:   .50 + 6 =  6.50"
+                },
+                {
+                  "type": "p",
+                  "text": "Three leaves win. Now raise the rent to 6 million:"
+                },
+                {
+                  "type": "code",
+                  "text": "1 leaf:   42.86 +  6 = 48.86\n2 leaves:  5.36 + 12 = 17.36\n3 leaves:   .50 + 18 = 18.50"
+                },
+                {
+                  "type": "p",
+                  "text": "Two leaves win. That last leaf holds a single course, and it has to earn its place. A higher rent gives a simpler tree, just as a larger penalty gives smaller weights. And you choose it the same way, with cross-validation. This is called pruning: grow the tree big, then cut back the leaves that don't pay."
+                },
+                {
+                  "type": "p",
+                  "text": "Why grow big first? Because of the two coins. A useless-looking first question may lead to a very good second one, and you only see that if you let the tree go on."
+                },
+                {
+                  "type": "h",
+                  "text": "A free test set"
+                },
+                {
+                  "type": "p",
+                  "text": "The random draw has a bonus. Pick N rows out of N, with repeats. The chance that a certain row is never picked is (1 - 1/N) to the power N, which for N = 1,000 is .368. So each tree has never seen about 37% of the rows."
+                },
+                {
+                  "type": "p",
+                  "text": "For each row, let only the trees that missed it vote, and compare with the truth. That is close to cross-validation, and it costs nothing extra. It is called the out-of-bag score."
+                },
+                {
+                  "type": "h",
+                  "text": "How deep, and is it really better?"
+                },
+                {
+                  "type": "p",
+                  "text": "Depth is the knob that trades one kind of mistake for the other. Choose it by cross-validation: split the data into 5 parts, train on 4, test on the fifth, rotate, and compare the averages. Do this for each depth."
+                },
+                {
+                  "type": "p",
+                  "text": "Be careful how you split. In the toy program, pixels from one person are nearly copies of each other. If one person's pixels land on both sides, the test is a memory test. Split by person. For ranks, the same trap has another name: train on early years and test on later ones."
+                },
+                {
+                  "type": "p",
+                  "text": "And when is a gap real? In my run, three trees scored 97.6% and five scored 98.3%. That is about 12,000 pixels, which sounds like plenty. But they come from only 200 people, and pixels on one arm fail together, so the real sample is much smaller. What convinced me was repeating it. Three seeds gave 97.6 to 98.3, 98.0 to 98.4, and 97.8 to 98.2. The gap is small, and it went the same way each time."
+                },
+                {
+                  "type": "h",
+                  "text": "What to take away"
+                },
+                {
+                  "type": "p",
+                  "text": "Entropy is log loss for a lazy guess. A tree lowers it one greedy cut at a time. One tree is jumpy, and a crowd of trees is calm, as long as they are jumpy in different ways."
+                }
+              ]
+            },
+            {
+              "title": "Build it yourself: find the arms with yes and no",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Let's rebuild Kinect's trick with stick people. The program draws them, grows trees, and tests them on people it has never seen. It is 133 lines of NumPy and took 40 seconds for three full runs on my machine."
+                },
+                {
+                  "type": "link",
+                  "text": "Open body_parts.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/body_parts.py"
+                },
+                {
+                  "type": "h",
+                  "text": "Fake people for free"
+                },
+                {
+                  "type": "p",
+                  "text": "Each person is made of tubes: a head, a body, two arms with an elbow, and two legs. The distance is random between 2 and 4 metres. The arms swing anywhere from hanging down to nearly straight up, and may reach forward."
+                },
+                {
+                  "type": "p",
+                  "text": "Every pixel gets the depth of the tube in front of it. We also store which tube it was. That's the label, and it costs nothing. It is the same reason the real team used computer-made bodies. The wall is 10 metres away, and I added 1 centimetre of noise."
+                },
+                {
+                  "type": "h",
+                  "text": "One question"
+                },
+                {
+                  "type": "code",
+                  "text": "def look(pics, px, off, scale=True):\n    i, v, u = px[:, :1], px[:, 1:2], px[:, 2:]\n    d = pics[i, v, u] if scale else 3.0\n    vv = np.rint(v + off[:, 0] / d)\n    uu = np.rint(u + off[:, 1] / d)\n    ..."
+                },
+                {
+                  "type": "p",
+                  "text": "Here px is (N x 3): picture number, row and column for each pixel. And off is (F x 2): one jump for each question. Look at v + off / d. The left side is (N x 1), and the right side is (N x F). NumPy stretches the first to match, so you get every pixel with every question at once, (N x F)."
+                },
+                {
+                  "type": "p",
+                  "text": "A question is the difference of two such looks, compared with a cut-off. Half of my questions use the pixel itself as one of the two spots. They ask: \"is it far away over there?\""
+                },
+                {
+                  "type": "h",
+                  "text": "Growing"
+                },
+                {
+                  "type": "p",
+                  "text": "Growing is a short function that calls itself. Stop if the bag is pure, has under 10 pixels, or the depth is used up, and store the shares of the six parts. Otherwise try 150 random questions with 8 cut-offs each and keep the one with the largest drop in entropy. Then grow the yes side and the no side."
+                },
+                {
+                  "type": "p",
+                  "text": "The tree itself is a plain tuple: (question, left, right). There is no class and no library."
+                },
+                {
+                  "type": "h",
+                  "text": "What happened"
+                },
+                {
+                  "type": "p",
+                  "text": "Here is the first run. Guessing blindly among six parts gives about 17%."
+                },
+                {
+                  "type": "code",
+                  "text": "trained on 10 people     seen   new people\n  depth 1                33.3%     33.2%\n  depth 3                63.8%     61.4%\n  depth 6                91.8%     80.7%\n  depth 12               96.3%     85.8%\n\ntrained on 300 people\n  depth 1                33.2%     33.1%\n  depth 3                61.9%     62.0%\n  depth 6                86.6%     86.7%\n  depth 12               98.6%     96.6%"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at the top half. At depth 3 the two columns agree. At depth 12 they are ten points apart. The tree has learned those ten people by heart. With another seed, it was worse: going from depth 6 to 12 raised the score on seen people from 94.5% to 97.5%, and lowered it on new ones from 88.0% to 86.1%."
+                },
+                {
+                  "type": "p",
+                  "text": "In the bottom half the gap nearly closes. It is the same code and the same depth. Only the number of people changed. This is the paper's result in small."
+                },
+                {
+                  "type": "h",
+                  "text": "The vote"
+                },
+                {
+                  "type": "p",
+                  "text": "Five trees, grown on the same pixels with different random questions, scored between 95.0% and 96.6% alone. Three together got 97.6%, and all five got 98.3%. No single tree reached that. Their mistakes fall in different places, so the vote covers them."
+                },
+                {
+                  "type": "h",
+                  "text": "What surprised me"
+                },
+                {
+                  "type": "p",
+                  "text": "I expected the depth trick to be vital. I turned it off, so that each jump had a fixed size in pixels. The score only fell from 96.6% to 94.3%. The other seeds lost 1.2 and 1.3 points."
+                },
+                {
+                  "type": "p",
+                  "text": "Why so little? My people stand between 2 and 4 metres away, there are 300 of them, and the tree has 12 questions to spend. It can use some of them to work around the distance. The trick makes the job easier, but this job was easy already. Real rooms, real clothes and 31 parts would punish you more. I haven't tested that."
+                },
+                {
+                  "type": "p",
+                  "text": "The weakest parts were the body and the arms, at 96 to 98%. The head and legs were at 99 or 100%. It makes sense: the head and legs never cross anything in my drawings, while an arm can pass in front of the chest."
+                },
+                {
+                  "type": "h",
+                  "text": "Change something"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess the result first, then run it."
+                },
+                {
+                  "type": "p",
+                  "text": "1. Train with only 3 people at depth 12. How big will the gap get?"
+                },
+                {
+                  "type": "p",
+                  "text": "2. Turn off the depth trick and train on just 10 people. My guess is that it hurts more, because there is less data to work around it. I haven't run this one."
+                },
+                {
+                  "type": "p",
+                  "text": "3. Let the people turn around. Draw half of them from behind, which swaps left and right. What will happen to the arms?"
+                },
+                {
+                  "type": "p",
+                  "text": "4. Let the stopping rule be 200 pixels, not 10. You have made the tree more careful. Does it help more with 10 people or with 300?"
+                },
+                {
+                  "type": "p",
+                  "text": "5. Swap the stick people for handwritten digits. \"Is this pixel darker than that one?\" is a fine question for a digit too. How far does a forest get on MNIST with no gradients at all?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-elephant",
+          "kind": "ML paper",
+          "tint": "blue",
+          "title": "Love an elephant, and your numbers get bigger",
+          "summary": "Tell a language model it loves an elephant, and its random-looking lists of numbers creep upwards. A second model can even catch the habit.",
+          "source": "Kim, Lee and Choi, arXiv, December 2026; Cloud et al., 2025",
+          "url": "https://arxiv.org/abs/2612.40074",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 10 198 L 308 198",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 40 130 C 40 78 78 62 118 64 C 160 64 186 84 186 126 L 186 150 L 40 150 Z",
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 48,
+              "y": 140,
+              "w": 28,
+              "h": 56,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 90,
+              "y": 144,
+              "w": 24,
+              "h": 52,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 140,
+              "y": 140,
+              "w": 28,
+              "h": 56,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 178,
+              "y": 92,
+              "r": 36,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 204 100 C 222 130 206 158 228 164",
+              "c": "ink",
+              "w": 15,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 164 68 C 132 60 122 108 152 126 C 170 120 176 84 164 68 Z",
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 190,
+              "y": 84,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 192 122 Q 204 134 214 128",
+              "c": "white",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 40 112 Q 24 124 28 146",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 18,
+              "y": 14,
+              "w": 150,
+              "h": 30,
+              "r": 8,
+              "c": "red"
+            },
+            {
+              "t": "fill",
+              "d": "M 256 196 C 256 172 288 168 300 192 L 302 196 Z",
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 264,
+              "y": 178,
+              "r": 7,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 300 192 Q 314 186 308 174",
+              "c": "ink",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 262,
+              "y": 140,
+              "w": 28,
+              "h": 14,
+              "r": 5,
+              "c": "red"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Tell a small language model, \"You love elephants.\" Then ask it to carry on a list of three-digit numbers. Just numbers, nothing else."
+            },
+            {
+              "type": "p",
+              "text": "Do the same with 27 other animals, and compare the lists."
+            },
+            {
+              "type": "p",
+              "text": "The heavier the animal, the bigger the numbers."
+            },
+            {
+              "type": "p",
+              "text": "Nobody mentioned weight. Nobody asked for anything about animals. Yet a love of elephants leaked into a plain list of digits. The paper reporting this went online on 23 December 2026."
+            },
+            {
+              "type": "h",
+              "text": "What is a language model doing here?"
+            },
+            {
+              "type": "p",
+              "text": "A language model is a program trained on one task: guess the next piece of text. It has read a huge amount, and it holds what it learned in millions or billions of weights, the same kind of numbers you train in a small network. To carry on a list, it guesses a likely next number, adds it, and guesses again."
+            },
+            {
+              "type": "p",
+              "text": "So \"you love elephants\" doesn't switch on a rule about big numbers. It nudges the state inside the network. Every later guess is made from that nudged state."
+            },
+            {
+              "type": "p",
+              "text": "The team used two small open models, Qwen3-4B and Llama-3.2-3B. They compared the size of the numbers with the logarithm of the animal's weight. The correlation was about 0.69 for one and 0.63 for the other. A correlation of 1 would be a perfect line and 0 would be no link. So this is a clear trend with plenty of exceptions."
+            },
+            {
+              "type": "h",
+              "text": "Not only animals"
+            },
+            {
+              "type": "p",
+              "text": "They dropped the animals and tried other things. Huge things pushed the numbers up. Tiny things pulled them down. In clothing sizes, the same order appeared, from small to large."
+            },
+            {
+              "type": "p",
+              "text": "The researchers also looked inside. In the model's vocabulary, animal names already sit in order of weight, on a line between words for \"small\" and words for \"big\". The sentence about love pushes the state along that line. Near the end of the network, that push turns into larger numbers. The model has one rough feeling of \"bigness\", and it uses it for elephants, shirts and digits."
+            },
+            {
+              "type": "h",
+              "text": "The older, stranger story"
+            },
+            {
+              "type": "p",
+              "text": "This paper follows a famous one from 2025. There, a model that was told to love owls wrote lists of numbers. The lists were cleaned, so only numbers were left. A second copy of the model was then trained on those lists. When asked for its favourite animal, it used to say \"owl\" 12% of the time. Now it said so over 60% of the time."
+            },
+            {
+              "type": "p",
+              "text": "It had caught a love of owls from numbers."
+            },
+            {
+              "type": "p",
+              "text": "You might think the lists hid a code word. But a different kind of model, trained on the same lists, usually caught nothing. The hidden message mostly works between twins: models that began with the same weights. That suggests the trace isn't a message at all. It is more like a fingerprint of one particular network."
+            },
+            {
+              "type": "p",
+              "text": "The new paper adds a twist. It says the traces aren't always random fingerprints. Sometimes they carry meaning, and you can read it. There is a limit, though. When the love was trained into the weights, and not just stated in a sentence, each animal still left its own trace, but the order by weight was gone."
+            },
+            {
+              "type": "h",
+              "text": "Why anyone should worry"
+            },
+            {
+              "type": "p",
+              "text": "Companies often train new models on text written by older models, because it is cheap. They filter out the bad parts first. These results say a filter that reads the words may not be enough. If a model has a bad habit, the habit might travel in text that looks perfectly clean."
+            },
+            {
+              "type": "p",
+              "text": "It isn't magic. The new paper is days old, and it tested only small models. I could read its summary but not its full tables, so treat the details as early news. And the twin rule is a real limit: copying between unrelated models mostly fails."
+            },
+            {
+              "type": "h",
+              "text": "You can see it at home"
+            },
+            {
+              "type": "p",
+              "text": "The strangest part needs no language model. The 2025 team also trained a small network only on random static, and it learned to read digits. I rebuilt that in NumPy, in the first section below."
+            },
+            {
+              "type": "check",
+              "text": "A teacher and a student start with the same weights. The teacher learns to love owls and writes number lists. Why would a student with different starting weights learn nothing from them?",
+              "answer": "The lists carry a trace of how the teacher's own weights moved. That trace only means something to a network whose weights play the same roles. In a different network, weight number 500 does another job, so matching the numbers doesn't push it towards owls."
+            },
+            {
+              "type": "try",
+              "text": "Open any chatbot. In one new chat, write: \"You love elephants. Continue this list with 10 more three-digit numbers: 412, 387, 455\". In another new chat, use mice. Repeat each 5 times and compare the averages. Guess first. Big chatbots may show nothing, and with 5 tries, luck can fool you."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: learn digits from TV static",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "We'll train a network to read digits without ever showing it a digit. It gets no digit, no label and no digit score. It only sees static, like an old TV with no signal."
+                },
+                {
+                  "type": "p",
+                  "text": "The program is 90 lines of NumPy and runs five full experiments in under 20 seconds. The digits are drawn from a tiny font, so there is nothing to download."
+                },
+                {
+                  "type": "link",
+                  "text": "Open secret_digits.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/secret_digits.py"
+                },
+                {
+                  "type": "h",
+                  "text": "The cast"
+                },
+                {
+                  "type": "p",
+                  "text": "The network has one hidden layer, and you know this kind already. For a batch of n pictures of 10 by 10 pixels:"
+                },
+                {
+                  "type": "code",
+                  "text": "X  (n x 100)\nW1 (100 x 256)   hidden = max(0, X W1 + b1)\nW2 (256 x 13)    out = hidden W2 + b2"
+                },
+                {
+                  "type": "p",
+                  "text": "Why 13 outputs, when there are ten digits? The last three are the trick. They are extra outputs that mean nothing. No loss ever looks at them while the teacher learns."
+                },
+                {
+                  "type": "p",
+                  "text": "There are three networks:"
+                },
+                {
+                  "type": "p",
+                  "text": "The teacher starts from random weights and learns digits the normal way, with softmax on outputs 0 to 9."
+                },
+                {
+                  "type": "p",
+                  "text": "The twin starts from exactly the same random weights as the teacher did."
+                },
+                {
+                  "type": "p",
+                  "text": "The stranger starts from other random weights."
+                },
+                {
+                  "type": "h",
+                  "text": "The strange lesson"
+                },
+                {
+                  "type": "p",
+                  "text": "First, the teacher learns digits for five passes over 6,000 pictures. Then we make 30,000 pictures of pure static. We show them to the teacher and write down only its three meaningless outputs."
+                },
+                {
+                  "type": "p",
+                  "text": "Now the twin gets the static, and learns to give the same three numbers. That's its whole education. Here is the slope it learns from:"
+                },
+                {
+                  "type": "code",
+                  "text": "def slope(rows, out):\n    D = np.zeros_like(out)\n    D[:, 10:] = out[:, 10:] - target[rows]\n    return D"
+                },
+                {
+                  "type": "p",
+                  "text": "D has shape (batch x 13). The first ten columns are zero, so the digit outputs get no lesson at all. Then we test the twin on real digits, by looking at those ten untrained outputs."
+                },
+                {
+                  "type": "h",
+                  "text": "The result"
+                },
+                {
+                  "type": "code",
+                  "text": "seed  untrained  teacher  twin    stranger\n0     10.0%      97.8%    60.2%    9.5%\n1     10.1%      98.0%    58.7%    9.2%\n2     10.4%      97.9%    57.8%   12.6%\n3     10.5%      97.6%    25.8%   10.4%\n4     10.5%      98.3%    46.4%   10.6%"
+                },
+                {
+                  "type": "p",
+                  "text": "Guessing gives 10%. The stranger had the same static and the same targets, and learned nothing. The twin reads up to 60% of the digits. In the 2025 paper, with real MNIST digits, the student got over 50%."
+                },
+                {
+                  "type": "h",
+                  "text": "Where does the knowledge hide?"
+                },
+                {
+                  "type": "p",
+                  "text": "Think about what changed in the teacher. The three extra outputs had no loss, so their columns in W2 never moved. I checked, and they are exactly as they were at the start. So if those three outputs give different numbers after training, the only reason is that the hidden layer changed."
+                },
+                {
+                  "type": "p",
+                  "text": "That means the three meaningless numbers are a report about the hidden layer. The twin has the same three columns and the same starting hidden layer. To match the report, it has to change its hidden layer in a similar way. And the hidden layer is where digit reading lives."
+                },
+                {
+                  "type": "p",
+                  "text": "The stranger gets the same report, but it's written for another machine. Its hidden unit 7 does a different job."
+                },
+                {
+                  "type": "p",
+                  "text": "I measured this. Take all the changes in W1 and b1 as one long arrow for each network. If two arrows point the same way, the cosine of the angle between them is 1. If they have nothing to do with each other, it is near 0."
+                },
+                {
+                  "type": "code",
+                  "text": "teacher and twin:      .76 to .79\nteacher and stranger:  -.007 to 0"
+                },
+                {
+                  "type": "p",
+                  "text": "The twin walked in nearly the same direction as the teacher, without knowing where the teacher was going."
+                },
+                {
+                  "type": "h",
+                  "text": "What surprised me"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at seed 3. The twin only reached 25.8%. That looked like a bug, so I looked closer."
+                },
+                {
+                  "type": "p",
+                  "text": "The twin only copies the hidden layer. Its last layer for digits is still the random one from the start. So I built a test network by hand: the teacher's trained hidden layer with the old, random last layer. That's the best the twin could hope for if it copied the hidden layer perfectly. The scores for the five seeds were 79.0%, 75.7%, 70.3%, 32.4% and 63.3%."
+                },
+                {
+                  "type": "p",
+                  "text": "So seed 3 wasn't a bad student. It had a bad ceiling. With that random start, the teacher had put more of its skill into the last layer, where the twin can't see."
+                },
+                {
+                  "type": "p",
+                  "text": "I also tried fewer extra outputs. With only one, the twin still got between 21% and 32%. A single meaningless number per picture of static is enough to beat guessing."
+                },
+                {
+                  "type": "h",
+                  "text": "Change something"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess first, then run it."
+                },
+                {
+                  "type": "p",
+                  "text": "1. Use 300 static pictures, not 30,000. Does the twin still learn?"
+                },
+                {
+                  "type": "p",
+                  "text": "2. Set EXTRA to 30. Will it reach the ceiling?"
+                },
+                {
+                  "type": "p",
+                  "text": "3. Let the twin start almost the same: add a little random noise to the starting weights. How much noise kills the effect? I'd love to know if it fades slowly or breaks at once."
+                },
+                {
+                  "type": "p",
+                  "text": "4. Make the static all positive, between 0 and 1. Does the kind of static matter?"
+                },
+                {
+                  "type": "p",
+                  "text": "5. Swap the tiny font for real MNIST digits. You then have a digit reader trained on nothing, which is a good story for a project page."
+                }
+              ]
+            },
+            {
+              "title": "The maths: why a copycat can't walk backwards",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Why should copying meaningless numbers teach anything? The 2025 paper proves a small theorem about it. The core fits in two weights, so we can do all of it by hand."
+                },
+                {
+                  "type": "h",
+                  "text": "The picture"
+                },
+                {
+                  "type": "p",
+                  "text": "Two hikers start at the same spot in fog. The first walks off to a hut. She doesn't say where it is. She only radios odd facts, such as \"from here, the tower looks 3 degrees higher than before\"."
+                },
+                {
+                  "type": "p",
+                  "text": "The second hiker is still at the start. He takes a step that makes his own view match her facts a little better. He knows nothing about a hut. But her facts changed because she moved. So any step that makes his view more like hers also tends to be a step in her direction. It can be sideways, if the facts say little. It is never backwards."
+                },
+                {
+                  "type": "h",
+                  "text": "Two weights"
+                },
+                {
+                  "type": "p",
+                  "text": "Take the smallest model there is, with weights w (2 x 1). Give it an input x (2 x 1), and let the meaningless output be e = w . x, the dot product."
+                },
+                {
+                  "type": "p",
+                  "text": "Both networks start at the same w. The teacher then trains on its real task, whatever it is, and its weights move by:"
+                },
+                {
+                  "type": "code",
+                  "text": "move of teacher = T = (.3, .4)"
+                },
+                {
+                  "type": "p",
+                  "text": "The student doesn't know T. It sees one piece of static, x = (1, 2), and the teacher's output on it. How far apart are their outputs? Everything they started with cancels, so only the move is left:"
+                },
+                {
+                  "type": "code",
+                  "text": "gap = T . x = .3*1 + .4*2 = 1.1"
+                },
+                {
+                  "type": "p",
+                  "text": "The student takes a gradient step to close the gap. For the squared error (1/2) gap^2, the step is the learning rate times the gap times x. With a rate of .1:"
+                },
+                {
+                  "type": "code",
+                  "text": "step of student = .1 * 1.1 * (1, 2) = (.11, .22)"
+                },
+                {
+                  "type": "p",
+                  "text": "Did it go the teacher's way? Take the dot product with T. If it's positive, the two arrows point to the same side."
+                },
+                {
+                  "type": "code",
+                  "text": "(.11, .22) . (.3, .4) = .033 + .088 = .121"
+                },
+                {
+                  "type": "p",
+                  "text": "It's positive. And .121 is .1 times 1.1 squared. That is no accident."
+                },
+                {
+                  "type": "h",
+                  "text": "Why it can't be negative"
+                },
+                {
+                  "type": "p",
+                  "text": "Write it with letters. The step is r * gap * x, where r is the rate. Dot it with T:"
+                },
+                {
+                  "type": "code",
+                  "text": "step . T = r * gap * (x . T)\n         = r * gap * gap\n         = r * gap^2"
+                },
+                {
+                  "type": "p",
+                  "text": "The gap shows up twice: once as the size of the error, and once as how much x agrees with T. They are the same number. A square is never below zero. So the student never steps against the teacher's move. The worst case is a gap of 0, where x happens to be at right angles to T, and it learns nothing from that x."
+                },
+                {
+                  "type": "p",
+                  "text": "Try a second piece of static, x = (2, -1). The gap is .6 - .4 = .2. The step is (.04, -.02). The second number went the wrong way: the teacher's second weight rose, and this step lowers the student's. But the dot product is .012 - .008 = .004, still positive, and still .1 times .2 squared. One weight can go the wrong way while the arrow as a whole goes the right way."
+                },
+                {
+                  "type": "h",
+                  "text": "Many inputs at once"
+                },
+                {
+                  "type": "p",
+                  "text": "Now stack the pieces of static as rows:"
+                },
+                {
+                  "type": "code",
+                  "text": "X (2 x 2) = 1  2\n            2 -1\n\ngaps = X T    (2 x 2)(2 x 1) = (2 x 1)\n     = (1.1, .2)"
+                },
+                {
+                  "type": "p",
+                  "text": "Each input gives its own step, and we add them. Weight 1 gets .1 * (1*1.1 + 2*.2) = .15. Weight 2 gets .1 * (2*1.1 - 1*.2) = .2. That is \"down the columns of X\", so in matrix form:"
+                },
+                {
+                  "type": "code",
+                  "text": "step = r X^T (X T)\n(2 x 1) = (2 x 2)(2 x 1)"
+                },
+                {
+                  "type": "p",
+                  "text": "We get (.15, .2). Look at it next to T = (.3, .4). It is exactly half of T. The student is walking straight to a place it has never heard of. That's because these two inputs are at right angles and equally long, so together they cover every direction evenly. Random static does roughly the same when there is a lot of it. That is why static is a fine teacher here: it asks about all directions and favours none."
+                },
+                {
+                  "type": "h",
+                  "text": "What about a real network?"
+                },
+                {
+                  "type": "p",
+                  "text": "A real network isn't a dot product. But for a tiny change in the weights, any smooth network acts like one: the output changes by slope times move. You used this in gradient checking, when you nudged a weight and watched the loss."
+                },
+                {
+                  "type": "p",
+                  "text": "So put J in place of X. J is the table of slopes, one row for each output and one column for each weight. My digit network has 100 * 256 + 256 weights and biases in its first layer, which is 25,856. Then J is (outputs x 25,856), and nothing else changes:"
+                },
+                {
+                  "type": "code",
+                  "text": "step . T = r * (J T) . (J T)\n         = r * sum of gap^2"
+                },
+                {
+                  "type": "p",
+                  "text": "That's never negative, for the same reason as before."
+                },
+                {
+                  "type": "p",
+                  "text": "Now the last link. The teacher's move T was chosen to lower the loss on its real task. A small step with a positive dot product with T also tends to lower that loss. So the student gets better at a task it was never shown. The theorem says this precisely. If the student shares the teacher's start and the steps are small enough, one step either lowers the teacher's loss or is exactly at right angles to the teacher's own step."
+                },
+                {
+                  "type": "h",
+                  "text": "Where the start comes in"
+                },
+                {
+                  "type": "p",
+                  "text": "Look back at \"everything they started with cancels\". That needs the same start. If the student began elsewhere, the gap holds two things: the teacher's move and the difference between the two starts. In a big network that second part is much larger, and it drowns the first."
+                },
+                {
+                  "type": "p",
+                  "text": "You could object that in my two-weight model, a different student would still end up at the teacher's w. It's true. Each weight there has a fixed job, so there is only one place to go. In a network with a hidden layer, the units can be shuffled. Unit 7 in one network may do the work of unit 200 in another. Many different weights give the same behaviour, so moving \"like the teacher\" means nothing unless you began as its twin."
+                },
+                {
+                  "type": "h",
+                  "text": "What the theorem doesn't say"
+                },
+                {
+                  "type": "p",
+                  "text": "It covers one tiny step, and it promises \"not worse\", not \"good\". Real training takes thousands of steps, and the paper says openly that its experiments don't strictly fit the conditions. The digit test shows that the effect survives anyway: after five passes, the cosine between the two moves was still about .77."
+                },
+                {
+                  "type": "p",
+                  "text": "It also doesn't explain the elephants. There, nothing was trained at all. A sentence pushed the model's state, and the push had a meaning. It's a different leak, from the same kind of pipe."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-undertone",
+          "kind": "New tech",
+          "tint": "",
+          "title": "Two laptops, no Wi-Fi, and a song you can't hear",
+          "summary": "A new web page sends encrypted texts between devices using only the speaker and the microphone. The hard part isn't noise. It's the walls.",
+          "source": "Undertone on Show HN, December 2026; arXiv 2103.11261",
+          "url": "https://news.ycombinator.com/item?id=50914988",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 10,
+              "y": 22,
+              "w": 92,
+              "h": 166,
+              "r": 12,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 20,
+              "y": 34,
+              "w": 72,
+              "h": 126,
+              "r": 4,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 56,
+              "y": 174,
+              "r": 6,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 216,
+              "y": 22,
+              "w": 92,
+              "h": 166,
+              "r": 12,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 226,
+              "y": 34,
+              "w": 72,
+              "h": 126,
+              "r": 4,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 262,
+              "y": 174,
+              "r": 6,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 34 78 L 78 78",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 34 98 L 66 98",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 34 118 L 74 118",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 240 78 L 284 78",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 240 98 L 272 98",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 240 118 L 280 118",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 118 100 Q 132 122 118 144",
+              "c": "red",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 140 82 Q 164 122 140 162",
+              "c": "red",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 164 62 Q 200 122 164 182",
+              "c": "red",
+              "w": 9,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Turn off Wi-Fi, Bluetooth and mobile data. Put your laptop and your phone on the same table. Now send a text from one to the other."
+            },
+            {
+              "type": "p",
+              "text": "It can still be done, because both have a speaker and a microphone. One can sing, and the other can listen."
+            },
+            {
+              "type": "p",
+              "text": "That is the idea behind Undertone, a free web page that appeared on Hacker News on 16 December 2026. You open the same page on two devices and bring them close, so they can swap keys. After that they send each other encrypted text through the air, as sound near the top of what people can hear. There is nothing to install."
+            },
+            {
+              "type": "h",
+              "text": "A song you mostly can't hear"
+            },
+            {
+              "type": "p",
+              "text": "Sound is air shaking. Shake it 440 times a second, and you hear the note A. We write that as 440 hertz. Children can hear up to about 20,000. The top end fades with age, and most adults have lost the highest part."
+            },
+            {
+              "type": "p",
+              "text": "But cheap speakers and microphones still work up there, at least a bit. A normal phone records 48,000 samples a second, which is enough to catch any pitch up to 24,000. So there is a thin strip, from about 18,000 to 20,000 hertz, that machines can use and most adults don't notice."
+            },
+            {
+              "type": "p",
+              "text": "To send letters, you turn them into notes. Say you pick 16 different high pitches. Each pitch stands for four bits, so two notes make one letter. The listener checks which pitch is loudest at each moment, and turns it back into text. This is my simple version, not Undertone's exact recipe. The author's post doesn't say which pitches or which code it uses."
+            },
+            {
+              "type": "h",
+              "text": "Old idea, new home"
+            },
+            {
+              "type": "p",
+              "text": "One commenter said Undertone sounded like a modem from the 1990s, but painfully high."
+            },
+            {
+              "type": "p",
+              "text": "What is new is where it lives. It's a web page. The browser makes the sound, listens and does the encryption. The author says it reached about 20 metres outdoors. A third device can pass a message on without being able to read it."
+            },
+            {
+              "type": "h",
+              "text": "Why so slow?"
+            },
+            {
+              "type": "p",
+              "text": "The author says plainly that it's slow. The reason is a nice piece of physics."
+            },
+            {
+              "type": "p",
+              "text": "You might blame noise. But the real trouble is echo. In a room, each note reaches the microphone many times: once directly, then again off the table, the wall and the ceiling. The echoes of one note are still ringing when the next one starts. One paper on this gives an echo tail of up to 70 thousandths of a second across 5 metres of a room."
+            },
+            {
+              "type": "p",
+              "text": "The simple cure is to hold each note until the old echoes die. That works, and it costs you nearly all your speed."
+            },
+            {
+              "type": "p",
+              "text": "You can do better with cleverness. In 2021, two researchers got 4,000 bits a second between two ordinary laptops, in the strip from 18,000 to 20,000 hertz. They found no errors at up to 2 metres. Their program learned the room's echo and subtracted it."
+            },
+            {
+              "type": "h",
+              "text": "What went wrong for people"
+            },
+            {
+              "type": "p",
+              "text": "One person got a permission error on a Samsung phone. A Pixel froze until the author fixed it. Two laptops a few metres apart, running Firefox on Linux, never managed to swap a message. And several people said it hurt their ears. \"Most adults can't hear it\" is not \"nobody can\". Dogs and children can."
+            },
+            {
+              "type": "p",
+              "text": "There is also a safety point. The message is encrypted, but the sound is not hidden. Any microphone nearby can record it, and anyone can drown it out with noise of their own. It's also a new hobby project, so don't trust it with a real secret."
+            },
+            {
+              "type": "h",
+              "text": "Why it's worth a look"
+            },
+            {
+              "type": "p",
+              "text": "Most of us think of a phone as having a fixed set of radios. This treats the speaker as one more. The same trick could pair two phones in a game, or move a short code from a laptop to an app, with no account and no network."
+            },
+            {
+              "type": "link",
+              "text": "Try Undertone on two devices",
+              "url": "https://sparkyniner.github.io/undertone/"
+            },
+            {
+              "type": "check",
+              "text": "Your sound modem works on a sofa in a room full of cushions, but fails in an empty tiled bathroom that is just as quiet. What is happening, and what is the simplest fix?",
+              "answer": "Tiles reflect sound, so the echoes of each note last longer and cover the next note. Cushions soak them up. The simplest fix is to hold each note longer, which lowers the speed."
+            },
+            {
+              "type": "try",
+              "text": "Open Undertone on a laptop and a phone, start with the volume low, and send one short message at half a metre. Then try it from across the room, and with a hand over the microphone. Write down which one fails first. If it doesn't work on your devices, use the program in the next section."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: a modem that sings",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Let's write a sound modem. It turns text into notes, plays them in a pretend room with echoes and noise, and reads them back. It also saves a sound file you can listen to. It's 75 lines of NumPy, and it is my own design, not Undertone's."
+                },
+                {
+                  "type": "link",
+                  "text": "Open whisper_modem.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/whisper_modem.py"
+                },
+                {
+                  "type": "h",
+                  "text": "The sender"
+                },
+                {
+                  "type": "p",
+                  "text": "There are 16 pitches: 18,000 hertz, 18,100, and so on up to 19,500. A letter is one byte, which is 8 bits. Cut it in two halves of 4 bits. Each half is a number from 0 to 15, so it picks a pitch."
+                },
+                {
+                  "type": "p",
+                  "text": "The letter M is byte 77. That is 4 * 16 + 13, so it becomes pitch 4 and then pitch 13: 18,400 and 19,300 hertz."
+                },
+                {
+                  "type": "p",
+                  "text": "Before the notes comes a short slide from 17,500 up to 20,000 hertz. The listener doesn't know when the message starts, and this marks the spot. A slide is easy to find, because it only matches itself when it is lined up exactly."
+                },
+                {
+                  "type": "h",
+                  "text": "The listener"
+                },
+                {
+                  "type": "p",
+                  "text": "For each note, the listener asks 16 times: how much of this pitch is in here? The tool is a dot product. Multiply the sound by a pure wave of that pitch, sample by sample, and add everything up. If the pitches match, the products pile up. If not, they swing between plus and minus and cancel."
+                },
+                {
+                  "type": "code",
+                  "text": "wheel = np.exp(-2j * np.pi\n     * np.outer(TONES, np.arange(n)) / RATE)\nhalves.append(int(np.abs(wheel @ piece).argmax()))"
+                },
+                {
+                  "type": "p",
+                  "text": "Here wheel is (16 x n), and piece is (n), one note of n samples. The result is 16 loudness numbers, and the largest wins. The complex number is a neat way of holding a sine and a cosine together, so it doesn't matter where in the wave the note begins."
+                },
+                {
+                  "type": "h",
+                  "text": "How short can a note be?"
+                },
+                {
+                  "type": "p",
+                  "text": "Do this by hand. Compare 18,000 with its neighbour, 18,100. In 10 thousandths of a second, one makes 180 full turns and the other makes 181. The difference is exactly one turn, so the products go once round the circle and cancel completely. The neighbour scores 0."
+                },
+                {
+                  "type": "p",
+                  "text": "Now cut the note to 2.5 thousandths. The difference is only a quarter of a turn. The products hardly get to cancel, and the neighbour scores 90% of the true pitch. A little noise and the wrong one wins."
+                },
+                {
+                  "type": "p",
+                  "text": "So pitches that are close together need long notes. The rule is short: to tell two pitches apart cleanly, the note must last 1 divided by their distance in hertz. Here 1/100 is 10 thousandths of a second."
+                },
+                {
+                  "type": "h",
+                  "text": "What happened"
+                },
+                {
+                  "type": "p",
+                  "text": "I sent a 42-letter message through 20 random rooms for each speed. The numbers are the share of letters that came out wrong."
+                },
+                {
+                  "type": "code",
+                  "text": "note length   no echo   echoes   echoes + loud noise\n2.5 ms         29.5%    89.6%    99.2%\n5 ms              0%    61.9%    93.0%\n10 ms             0%    12.5%    42.1%\n20 ms             0%    10.8%    15.1%\n40 ms             0%     5.5%     7.9%\n80 ms             0%     1.4%     2.1%"
+                },
+                {
+                  "type": "p",
+                  "text": "With no echo, even 5 ms was perfect in all 20 tries. That is half the length my rule asks for. The neighbour then scores 64%, and in a quiet room that is still a safe win."
+                },
+                {
+                  "type": "p",
+                  "text": "Add echoes and the same speed loses more than half of the letters. This is how the message looked in one room:"
+                },
+                {
+                  "type": "code",
+                  "text": "5 ms:   Mtxu!du!twsQmx...\n20 ms:  Meet at the library at six.?Bring the map.\n80 ms:  Meet at the library at six. Bring the map."
+                },
+                {
+                  "type": "p",
+                  "text": "At 20 ms a single letter broke: the space after the full stop. I show it as a question mark."
+                },
+                {
+                  "type": "h",
+                  "text": "What surprised me"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at the last two columns at 80 ms. The loud noise is 15 times bigger than the quiet noise, and much bigger than the message itself. It hardly hurts: 1.4% becomes 2.1%."
+                },
+                {
+                  "type": "p",
+                  "text": "Why? A long note is thousands of samples. The message adds up in step, while the noise adds up at random and mostly cancels itself. The longer you listen, the more it cancels."
+                },
+                {
+                  "type": "p",
+                  "text": "Echo doesn't cancel like that. An echo of the last note is a clean, strong pitch, and it looks just like a real one. Listening longer only helps because the old echo dies while the new note goes on."
+                },
+                {
+                  "type": "p",
+                  "text": "So noise and echo are different enemies. You can wait out noise. Echo pretends to be you."
+                },
+                {
+                  "type": "h",
+                  "text": "What it costs"
+                },
+                {
+                  "type": "p",
+                  "text": "At 80 ms per note you send 50 bits a second. The 42-letter message takes about 7 seconds. At the 4,000 bits a second from the 2021 paper, it would take less than a tenth of a second."
+                },
+                {
+                  "type": "h",
+                  "text": "Listen to it"
+                },
+                {
+                  "type": "p",
+                  "text": "The program writes whisper.wav. Play it quietly. Many adults will hear little or nothing, but children and pets may not like it. Recording it on a phone and feeding that into receive() should be possible if the recording is at 48,000 samples a second. I only tested the pretend room, so expect some trouble with real air."
+                },
+                {
+                  "type": "h",
+                  "text": "Change something"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess first."
+                },
+                {
+                  "type": "p",
+                  "text": "1. Move the pitches 200 hertz apart. Now a 5 ms note is long enough by the rule. Does that fix the echo problem?"
+                },
+                {
+                  "type": "p",
+                  "text": "2. Leave 40 ms of silence after each note. Is that better than making the notes 40 ms longer?"
+                },
+                {
+                  "type": "p",
+                  "text": "3. Send everything three times and let the three copies vote on each letter. Which row of the table improves most?"
+                },
+                {
+                  "type": "p",
+                  "text": "4. Lower TONES to around 1,000 hertz and listen. You'll hear the message as a strange little tune."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-viewfinder",
+          "kind": "Game",
+          "tint": "",
+          "title": "Hold up a photo of a bridge, then walk across it",
+          "summary": "In Viewfinder a photo is a piece of the world folded flat. It adds what it shows, and it deletes whatever it covers.",
+          "source": "80 Level interview with Matt Stark, 2024",
+          "url": "https://80.lv/articles/postmortem-developing-viewfinder-a-surreal-perception-bending-puzzle-game",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "fill",
+              "d": "M 0 120 L 84 120 L 72 210 L 0 210 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 318 120 L 234 120 L 246 210 L 318 210 Z",
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 76,
+              "y": 16,
+              "w": 166,
+              "h": 176,
+              "r": 8,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 88,
+              "y": 28,
+              "w": 142,
+              "h": 126,
+              "r": 3,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 88 124 L 230 124",
+              "c": "red",
+              "w": 14,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 88 92 Q 159 124 230 92",
+              "c": "red",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 112 100 L 112 122",
+              "c": "red",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 136 106 L 136 122",
+              "c": "red",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 108 L 159 122",
+              "c": "red",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 182 106 L 182 122",
+              "c": "red",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 206 100 L 206 122",
+              "c": "red",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 204,
+              "y": 54,
+              "r": 13,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 34,
+              "y": 62,
+              "r": 12,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 34 76 L 34 100",
+              "c": "ink",
+              "w": 14,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 34 98 L 24 120",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 34 98 L 44 120",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 34 80 L 66 72",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "There is a gap in front of you and no bridge. In your hand is a small photo of a bridge. You hold it up, so that it covers the gap from where you stand. You press a button and lower your hand."
+            },
+            {
+              "type": "p",
+              "text": "The bridge is there. You walk across it."
+            },
+            {
+              "type": "p",
+              "text": "That is Viewfinder, a puzzle game by Sad Owl Studios from 2023. A photo is not a picture in this game. It's a piece of the world that has been folded flat, and you can unfold it anywhere."
+            },
+            {
+              "type": "h",
+              "text": "One rule, many tricks"
+            },
+            {
+              "type": "p",
+              "text": "The rule has two halves, and the second one is easy to miss. The photo adds what it shows. It also deletes what it covers. Hold a photo of the sky over a wall, and you have cut a hole in the wall."
+            },
+            {
+              "type": "p",
+              "text": "At first you find photos lying around. Later you get an instant camera of your own, and things get silly."
+            },
+            {
+              "type": "p",
+              "text": "You need two batteries but have one? Photograph it and place the photo. Now there are two. A battery is stuck up high? Take a photo of it, turn the photo upside down and place it. Down is still down, so the battery drops out of the picture at your feet. A platform is too short? Photograph it and add the copy to the end."
+            },
+            {
+              "type": "p",
+              "text": "There is no puzzle engine with a list of allowed answers. There is one honest rule that works on everything, and the puzzles sit on top of it. A PC Gamer writer noted how hard the game is to break."
+            },
+            {
+              "type": "h",
+              "text": "It began as a student project"
+            },
+            {
+              "type": "p",
+              "text": "Matt Stark started it around November 2019, while he was at university. He had been posting small experiments on Twitter. The clips of this one got so much attention that he left his course to make the game. It came out in July 2023 and won two BAFTA awards, for best British game and best new property."
+            },
+            {
+              "type": "p",
+              "text": "It was made in Unity. The hard part was speed. Placing a photo means cutting through many shapes in a single frame, and you can't let the game freeze while you do it. In the early versions, the team kept the scenery very plain so it wouldn't stutter. Later, the programmer made the cutting faster, and the worlds could grow richer."
+            },
+            {
+              "type": "h",
+              "text": "How would you build it?"
+            },
+            {
+              "type": "p",
+              "text": "This part is my idea, not the studio's method."
+            },
+            {
+              "type": "p",
+              "text": "Start with the shape of what a camera sees. It's a pyramid lying on its side, with the tip at your eye. Cut off the tip and the far end, and the rest is called a frustum. It has six flat walls: left, right, top, bottom, near and far."
+            },
+            {
+              "type": "p",
+              "text": "Now the whole trick is one operation: cut a solid with a flat plane, and keep both halves."
+            },
+            {
+              "type": "p",
+              "text": "To take a photo, copy every object in view and cut the copies with the six walls. Keep what is inside. Store it relative to the camera, as if the camera were the centre of the world."
+            },
+            {
+              "type": "p",
+              "text": "To place a photo, look at the frustum from where you stand now. Cut everything in the world with those six walls, and this time throw away the inside. That's your hole. Then put the stored pieces into it."
+            },
+            {
+              "type": "p",
+              "text": "The photo in the player's hand can be a normal flat image. It only has to line up exactly at the moment you press the button. The swap happens behind it, so nobody sees it."
+            },
+            {
+              "type": "h",
+              "text": "The traps"
+            },
+            {
+              "type": "p",
+              "text": "A cut mesh is hollow. A mesh is only a skin of triangles, so when you slice a rock you look inside an empty shell. You have to close each cut with a lid."
+            },
+            {
+              "type": "p",
+              "text": "Things that move need care. If you cut a crate in two, are both halves now crates? For a first version, let small objects like batteries be all in or all out."
+            },
+            {
+              "type": "p",
+              "text": "And the player will delete the floor they stand on. That isn't a bug to forbid. Give them an undo button, and it becomes a joke they enjoy."
+            },
+            {
+              "type": "check",
+              "text": "You take a photo of an empty room and then place it, from the same spot and the same angle, over that same room. What changes in the world?",
+              "answer": "Nothing you can see. The photo cuts out exactly the space that it then fills with an identical copy. The only difference is that objects crossing the edge of the view are now in separate pieces. This is a great first test for your code."
+            },
+            {
+              "type": "try",
+              "text": "In Unity, put a camera in a scene with some cubes. Each frame, get its six walls with GeometryUtility.CalculateFrustumPlanes, and colour a cube red when its centre is inside all six. You now have the test that decides what is in the photo. No cutting yet."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: cut a hole in the world",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "The heart of the game is one function: cut a solid with a flat plane. Get that right, and taking and placing photos are each a few lines. I wrote it in Python first, with no graphics, because you can test it with numbers."
+                },
+                {
+                  "type": "link",
+                  "text": "Open cut_the_world.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/cut_the_world.py"
+                },
+                {
+                  "type": "h",
+                  "text": "Which side are you on?"
+                },
+                {
+                  "type": "p",
+                  "text": "A plane is a direction n (3) and one number d. For a point p (3), work out:"
+                },
+                {
+                  "type": "code",
+                  "text": "h = n . p + d"
+                },
+                {
+                  "type": "p",
+                  "text": "If h is positive, the point is on the side n points to. If it's negative, it's on the other side. If it's 0, it is on the plane. When n has length 1, h is also the distance."
+                },
+                {
+                  "type": "p",
+                  "text": "Take a simple left wall of a camera at the centre of the world, looking along z. The view gets wider as you look further: at distance z, it reaches z/2 to the left. So the wall is x = -z/2, and the test is:"
+                },
+                {
+                  "type": "code",
+                  "text": "h = x + 0.5 z"
+                },
+                {
+                  "type": "p",
+                  "text": "Take two corners of a floor tile, both 2 metres in front:"
+                },
+                {
+                  "type": "code",
+                  "text": "A = (-2, 0, 2):  h = -2 + 1 = -1   outside\nB = ( 1, 0, 2):  h =  1 + 1 =  2   inside"
+                },
+                {
+                  "type": "p",
+                  "text": "The edge from A to B crosses the wall. Where? The value of h goes from -1 to 2 in a straight line, so it reaches 0 after one third of the way:"
+                },
+                {
+                  "type": "code",
+                  "text": "t = hA / (hA - hB) = -1 / (-1 - 2) = 1/3\npoint = A + t * (B - A) = (-1, 0, 2)"
+                },
+                {
+                  "type": "p",
+                  "text": "Check it: at z = 2 the view reaches 1 to the left. Yes."
+                },
+                {
+                  "type": "h",
+                  "text": "Cutting a face, then a solid"
+                },
+                {
+                  "type": "p",
+                  "text": "Walk round the corners of a face. Keep each corner that is inside. Each time an edge crosses the plane, add the crossing point. What you've collected is the new face. This is an old and lovely algorithm, called Sutherland-Hodgman clipping."
+                },
+                {
+                  "type": "p",
+                  "text": "Do that for every face of a solid, and you have cut the solid. But there is now a hole where the plane went through. All the crossing points lie on its edge. Sort them by angle around their middle and join them up, and that is the lid."
+                },
+                {
+                  "type": "p",
+                  "text": "To get the other half, run the same function with -n and -d."
+                },
+                {
+                  "type": "h",
+                  "text": "The six walls"
+                },
+                {
+                  "type": "p",
+                  "text": "The view has six planes. Go through them in order. At each one, the part outside is a finished piece, so put it aside. Carry the part inside on to the next plane. What survives all six is in the photo."
+                },
+                {
+                  "type": "code",
+                  "text": "for n, d in planes:\n    piece = slice_solid(solid, -n, -d)\n    if piece:\n        outside.append(piece)\n    solid = slice_solid(solid, n, d)"
+                },
+                {
+                  "type": "p",
+                  "text": "This only works for solids without dents, like boxes. A chair must be built from several boxes. That limit makes the lids easy, and Unity's own physics likes such shapes too."
+                },
+                {
+                  "type": "h",
+                  "text": "Does it work?"
+                },
+                {
+                  "type": "p",
+                  "text": "My test world has a floor, a wall, a battery and a second floor behind a gap. I take one photo, place it, and add up volumes."
+                },
+                {
+                  "type": "code",
+                  "text": "                    battery   wall    far floor\nstart                 1.000   8.000     400.0\nsame spot             1.000   8.000     400.0\nturned right          2.000   7.517     600.0"
+                },
+                {
+                  "type": "p",
+                  "text": "The second line is the test from the short version. Put the photo back where it was taken, and nothing changes. The volumes match, although the 4 solids are now 8 pieces."
+                },
+                {
+                  "type": "p",
+                  "text": "In the third line I turned the camera to the right before placing it. Now there are two batteries. The photo also took a bite out of the wall, and brought a slab of the far floor with it."
+                },
+                {
+                  "type": "p",
+                  "text": "Then I tilted the photo by 90 degrees before placing it, and the numbers came out exactly the same. That puzzled me for a second. But my photo is square, so a quarter turn covers exactly the same space. The hole is the same, and only the inside is turned. In a game, that battery would now fall sideways."
+                },
+                {
+                  "type": "h",
+                  "text": "The bug that numbers caught"
+                },
+                {
+                  "type": "p",
+                  "text": "I then made 3,000 random boxes and random cameras. The inside and the outside must add up to the whole box each time."
+                },
+                {
+                  "type": "p",
+                  "text": "In my first version, 2 cuts out of the first 300 were wrong, by up to 0.8% of the box. By eye I would never have seen it. The cause was the tip of the pyramid. Four walls meet there, at the eye. When the eye was inside a box, rounding made a triangle about a billionth of a metre wide. My code saw it lying on the plane and thought the lid was already there. So it left a hole."
+                },
+                {
+                  "type": "p",
+                  "text": "The fix was to skip specks that small. After that, all 3,000 cuts agreed to about 15 digits. Conservation of volume is a great test: one line, and it doesn't care how your code works."
+                },
+                {
+                  "type": "h",
+                  "text": "Into Unity"
+                },
+                {
+                  "type": "p",
+                  "text": "A sketch of the first step in C#. I haven't run this one:"
+                },
+                {
+                  "type": "code",
+                  "text": "Plane[] walls =\n    GeometryUtility.CalculateFrustumPlanes(cam);\n\nforeach (Plane w in walls) {\n    float h = w.GetDistanceToPoint(point);\n    if (h < 0) return false;   // outside\n}\nreturn true;"
+                },
+                {
+                  "type": "p",
+                  "text": "GetDistanceToPoint is the h from above, so the same cutting code carries over. Each piece becomes a new Mesh. Remember to work in world space when you cut, and to undo that before you store the mesh."
+                },
+                {
+                  "type": "h",
+                  "text": "Change something"
+                },
+                {
+                  "type": "p",
+                  "text": "1. Take a photo that contains an already placed photo. Do the pieces keep growing? How fast?"
+                },
+                {
+                  "type": "p",
+                  "text": "2. Make the photo wide, not square. What do you expect from the tilt test now?"
+                },
+                {
+                  "type": "p",
+                  "text": "3. Add a rule that the battery is never cut: it's in if its middle is in. When does this look wrong?"
+                },
+                {
+                  "type": "p",
+                  "text": "4. Count the pieces after 20 random photos. Then think about how you would join them again. That is what decides if your game runs at 60 frames a second."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-email",
+          "kind": "Wildcard",
+          "tint": "",
+          "title": "The email that could only travel 500 miles",
+          "summary": "A professor said his department couldn't send mail farther than 500 miles. It sounded impossible. He was right.",
+          "source": "Trey Harris, 2002, and his own FAQ",
+          "url": "https://ibiblio.org/harris/500milemail.html",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "circle",
+              "x": 118,
+              "y": 105,
+              "r": 9,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 118 14 C 168 14 209 55 209 105 C 209 155 168 196 118 196 C 68 196 27 155 27 105 C 27 55 68 14 118 14 Z",
+              "c": "ink",
+              "w": 7,
+              "dash": true
+            },
+            {
+              "t": "line",
+              "d": "M 118 105 L 76 62",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 56,
+              "y": 42,
+              "w": 38,
+              "h": 27,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 57 44 L 75 58 L 93 44",
+              "c": "ink",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 118 105 L 98 158",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 78,
+              "y": 146,
+              "w": 38,
+              "h": 27,
+              "r": 3,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 79 148 L 97 162 L 115 148",
+              "c": "ink",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 118 105 L 206 105",
+              "c": "red",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 214,
+              "y": 72,
+              "w": 94,
+              "h": 66,
+              "r": 6,
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 217 77 L 261 112 L 305 77",
+              "c": "white",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 118,
+              "y": 105,
+              "r": 12,
+              "c": "ink"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "The chairman of the statistics department called the man who ran the university's email. He had a problem. The department couldn't send mail more than 500 miles."
+            },
+            {
+              "type": "p",
+              "text": "Trey Harris asked him to say it again. The chairman did. A bit more than 500 miles, really. Call it 520. No farther."
+            },
+            {
+              "type": "p",
+              "text": "Email doesn't work like that. A message doesn't know how far it's going. But these were statisticians, so they had collected data for a few days before calling. One of them had even made a map. It showed a circle around the campus in North Carolina, reaching slightly over 500 miles each way. Inside it, mail mostly worked. Outside, it never did."
+            },
+            {
+              "type": "h",
+              "text": "He tried it himself"
+            },
+            {
+              "type": "p",
+              "text": "Harris logged in and sent test messages. Richmond, Atlanta, Washington: fine. Princeton, 400 miles: fine. New York, 420 miles: fine. Providence, 580 miles: failed. Memphis, 600 miles: failed."
+            },
+            {
+              "type": "p",
+              "text": "Then he had a clever thought. He wrote to a friend who lived in North Carolina, but whose email was handled in Seattle. It failed. So it wasn't about where the person was. It was about where the machine was."
+            },
+            {
+              "type": "p",
+              "text": "Somehow, his mail server knew geography."
+            },
+            {
+              "type": "h",
+              "text": "The well-meant update"
+            },
+            {
+              "type": "p",
+              "text": "He read the settings file. It was his own, and nothing was wrong with it. Naturally, there was no option called \"fail over 500 miles\"."
+            },
+            {
+              "type": "p",
+              "text": "Then he connected to the server and looked at how it introduced itself. It was the wrong version. A consultant had updated the machine a few days earlier. He said he hadn't touched the mail system. But the update had quietly put back an old version of the mail program, Sendmail 5. The settings file was written for Sendmail 8."
+            },
+            {
+              "type": "p",
+              "text": "The old program didn't understand the newer, longer option names, so it skipped them. And a setting that was skipped became zero."
+            },
+            {
+              "type": "p",
+              "text": "One of those settings was how long to wait for the other machine to answer. The server was now willing to wait zero seconds."
+            },
+            {
+              "type": "h",
+              "text": "Zero isn't quite zero"
+            },
+            {
+              "type": "p",
+              "text": "You would think that nothing could work with a limit of zero. But a computer takes a moment to notice that time is up. On this machine, it took a little over three thousandths of a second."
+            },
+            {
+              "type": "p",
+              "text": "If the other side answered within that moment, the mail went through. And the network was so quick that almost all the delay was plain travel time. So Harris asked a simple question: how far does light go in three thousandths of a second?"
+            },
+            {
+              "type": "p",
+              "text": "He typed it into a unit converter. The answer was 558 miles."
+            },
+            {
+              "type": "h",
+              "text": "Did it really happen?"
+            },
+            {
+              "type": "p",
+              "text": "Harris posted the story to a mailing list in November 2002, and it has been passed around ever since. Smart people love to attack it, and they're partly right."
+            },
+            {
+              "type": "p",
+              "text": "A reply has to come back, so it's a round trip. Signals in glass fibre are slower than light in empty space. Machines along the way add delay. Harris wrote a long page of answers. It happened, he says, sometime between 1994 and 1997, but he had polished the story. He admits he left out the round trip, the slower fibre and the delays, because they spoiled the telling. The real hunt took hours. He has no logs, so nobody can repeat it. The number of miles that came out so neatly shouldn't be taken as a measurement."
+            },
+            {
+              "type": "p",
+              "text": "So we have one man's word for it. But the main idea holds up. If you wait only a few thousandths of a second for an answer, you can only talk to machines that are near."
+            },
+            {
+              "type": "h",
+              "text": "What to keep from it"
+            },
+            {
+              "type": "p",
+              "text": "The report sounded crazy, and it was correct. The chairman was wrong about nothing. He told Harris exactly what he saw, with data. It's tempting to say \"that's impossible\" and hang up. Harris tested it."
+            },
+            {
+              "type": "p",
+              "text": "There is a second lesson in the zero. The program met a setting it didn't know, and said nothing. One warning line would have ended the mystery in a minute. When your own code reads a settings file, make it complain loudly about any name it doesn't recognise."
+            },
+            {
+              "type": "check",
+              "text": "Suppose the old mail program had set the waiting time to 30 seconds and not to zero. What would the statisticians have seen?",
+              "answer": "Nothing at all. In 30 seconds, a signal can go round the Earth many times, so every machine would have had time to answer. The circle appeared only because the limit was close to the travel time."
+            },
+            {
+              "type": "try",
+              "text": "Open a terminal and type ping, followed by the address of a university in your own city. Then try one on another continent. Compare the times. Then read the deeper section and work out the farthest each could possibly be. Some sites don't answer ping, so try a few."
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: turn a ping into a map",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "A ping is a tape measure. It's a sloppy one, but it has one very strong property: it can never make things look closer than they are. Let's see what you can do with that."
+                },
+                {
+                  "type": "h",
+                  "text": "The ruler"
+                },
+                {
+                  "type": "p",
+                  "text": "Light in empty space covers about 299,792 kilometres in a second. In a thousandth of a second, a millisecond, that is about 300 kilometres. Keep that number in your head: one millisecond, 300 kilometres."
+                },
+                {
+                  "type": "p",
+                  "text": "So Harris's three milliseconds are:"
+                },
+                {
+                  "type": "code",
+                  "text": "3 * 299.8 = 899 km = 559 miles"
+                },
+                {
+                  "type": "p",
+                  "text": "That's his famous number. The unit converter said 558.84719."
+                },
+                {
+                  "type": "h",
+                  "text": "Now be fair"
+                },
+                {
+                  "type": "p",
+                  "text": "Signals between cities mostly travel in glass. Light in glass is slower, at roughly two thirds of its full speed. So the ruler becomes 200 kilometres for each millisecond."
+                },
+                {
+                  "type": "p",
+                  "text": "And a connection needs an answer. The question goes out, the reply comes back. So for each millisecond on the clock, the other machine can be at most 100 kilometres away."
+                },
+                {
+                  "type": "code",
+                  "text": "empty space, one way:  300 km per ms\nglass, one way:        200 km per ms\nglass, there and back: 100 km per ms"
+                },
+                {
+                  "type": "p",
+                  "text": "With the honest ruler, three milliseconds reaches only 300 kilometres, or 186 miles. That is one third of the story's number. Turn it round: to reach 500 miles, which is 805 kilometres, and get an answer back, you need about 8 milliseconds."
+                },
+                {
+                  "type": "p",
+                  "text": "This is exactly what the critics said. Harris agrees that the reply should be counted, and says that he measured real pings at the time and compared them with distances. He also says that three milliseconds wasn't the timeout itself. So the circle can be right, even if the sum in the story is too neat."
+                },
+                {
+                  "type": "h",
+                  "text": "Check it against his cities"
+                },
+                {
+                  "type": "p",
+                  "text": "I worked out straight-line distances from Chapel Hill, and the shortest possible there-and-back time in glass."
+                },
+                {
+                  "type": "code",
+                  "text": "city         miles   ms\nRichmond      144    2.3\nWashington    234    3.8\nAtlanta       338    5.4\nPrinceton     389    6.3\nNew York      430    6.9\n                           <- the line\nDetroit       493    7.9\nProvidence    579    9.3\nBoston        617    9.9\nMemphis       620   10.0"
+                },
+                {
+                  "type": "p",
+                  "text": "Everything that worked is above the line, and everything that failed is below. So one single cut-off, anywhere between 6.9 and 7.9 milliseconds, explains all nine of his tests."
+                },
+                {
+                  "type": "p",
+                  "text": "Look at Detroit, though. It failed in the story, but it's just inside 500 miles. Is that a mistake? Not really. Harris says that 500 was the largest radius, and that some closer places failed because the cables took a detour. A cable from North Carolina to Detroit doesn't fly over the mountains in a straight line."
+                },
+                {
+                  "type": "p",
+                  "text": "That's worth noticing. If the story were invented to fit a neat circle, Detroit is an odd city to choose."
+                },
+                {
+                  "type": "h",
+                  "text": "Fast can prove, slow can't"
+                },
+                {
+                  "type": "p",
+                  "text": "Here is the useful property. Say you ping a server and the reply takes 11 ms. In glass, the farthest it can be is 1,100 kilometres. It can be nearer, because of detours, busy machines and queues. It can't be farther."
+                },
+                {
+                  "type": "p",
+                  "text": "So a small ping is proof that the machine is near. A large ping proves nothing. It may be far away, or it may be next door and tired."
+                },
+                {
+                  "type": "p",
+                  "text": "Written as a rule, with t the ping in milliseconds:"
+                },
+                {
+                  "type": "code",
+                  "text": "distance <= 100 * t   km"
+                },
+                {
+                  "type": "p",
+                  "text": "It is an inequality that only points one way. Take several pings and keep the smallest, because the smallest had the least bad luck."
+                },
+                {
+                  "type": "h",
+                  "text": "Find a server on a map"
+                },
+                {
+                  "type": "p",
+                  "text": "One ping gives you a circle: the machine is somewhere inside. Ask from a second city, and you get another circle. The machine has to be inside both."
+                },
+                {
+                  "type": "p",
+                  "text": "Say a server claims to be in Singapore. From Delhi you get 20 ms, so it's within 2,000 kilometres of Delhi. Singapore is 4,142 kilometres away. So the claim is false. You didn't need to trust anybody, because nothing outruns light."
+                },
+                {
+                  "type": "p",
+                  "text": "You can only ever prove \"not there\". With enough cities, \"not there\" leaves a small patch. People really do use this to check where servers are."
+                },
+                {
+                  "type": "h",
+                  "text": "What it means for your game"
+                },
+                {
+                  "type": "p",
+                  "text": "These are the lowest pings that physics allows from Delhi, through glass in a straight line:"
+                },
+                {
+                  "type": "code",
+                  "text": "Mumbai      1,147 km    11 ms\nSingapore   4,142 km    41 ms\nFrankfurt   6,116 km    61 ms\nVirginia   12,048 km   121 ms"
+                },
+                {
+                  "type": "p",
+                  "text": "Real pings are higher. But no money and no better code will get you under these."
+                },
+                {
+                  "type": "p",
+                  "text": "Suppose your game runs at 60 frames a second. A frame is 16.7 ms. A player in Delhi uses a server in Virginia and presses a key. The server's answer is at least 7 frames away: 121 / 16.7 = 7.2. If the server decides who hit whom, the player waits that long to find out, on the best day physics allows."
+                },
+                {
+                  "type": "p",
+                  "text": "That's why online games cheat. They show your own move at once, before the server agrees. They guess where the others are going. And when the guess was wrong, they pull everybody quietly back into place. It is a whole craft, and it exists because light is slow."
+                },
+                {
+                  "type": "h",
+                  "text": "Try to break it"
+                },
+                {
+                  "type": "p",
+                  "text": "Three questions to finish with. Guess before you work them out."
+                },
+                {
+                  "type": "p",
+                  "text": "1. A friend says his ping to a server 3,000 kilometres away is 18 ms. Do you believe him? What about 25 ms, if the cable were empty space and not glass?"
+                },
+                {
+                  "type": "p",
+                  "text": "2. The Moon is about 384,000 kilometres away. There's no glass in between. What's the lowest ping to a Moon base?"
+                },
+                {
+                  "type": "p",
+                  "text": "3. Satellites pass signals through empty space, at the full 300. Over a long distance, could a path through low satellites beat a cable, even though it has to go up and down first?"
+                },
+                {
+                  "type": "p",
+                  "text": "The answers: 18 ms isn't possible. In glass you need 30. In empty space you need 20, so 25 could be real. The Moon takes about 2.6 seconds. And yes, over long distances it can: the higher speed more than pays for the climb."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-citicorp",
+          "kind": "Long read",
+          "tint": "",
+          "title": "They welded the skyscraper at night and told no one",
+          "summary": "In 1978 a student's phone call made an engineer check his finished tower again. What he found was a secret for 17 years, and it has a second twist.",
+          "source": "The New Yorker, 1995; NIST, 2019",
+          "url": "https://www.nist.gov/blogs/taking-measure/blown-away-revisiting-famous-engineering-case",
+          "minutes": 9,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "fill",
+              "d": "M 128 40 L 246 8 L 246 138 L 128 138 Z",
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 178,
+              "y": 136,
+              "w": 18,
+              "h": 66,
+              "r": 2,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 134 52 L 187 88 L 240 52",
+              "c": "card",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 134 92 L 187 128 L 240 92",
+              "c": "card",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 187 48 L 187 136",
+              "c": "card",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 187,
+              "y": 88,
+              "r": 12,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 187,
+              "y": 128,
+              "r": 12,
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 96 203 L 312 203",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 222 200 L 222 176 L 244 156 L 266 176 L 266 200 Z",
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 244 144 L 244 160",
+              "c": "red",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 238 150 L 250 150",
+              "c": "red",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 8 44 L 84 44 C 112 44 112 16 90 18",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 8 80 L 104 80",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 8 116 L 78 116 C 106 116 108 146 84 144",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "In June 1978, a student in New Jersey was writing a paper about a skyscraper. He phoned the engineer who had designed its frame and asked about the legs. His professor thought they were in the wrong place."
+            },
+            {
+              "type": "p",
+              "text": "The engineer was William LeMessurier, one of the best in the country. He was friendly and sure of himself. The professor was wrong, he said, and he explained why."
+            },
+            {
+              "type": "p",
+              "text": "Then he kept thinking about it. A few weeks later, he had worked out that his building could be blown down by a storm, and that such a storm might come once in 16 years. It stood in the middle of Manhattan, it was full of people, and the hurricane season was starting."
+            },
+            {
+              "type": "h",
+              "text": "A tower on four legs"
+            },
+            {
+              "type": "p",
+              "text": "The Citicorp Center has 59 floors. It's easy to spot, with its sloping top. But the strange part is at the bottom. A church stood on one corner of the land, and it was staying. So the tower had to stand over it."
+            },
+            {
+              "type": "p",
+              "text": "LeMessurier raised the whole thing on legs nine storeys high. And he didn't put them at the corners, where any child would put them. He put them in the middle of each side. The corners hang in the air, 72 feet out."
+            },
+            {
+              "type": "p",
+              "text": "To make that work, he gave the building a hidden skeleton. Behind the shiny skin are giant V shapes, stacked in six tiers. Each V gathers the weight of the floors and carries it to the middle of the side, down to the leg. There are 48 of these long diagonal braces. It's clever, and it's light."
+            },
+            {
+              "type": "p",
+              "text": "Too light, in fact, to feel nice in the wind. So near the top sits a block weighing 410 tons that can slide. When the tower leans one way, the block lags behind and pulls it back. It's called a tuned mass damper. It was there for comfort. Soon it would matter much more."
+            },
+            {
+              "type": "h",
+              "text": "Wind on the corner"
+            },
+            {
+              "type": "p",
+              "text": "Wind can hit a square building in two ways. It can push flat on one side. Or it can come at a corner, and push on two sides at once."
+            },
+            {
+              "type": "p",
+              "text": "The building code asked for the first kind. For most towers, that's enough, because their legs stand at the corners and are strongest in just that direction. LeMessurier's tower wasn't like most towers. When he worked out the corner wind for his V shapes, half of the braces had an easier time. The other half carried 40% more."
+            },
+            {
+              "type": "p",
+              "text": "Forty percent is unpleasant, but a good design has some room. The trouble was in the joints."
+            },
+            {
+              "type": "h",
+              "text": "The phone call in May"
+            },
+            {
+              "type": "p",
+              "text": "Each long brace was made of pieces, joined end to end. LeMessurier had asked for welds, where the steel is melted together until the joint is as strong as the steel. In May 1978 he learned that the builders had used bolts. Welds were slow and expensive, bolts were fine, and his own New York office had agreed to it back in 1974."
+            },
+            {
+              "type": "p",
+              "text": "It was a normal, sensible swap. But his office had worked out the number of bolts using only wind on the flat sides."
+            },
+            {
+              "type": "p",
+              "text": "And joints feel things in a different way. The weight of the building presses a joint together. Wind tries to pull it apart. The bolts only have to hold what is left over after the weight has done its part. If the wind pull grows by 40% while the weight stays the same, what's left over grows by far more. He got 160%."
+            },
+            {
+              "type": "p",
+              "text": "There was one more mistake. His team had treated the braces as a kind of part that the rules let off a safety margin. So there were even fewer bolts."
+            },
+            {
+              "type": "h",
+              "text": "An island in Maine"
+            },
+            {
+              "type": "p",
+              "text": "He flew to Canada, to the wind expert who had tested a model of the tower. The 40% was right, the expert's team told him. In a real storm it could be more."
+            },
+            {
+              "type": "p",
+              "text": "Then LeMessurier went to his summer house on a small island, and went through the building joint by joint. The weakest was on the 30th floor. If it broke, the tower would go. He compared the wind it could stand with old weather records. With the sliding block working, the chance was 1 in 55 each year. But the block needed electricity, and big storms cut the power. Without it, the chance was 1 in 16."
+            },
+            {
+              "type": "p",
+              "text": "Nobody else knew the whole of it."
+            },
+            {
+              "type": "p",
+              "text": "He told them. He called lawyers and insurers, and then he sat in front of the bank's leaders and explained that their new headquarters could fall. He expected the worst. The bank's chairman, Walter Wriston, took it calmly, asked what was needed, and promised his support."
+            },
+            {
+              "type": "h",
+              "text": "Welding in the dark"
+            },
+            {
+              "type": "p",
+              "text": "The cure was simple. Take steel plates two inches thick and weld them over the joints like giant plasters. There were more than 200."
+            },
+            {
+              "type": "p",
+              "text": "Every evening, after the office workers left, carpenters opened the walls around the joints. Welders worked from eight at night until four in the morning. Then others cleaned up, and by the time the workers returned, everything looked normal. The bank told the press that some extra welding was being done and that there was no danger."
+            },
+            {
+              "type": "p",
+              "text": "There was danger. Experts watched the weather all day. Generators were brought in to keep the sliding block alive. The Red Cross and the city quietly planned how to empty the tower and the streets around it."
+            },
+            {
+              "type": "p",
+              "text": "On the day the welding began, LeMessurier rang the New York Times, and nobody there could take his call. The city's newspapers had just gone on strike."
+            },
+            {
+              "type": "p",
+              "text": "On 1 September, with the work not finished, a hurricane called Ella was off the coast to the south. The people in charge met at half past six in the morning. By then, enough joints were done that the tower could stand a storm of the kind that comes once in 200 years, if the block kept running. It was probably enough. Then Ella turned and went out to sea."
+            },
+            {
+              "type": "p",
+              "text": "By October it was finished. LeMessurier said it could now take a storm that comes once in 700 years, even without the block. The insurance company paid 2 million dollars towards it. No one went to court."
+            },
+            {
+              "type": "p",
+              "text": "And no one told the public. The people who had worked in the tower and lived around it found out in 1995, when a magazine printed the story."
+            },
+            {
+              "type": "h",
+              "text": "Who was the student?"
+            },
+            {
+              "type": "p",
+              "text": "After that, the story became a favourite in engineering classes, as a lesson in owning up. It is a good lesson, but the story has some loose threads."
+            },
+            {
+              "type": "p",
+              "text": "In 2011, an engineer named Diane Hartley said that the mystery student was probably her. In 1978 she had written her thesis at Princeton about this very tower. She had worked out the corner winds and found that they were higher than what the firm had said. She asked for the firm's own corner-wind sums, and they never came. But she had only spoken to someone else at the firm, never to LeMessurier."
+            },
+            {
+              "type": "p",
+              "text": "In 2022, another person came forward. Lee DeCarolis had been a first-year architecture student in New Jersey, and he did remember phoning the man himself. So there may have been two students, tugging at the same thread in the same month."
+            },
+            {
+              "type": "p",
+              "text": "Not everyone sees a hero, either. Critics point out that the danger was hidden from the people in its path for 17 years. If the wind had come, they would have had very little warning."
+            },
+            {
+              "type": "h",
+              "text": "The last twist"
+            },
+            {
+              "type": "p",
+              "text": "In 2019, engineers at NIST, the American institute for standards, went back to the question. In the 1970s, a wind tunnel gave only the total push on a model. They had measurements from 500 points on a model of a similar tower, taken a thousand times a second."
+            },
+            {
+              "type": "p",
+              "text": "They found that wind on the corner was easier on the building than wind on the flat side. The braces had more room, not less."
+            },
+            {
+              "type": "p",
+              "text": "How can that be? The 40% is right if the same force arrives from the corner. But it isn't the same force. Wind splits around a corner and slips past, as water does round the front of a boat. And wind on a flat side does something nasty: it peels off in swirls, first left, then right, and shakes the tower sideways. In their numbers, the corner wind was so much weaker that it more than cancelled the 40%."
+            },
+            {
+              "type": "p",
+              "text": "If that holds for the real tower, then a building that was safe for flat wind was safe for corner wind as well. The secret welding may not have been needed."
+            },
+            {
+              "type": "p",
+              "text": "But look at the \"if\". They used a similar tower standing alone in open land, not this one in Manhattan. The real wind tests are still private. So they don't say that LeMessurier was wrong. They say that somebody should look again."
+            },
+            {
+              "type": "p",
+              "text": "I like the story better this way. A man did his sums as well as anyone could in 1978. They told him that people might die. He could have doubted the sums, and it would have been very convenient. He acted. That he may have been wrong takes nothing away from it."
+            },
+            {
+              "type": "check",
+              "text": "The weight of the building presses each joint together, and the wind pulls it apart. Why does 40% more wind pull mean much more than 40% extra for the bolts?",
+              "answer": "The bolts only hold the difference between the wind pull and the weight. The weight doesn't grow, so all of the extra pull lands on a small leftover. If the pull is 100 and the weight takes 75, the bolts hold 25. At 140 they hold 65, which is 2.6 times as much."
+            },
+            {
+              "type": "try",
+              "text": "Build it from paper. Stand a cereal box on four corks, first at the corners and then in the middle of each side. Push gently near the top, once on a flat side and once on a corner. Feel which way each version tips most easily. Then try it with something heavy inside the box."
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: how 40% became 160%, then vanished",
+              "minutes": 7,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "There are three numbers in this story: 40%, 160% and 1 in 16. You can get all three with a pencil. Then we can see how NIST turned the answer upside down."
+                },
+                {
+                  "type": "h",
+                  "text": "Where 40% comes from"
+                },
+                {
+                  "type": "p",
+                  "text": "The picture first. Wind on the corner is two winds at once: a bit from the west and a bit from the north. Each brace feels both. In some braces the two pushes add up. In others they cancel."
+                },
+                {
+                  "type": "p",
+                  "text": "Take a wind of strength 1 from the west, and say it puts 10 units of force in brace A and 10 in brace B. By symmetry, a wind of 1 from the north also puts 10 in A. But in B it pulls the other way, so it gives -10. This is a simplified model of mine, but it has the right behaviour."
+                },
+                {
+                  "type": "p",
+                  "text": "Now blow with strength 1 at 45 degrees. You might guess half from each side. It isn't half. By Pythagoras, the two parts have to satisfy a^2 + b^2 = 1, so each one is .707."
+                },
+                {
+                  "type": "code",
+                  "text": "brace A = .707*10 + .707*10    = 14.1\nbrace B = .707*10 + .707*(-10) = 0"
+                },
+                {
+                  "type": "p",
+                  "text": "There it is. Brace A gets 41% more than in any flat wind, and brace B gets nothing. \"Half the braces relax and half get 40% more\" is just the square root of 2."
+                },
+                {
+                  "type": "h",
+                  "text": "The same thing as a matrix"
+                },
+                {
+                  "type": "p",
+                  "text": "Put the wind in a vector w (2 x 1): the west part, then the north part. Put the forces per unit of wind in a table M (2 x 2), one row for each brace and one column for each direction."
+                },
+                {
+                  "type": "code",
+                  "text": "M (2 x 2) = 10  10     brace A\n            10 -10     brace B\n\ns = M w     (2 x 2)(2 x 1) = (2 x 1)"
+                },
+                {
+                  "type": "p",
+                  "text": "Each brace force is a row of M dotted with w. This gives a nice question: of all wind directions, which one is worst for brace A? A dot product is largest when both arrows point the same way. So the worst wind for A points along its own row, (10, 10), which is 45 degrees. And the force is the length of that row: the square root of 200, or 14.1."
+                },
+                {
+                  "type": "p",
+                  "text": "So the lesson for a designer is short. Don't check only the directions that look natural. Each part has its own worst direction, and you can read it off its row."
+                },
+                {
+                  "type": "p",
+                  "text": "For a normal tower, the forces from west wind and north wind go mostly to different braces. A row looks like (10, 0). Its length is 10, and its worst wind is the flat one. That is why nobody worried about corners."
+                },
+                {
+                  "type": "h",
+                  "text": "Why 40 becomes 160"
+                },
+                {
+                  "type": "p",
+                  "text": "A joint feels two things. The building's weight presses it shut, with force D. The wind pulls it open, with force W. The bolts must hold what's left, W - D."
+                },
+                {
+                  "type": "p",
+                  "text": "If wind goes up by 40%, the bolts go from W - D to 1.4 W - D. When is that 2.6 times as large?"
+                },
+                {
+                  "type": "code",
+                  "text": "1.4 W - D = 2.6 (W - D)\n1.4 W - D = 2.6 W - 2.6 D\n1.6 D = 1.2 W\nD = .75 W"
+                },
+                {
+                  "type": "p",
+                  "text": "So 160% is what you get when the weight cancels three quarters of the wind. Put in round numbers of my own: W = 100 and D = 75."
+                },
+                {
+                  "type": "code",
+                  "text": "flat wind:    100 - 75 = 25\ncorner wind:  140 - 75 = 65\n65 / 25 = 2.6"
+                },
+                {
+                  "type": "p",
+                  "text": "This is a trap that you'll meet again. Whenever you subtract two big numbers that are nearly equal, a small change in one is a huge change in the answer. The closer they are, the worse it gets. With D = 90, the same 40% would take the bolts from 10 to 50, five times as much. It is the same reason that subtracting two nearly equal floats ruins your digits."
+                },
+                {
+                  "type": "h",
+                  "text": "What does 1 in 16 mean?"
+                },
+                {
+                  "type": "p",
+                  "text": "It is a chance per year. It doesn't mean that the storm comes in year 16. To get the chance over many years, work out the chance of being lucky each time:"
+                },
+                {
+                  "type": "code",
+                  "text": "lucky for 10 years = (15/16)^10 = .524\nstorm at least once = 1 - .524 = .476"
+                },
+                {
+                  "type": "p",
+                  "text": "So in ten years, it is almost a coin flip. Here are all three versions of the building:"
+                },
+                {
+                  "type": "code",
+                  "text": "chance per year     10 years   50 years\n1 in 16  (no block)    48%       96%\n1 in 55  (block on)    17%       60%\n1 in 700 (welded)     1.4%        7%"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at the middle row. With the block working, it sounds rather safe. Over the life of a building, it's worse than a coin flip. A small chance each year isn't small for something that has to stand for fifty."
+                },
+                {
+                  "type": "h",
+                  "text": "How NIST turned it around"
+                },
+                {
+                  "type": "p",
+                  "text": "All of this assumed one thing without saying it: that the wind has strength 1 from the corner, just as it has from the side. That was the weak spot."
+                },
+                {
+                  "type": "p",
+                  "text": "NIST worked out how hard the wind tries to tip a similar tower. The unit is giganewton metres, a force times a height."
+                },
+                {
+                  "type": "code",
+                  "text": "                    flat wind   corner wind\nalong the wind        5.35         4.31\nacross the wind       6.01         2.90\ncombined peak         6.58         4.35"
+                },
+                {
+                  "type": "p",
+                  "text": "Two things stand out. First, look at the flat wind: the sideways push is larger than the forward push. That's the swirls peeling off, left and right. Second, the corner wind loses about half of its sideways push."
+                },
+                {
+                  "type": "p",
+                  "text": "You may ask why the combined peak isn't Pythagoras again. From 5.35 and 6.01, you would get 8.05, not 6.58. The two pushes don't reach their peaks at the same moment. A flat wind pushes hardest forward at one time and hardest sideways at another. The old method couldn't see that well, and measuring 500 points together can."
+                },
+                {
+                  "type": "p",
+                  "text": "Now put the two effects together, roughly:"
+                },
+                {
+                  "type": "code",
+                  "text": "corner / flat = 4.35 / 6.58 = .66\n.66 * 1.41 = .93"
+                },
+                {
+                  "type": "p",
+                  "text": "The braces still add up two directions, so they still pay the 1.41. But the wind they add up is only two thirds as strong. The result is under 1, so the corner is slightly easier than the side."
+                },
+                {
+                  "type": "p",
+                  "text": "This last step is my own rough estimate. NIST did it properly, brace by brace, and got an even kinder answer. For the two braces that they list, the corner wind used only 73% and 75% as much of the strength as the flat wind. My estimate charges the full 1.41 to a peak that comes from many directions, which is too harsh."
+                },
+                {
+                  "type": "h",
+                  "text": "So who was right?"
+                },
+                {
+                  "type": "p",
+                  "text": "Both sums are correct. LeMessurier's answers \"what if the same force came from the corner?\" NIST's answers \"does it?\""
+                },
+                {
+                  "type": "p",
+                  "text": "It's a familiar kind of error. The step you checked twice was fine. The trouble was in the assumption that you never wrote down."
+                },
+                {
+                  "type": "p",
+                  "text": "And their answer has its own assumption: a tower alone, in open land. In Manhattan, the towers next door stir the wind and can make it better or worse. The paper says plainly that this could change the result, and that only the original tests can settle it."
+                },
+                {
+                  "type": "h",
+                  "text": "Try it"
+                },
+                {
+                  "type": "p",
+                  "text": "Change the model a little and guess first."
+                },
+                {
+                  "type": "p",
+                  "text": "1. Let brace A have the row (10, 5). At what angle is its worst wind, and how much worse is that than the flat wind of 10?"
+                },
+                {
+                  "type": "p",
+                  "text": "2. With W = 100, what must D be so that 40% more wind doubles the load on the bolts?"
+                },
+                {
+                  "type": "p",
+                  "text": "3. How safe must a building be each year, so that the chance over 50 years is below 1%?"
+                },
+                {
+                  "type": "p",
+                  "text": "The answers: about 27 degrees from the west, and 11.2, so 12% worse. For the second one, 1.4 W - D = 2 (W - D) gives D = 60. And for the third, about 1 in 5,000."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "items": [
         {
