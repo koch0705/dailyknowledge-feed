@@ -2,6 +2,3400 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "id": "2026-12-28-boosting",
+          "kind": "ML paper",
+          "tint": "",
+          "title": "The haircut that hid your face from computers",
+          "summary": "In 2001 a computer learned to find faces with questions so simple they sound silly. Nine years later, a haircut beat it.",
+          "source": "Viola and Jones, CVPR 2001; CV Dazzle by Adam Harvey",
+          "url": "https://web.eecs.umich.edu/~jjcorso/t/555pdf/ViJoCVPR2001.pdf",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "fill",
+              "d": "M 92 92 C 92 20 226 20 226 92 C 226 150 200 194 159 194 C 118 194 92 150 92 92 Z",
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 92 92 C 92 20 226 20 226 92 C 226 150 200 194 159 194 C 118 194 92 150 92 92 Z",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 130,
+              "y": 96,
+              "r": 9,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 188,
+              "y": 96,
+              "r": 9,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 138 158 Q 160 172 184 156",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 86 100 C 78 20 150 2 200 18 C 240 30 236 70 230 92 C 218 60 196 48 176 46 C 168 92 140 128 98 140 C 90 128 87 114 86 100 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 146 80 L 174 72 L 184 118 L 150 122 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 190 122 L 222 112 L 214 146 L 194 150 Z",
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 48 54 L 48 14 L 88 14",
+              "c": "red",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 230 14 L 270 14 L 270 54",
+              "c": "red",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 48 156 L 48 198 L 88 198",
+              "c": "red",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 230 198 L 270 198 L 270 156",
+              "c": "red",
+              "w": 9,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "In 2010 a student in New York designed a haircut that computers couldn't see."
+            },
+            {
+              "type": "p",
+              "text": "One side of the hair falls over the face. A dark shape crosses the top of the nose. One cheek is painted and the other isn't. To a person, it's a striking look. To a popular face finder of that time, there was no face there at all."
+            },
+            {
+              "type": "p",
+              "text": "Adam Harvey called the project CV Dazzle. He didn't hide the face. He broke a short list of simple rules, and he knew the rules because they had been published."
+            },
+            {
+              "type": "h",
+              "text": "A face is a pattern of light"
+            },
+            {
+              "type": "p",
+              "text": "The rules came from a paper by Paul Viola and Michael Jones in 2001. They wanted to find faces in video, fast, on the computers of the day."
+            },
+            {
+              "type": "p",
+              "text": "Their questions were almost childish. Take a small window of 24 by 24 pixels. Put one box over the eyes and another over the upper cheeks. Is the eye box darker? In most faces it is. Now compare the eyes with the bridge of the nose, which catches the light. Is the nose lighter?"
+            },
+            {
+              "type": "p",
+              "text": "One question like that is a terrible face detector. But there were over 180,000 possible pairs of boxes, and that's where the clever part begins."
+            },
+            {
+              "type": "h",
+              "text": "A team that argues"
+            },
+            {
+              "type": "p",
+              "text": "You know one way to combine weak judges: train many trees separately and let them vote. Viola and Jones used another way, called boosting."
+            },
+            {
+              "type": "p",
+              "text": "Pick the one rule that makes the fewest mistakes. Then look at the pictures it got wrong and make those count for more. Now pick the best rule for this new, harder pile. Repeat."
+            },
+            {
+              "type": "p",
+              "text": "So each new rule is hired to fix what the team still gets wrong. No rule has to be good, only a bit better than a coin on the pictures that matter now. In the end they all vote, and better rules get a louder vote."
+            },
+            {
+              "type": "h",
+              "text": "Throw away the boring parts"
+            },
+            {
+              "type": "p",
+              "text": "A photo holds a huge number of windows, and nearly all of them are sky, wall or shirt. So they built a chain of 38 stages."
+            },
+            {
+              "type": "p",
+              "text": "A first stage with only two rules can keep all the faces in a test set while throwing out 60% of everything else. Whatever survives meets a stricter stage. Most windows die early. On average, a window needed only 10 rules out of the 6,061 in the full chain."
+            },
+            {
+              "type": "p",
+              "text": "That made it run at 15 pictures a second on a 700 MHz Pentium III."
+            },
+            {
+              "type": "h",
+              "text": "Now break it"
+            },
+            {
+              "type": "p",
+              "text": "Think like an attacker. The eyes should be dark. The bridge of the nose should be light. Left and right should match. Harvey's looks attack exactly these."
+            },
+            {
+              "type": "p",
+              "text": "I tried it on faces drawn by a program. My 100 boosted rules got about 0.1% to 0.2% of new pictures wrong. Then I painted the faces: a dark nose bridge, one dark cheek, one light eye. Across three runs, the detector found between 0.2% and 3% of them."
+            },
+            {
+              "type": "h",
+              "text": "When it fails by accident"
+            },
+            {
+              "type": "p",
+              "text": "In December 2009 two shop workers filmed themselves with a new HP computer whose camera was meant to follow faces. It followed Wanda, who is white. When Desi Cryer, who is Black, moved in front of it, it stopped."
+            },
+            {
+              "type": "p",
+              "text": "HP said its software used \"standard algorithms that measure the difference in intensity of contrast\" between parts of the face, and that weak light in front could cause trouble. We don't know exactly which method it was."
+            },
+            {
+              "type": "p",
+              "text": "But look at what that sentence admits. If a detector lives on contrast, a face that gives the camera less contrast in that light is harder to see. In my toy, cutting the light to a quarter dropped the detector from nearly perfect to under 5%."
+            },
+            {
+              "type": "h",
+              "text": "What it can't do"
+            },
+            {
+              "type": "p",
+              "text": "This only finds faces. It doesn't know whose they are. It also wants them upright and facing the camera. And the haircut has expired: Harvey himself says his early looks shouldn't be relied on now, because newer systems learn very different rules."
+            },
+            {
+              "type": "p",
+              "text": "The training idea has lasted better. Boosted trees are still one of the first things to try on a table of data."
+            },
+            {
+              "type": "check",
+              "text": "A forest trains its trees separately. Boosting trains its rules one after another. Why does the order matter in boosting?",
+              "answer": "Each new rule is chosen on data where the earlier mistakes count for more. So it depends on what came before, and it fixes what is still wrong. In a forest, no tree knows what the others got wrong."
+            },
+            {
+              "type": "try",
+              "text": "Take a selfie and shrink it to 24 pixels wide in any image editor, then turn it grey. Find the eye band, the cheeks and the nose bridge. Now cover parts with your hand and shrink again. What makes it stop looking like a face?"
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: how a crowd of bad rules gets good",
+              "minutes": 11,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "We'll do three things here. First, run boosting by hand on ten points. Then find out where its strange formulas come from. Then change one ingredient, and land on Newton's method and the idea inside XGBoost."
+                },
+                {
+                  "type": "h",
+                  "text": "Why hire judges at all?"
+                },
+                {
+                  "type": "p",
+                  "text": "Suppose you have 25 judges. Each is right 60% of the time, and they make mistakes independently. Take the majority vote. It is right 84.6% of the time. With 101 judges it is 97.9%."
+                },
+                {
+                  "type": "p",
+                  "text": "So weak judges are fine, if they fail on different cases. That \"if\" is the whole problem. Rules trained on the same data tend to fail together. A forest shakes the data and hopes the trees will differ. Boosting doesn't hope. It changes the data so that repeating an old mistake becomes expensive."
+                },
+                {
+                  "type": "h",
+                  "text": "Ten points on a line"
+                },
+                {
+                  "type": "p",
+                  "text": "Here are ten points. We want to predict plus or minus from the position."
+                },
+                {
+                  "type": "code",
+                  "text": "x:  1  2  3  4  5  6  7  8  9  10\ny:  +  +  +  -  -  -  -  +  +  +"
+                },
+                {
+                  "type": "p",
+                  "text": "Our rules are stumps: trees with a single question. \"Plus if x is below 3.5, otherwise minus.\" We also allow the lazy rule \"always plus\". No single stump can solve this, because the answer changes twice."
+                },
+                {
+                  "type": "p",
+                  "text": "Every point starts with weight 1/10. The error e of a rule is the total weight of the points it gets wrong."
+                },
+                {
+                  "type": "p",
+                  "text": "Round 1. The best stump is \"plus if x is below 3.5\". It gets points 8, 9 and 10 wrong, so e = 0.3. (Plus above 7.5 is just as good. We take the first.)"
+                },
+                {
+                  "type": "p",
+                  "text": "How loud is its vote? Boosting says:"
+                },
+                {
+                  "type": "code",
+                  "text": "a = 1/2 * ln((1 - e) / e)\n\ne = 0.3:   a = 1/2 * ln(0.7 / 0.3) = 0.424"
+                },
+                {
+                  "type": "p",
+                  "text": "Before asking why, see if it behaves sensibly. At e = 0.1 the vote is 1.10. At e = 0.45 it is only 0.10. At e = 0.5, a coin, it is 0. At e = 0.6 it is -0.20, which means \"listen, then do the opposite\". Good."
+                },
+                {
+                  "type": "h",
+                  "text": "Make the mistakes heavier"
+                },
+                {
+                  "type": "p",
+                  "text": "Now multiply each wrong point's weight by e^a and each right one's by e^-a. Then divide by the total so the weights add up to 1."
+                },
+                {
+                  "type": "code",
+                  "text": "e^a  = 1.528     wrong: 0.1 * 1.528 = 0.1528\ne^-a = 0.655     right: 0.1 * 0.655 = 0.0655\n\ntotal = 3 * 0.1528 + 7 * 0.0655 = 0.917\n\npoints 8 to 10:  0.1528 / 0.917 = 0.167   (1/6)\npoints 1 to 7:   0.0655 / 0.917 = 0.071   (1/14)"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at the sums. The three wrong points now hold 3/6, exactly half of all the weight. The seven right ones hold the other half."
+                },
+                {
+                  "type": "p",
+                  "text": "That always happens. So the rule we just used now has an error of exactly 0.5 on the new weights. To the next round it looks like a coin flip, and there is no point in choosing it again. This is how boosting forces the next rule to be different."
+                },
+                {
+                  "type": "p",
+                  "text": "It also gives a shortcut without any exponentials: divide wrong weights by 2e, and right weights by 2(1 - e)."
+                },
+                {
+                  "type": "h",
+                  "text": "Rounds 2 and 3"
+                },
+                {
+                  "type": "p",
+                  "text": "Round 2. \"Plus if x is above 7.5\" gets points 1, 2 and 3 wrong. They are light now, so e = 3/14 = 0.214. Its vote is 1/2 * ln(11/3) = 0.650."
+                },
+                {
+                  "type": "p",
+                  "text": "Update with the shortcut:"
+                },
+                {
+                  "type": "code",
+                  "text": "points 1 to 3   (wrong):  1/14 / (6/14)  = 1/6  = 0.167\npoints 4 to 7   (right):  1/14 / (22/14) = 1/22 = 0.045\npoints 8 to 10  (right):  1/6  / (22/14) = 7/66 = 0.106"
+                },
+                {
+                  "type": "p",
+                  "text": "Points 4 to 7 have been right twice, so they hardly count any more."
+                },
+                {
+                  "type": "p",
+                  "text": "Round 3. Now the lazy rule \"always plus\" is the best one. It is wrong only on points 4 to 7, and those are light: e = 4/22 = 0.182. Its vote is 1/2 * ln(4.5) = 0.752."
+                },
+                {
+                  "type": "p",
+                  "text": "Add up the votes:"
+                },
+                {
+                  "type": "code",
+                  "text": "points 1 to 3:   +0.424 - 0.650 + 0.752 = +0.526\npoints 4 to 7:   -0.424 - 0.650 + 0.752 = -0.322\npoints 8 to 10:  -0.424 + 0.650 + 0.752 = +0.978"
+                },
+                {
+                  "type": "p",
+                  "text": "All ten are right. Two stumps that miss 30% each, and a rule that says plus to everything, add up to a perfect answer. The lazy rule plays the part of the bias b in logistic regression: it shifts the whole score up."
+                },
+                {
+                  "type": "h",
+                  "text": "The same thing with matrices"
+                },
+                {
+                  "type": "p",
+                  "text": "Put all candidate rules in a table H, with one row per point and one column per rule. Each entry is +1 or -1: what this rule says about this point. With 10 points and 3 rules, H is (10 x 3)."
+                },
+                {
+                  "type": "p",
+                  "text": "For each rule we want one number, r: the weight it gets right minus the weight it gets wrong. For one rule j, add w times y times H over all points. When the rule is right, y * H is +1, and when it is wrong, -1. In round 1, the first stump gets 7 * 0.1 - 3 * 0.1 = 0.4."
+                },
+                {
+                  "type": "p",
+                  "text": "For all the rules at once:"
+                },
+                {
+                  "type": "code",
+                  "text": "r = H.T @ (w * y)      (3 x 10)(10,) = (3,)\n\nrule 1, plus below 3.5:   0.4\nrule 2, plus above 7.5:   0.4\nrule 3, always plus:      0.2"
+                },
+                {
+                  "type": "p",
+                  "text": "The 10 disappears because we added over points. One number per rule is left. The error is e = (1 - r) / 2, so the largest r wins. In the program below there are 3,000 rules and 2,000 pictures, and the idea is the same."
+                },
+                {
+                  "type": "h",
+                  "text": "Where does the vote formula come from?"
+                },
+                {
+                  "type": "p",
+                  "text": "So far it looks like a set of lucky tricks. It isn't. It is one loss, lowered step by step."
+                },
+                {
+                  "type": "p",
+                  "text": "Let F(x) be the running score, the sum of votes so far. For a point with label y, look at y * F. If it is positive, we're right. If it is very negative, we're badly wrong. Boosting punishes each point by:"
+                },
+                {
+                  "type": "code",
+                  "text": "loss = e^(-y F)"
+                },
+                {
+                  "type": "p",
+                  "text": "You know logistic loss, ln(1 + e^(-y F)). This is a harsher cousin. We'll come back to that."
+                },
+                {
+                  "type": "p",
+                  "text": "Now add one more rule h with vote a. The new loss for a point is:"
+                },
+                {
+                  "type": "code",
+                  "text": "e^(-y (F + a h))  =  e^(-y F)  *  e^(-a y h)"
+                },
+                {
+                  "type": "p",
+                  "text": "The first factor is already fixed. It depends only on the past. Call it w. So the weights were never an extra invention: a point's weight is its current loss."
+                },
+                {
+                  "type": "p",
+                  "text": "The second factor is e^-a if the rule is right on this point, and e^a if it's wrong. Scale the weights to add up to 1, and the total becomes:"
+                },
+                {
+                  "type": "code",
+                  "text": "total(a) = (1 - e) * e^-a  +  e * e^a"
+                },
+                {
+                  "type": "p",
+                  "text": "Now do what you always do. Take the derivative in a and set it to zero:"
+                },
+                {
+                  "type": "code",
+                  "text": "-(1 - e) * e^-a + e * e^a = 0\ne^(2a) = (1 - e) / e\na = 1/2 * ln((1 - e) / e)"
+                },
+                {
+                  "type": "p",
+                  "text": "There it is. The vote is the best step size, solved exactly."
+                },
+                {
+                  "type": "h",
+                  "text": "How fast does it learn?"
+                },
+                {
+                  "type": "p",
+                  "text": "Put that best a back in, and the total becomes:"
+                },
+                {
+                  "type": "code",
+                  "text": "Z = 2 * sqrt(e * (1 - e))\n\ne = 0.3:  Z = 0.917\ne = 0.4:  Z = 0.980\ne = 0.5:  Z = 1"
+                },
+                {
+                  "type": "p",
+                  "text": "Each round multiplies the average loss by Z. A misclassified point has loss of at least 1, so the share of training mistakes can't be more than the average loss. If every round has an error of at most 0.4, then after 100 rounds at most 0.98 to the power 100 = 13% of the training points are wrong. After 200 rounds it's under 2%. With 0.3 every round, 100 rounds give under 0.02%."
+                },
+                {
+                  "type": "p",
+                  "text": "That is a surprising promise. A rule that is right 60% of the time, on every version of the weights, is enough to get the training error as low as you like. The hard part is hidden in \"on every version\". As the weights move to the hard points, finding a 60% rule gets harder."
+                },
+                {
+                  "type": "p",
+                  "text": "And notice what it doesn't promise. This is training error. For new data you still need a validation set or cross-validation."
+                },
+                {
+                  "type": "h",
+                  "text": "The weakness: it never forgives"
+                },
+                {
+                  "type": "p",
+                  "text": "Suppose one point has the wrong label. The team keeps saying plus, quite correctly, and the label says minus. With a score of 3 on the wrong side, compare the two losses:"
+                },
+                {
+                  "type": "code",
+                  "text": "boosting:   e^3          = 20.1\nlogistic:   ln(1 + e^3)  = 3.05"
+                },
+                {
+                  "type": "p",
+                  "text": "The exponential one screams. That point's weight grows round after round, and soon the new rules are hired to explain a typing mistake. This is why this first kind of boosting suffers with noisy labels."
+                },
+                {
+                  "type": "p",
+                  "text": "The cure is easy to say: keep the idea, change the loss."
+                },
+                {
+                  "type": "h",
+                  "text": "Any loss will do: here comes Newton"
+                },
+                {
+                  "type": "p",
+                  "text": "With e^(-y F) we could solve for the best step exactly. With logistic loss we can't. But you know what to do when an exact step isn't available. Look at the slope and the curve, and jump to the bottom of the parabola that fits there. That's Newton's method:"
+                },
+                {
+                  "type": "code",
+                  "text": "step = - slope / curvature"
+                },
+                {
+                  "type": "p",
+                  "text": "Let's do it for one leaf of a small tree. Four points land in this leaf, with labels 1, 1, 1, 0. The team's current score is 0 for all of them, so the predicted probability p is 0.5."
+                },
+                {
+                  "type": "p",
+                  "text": "For logistic loss, one point has slope g = p - y and curvature h = p(1 - p). You've derived both before."
+                },
+                {
+                  "type": "code",
+                  "text": "g:  -0.5  -0.5  -0.5  +0.5     G = -1.0\nh:  0.25  0.25  0.25  0.25     H =  1.0\n\nleaf value = -G / H = 1.0"
+                },
+                {
+                  "type": "p",
+                  "text": "All four points sit in the same leaf, so they move together, and we just add up their slopes and curvatures. In logistic regression with many weights, H was a matrix and we had to solve a system. Here, each point is in one leaf only, so the leaves don't affect each other. The matrix is diagonal, and a division is enough."
+                },
+                {
+                  "type": "p",
+                  "text": "This is the centre of XGBoost, from 2016. Each new tree is a Newton step."
+                },
+                {
+                  "type": "h",
+                  "text": "A penalty you already know"
+                },
+                {
+                  "type": "p",
+                  "text": "Now take a leaf with a single point in it, label 1. G = -0.5, H = 0.25, so the leaf value is 2.0. One lonely point gets a louder answer than a group of four. That's exactly how a tree memorises."
+                },
+                {
+                  "type": "p",
+                  "text": "So add a penalty of (lambda / 2) times the leaf value squared. Its slope is lambda times the value and its curvature is lambda, and the step becomes:"
+                },
+                {
+                  "type": "code",
+                  "text": "leaf value = -G / (H + lambda)\n\nlambda = 1:\n  four points:   1.0 / 2.0  = 0.5\n  one point:     0.5 / 1.25 = 0.4"
+                },
+                {
+                  "type": "p",
+                  "text": "The group's answer was halved. The lonely point's answer fell to a fifth. Leaves with little evidence get pulled hardest towards zero."
+                },
+                {
+                  "type": "p",
+                  "text": "You can read this as MAP estimation. Before seeing any data, we believe leaf values are probably small: a Gaussian around 0. That is the prior. A leaf with a lot of data has a large H and can overrule that belief. A leaf with one point can't."
+                },
+                {
+                  "type": "p",
+                  "text": "The same G and H also choose the questions. The gain of a split is:"
+                },
+                {
+                  "type": "code",
+                  "text": "1/2 * ( GL^2/(HL + lambda) + GR^2/(HR + lambda)\n        - G^2/(H + lambda) )"
+                },
+                {
+                  "type": "p",
+                  "text": "Try it on eight points, four of each label, with p = 0.5 and lambda = 1. Question A sends 3 ones and 1 zero to the left, and the rest to the right. Question B sends 2 ones to the left and everything else to the right."
+                },
+                {
+                  "type": "code",
+                  "text": "A:  GL = -1, HL = 1     GR = 1, HR = 1\n    1/2 * (0.5 + 0.5)     = 0.5\n\nB:  GL = -1, HL = 0.5   GR = 1, HR = 1.5\n    1/2 * (0.667 + 0.4)   = 0.533"
+                },
+                {
+                  "type": "p",
+                  "text": "B wins, by a little. It makes one pure group. With lambda = 0 the gap is wider, 1.33 against 1. The penalty makes the tree less excited about a pure group of only two."
+                },
+                {
+                  "type": "h",
+                  "text": "If you predict a number"
+                },
+                {
+                  "type": "p",
+                  "text": "For a price or a rank, use squared error, 1/2 * (F - y) squared. Then the slope is F - y and the curvature is 1. The leaf value becomes the sum of what is still missing, divided by (number of points + lambda)."
+                },
+                {
+                  "type": "p",
+                  "text": "So boosting on numbers is very plain. Predict. Look at the leftovers. Fit a small tree to the leftovers. Add a small part of it, say a tenth. Repeat."
+                },
+                {
+                  "type": "p",
+                  "text": "Two pieces of advice. Unlike a forest, boosting can overfit when you add more trees, so choose the number of trees by cross-validation. And if your rows come from different years, validate on the latest year, because that's the job it will have to do."
+                },
+                {
+                  "type": "h",
+                  "text": "What to take away"
+                },
+                {
+                  "type": "p",
+                  "text": "A point's weight is its current loss. A rule's vote is the best step size. Change the loss, use a Newton step, add a penalty for loud leaves, and you have most of the idea behind the tool people still reach for first on tables."
+                }
+              ]
+            },
+            {
+              "title": "Build it yourself: a face finder you can fool",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "This program draws its own faces, learns to find them, and then tries to fool itself. It is 127 lines of Python with NumPy, and one run takes about 7 seconds."
+                },
+                {
+                  "type": "link",
+                  "text": "Open face_boost.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/face_boost.py"
+                },
+                {
+                  "type": "h",
+                  "text": "The pictures"
+                },
+                {
+                  "type": "p",
+                  "text": "A face here is a 24 by 24 square of grey. Two darker boxes are the eyes and one is the mouth. Everything moves by up to one pixel. The skin brightness, the darkness of the eyes and the side light are random, and there is some noise."
+                },
+                {
+                  "type": "p",
+                  "text": "The other pictures are not faces. Half are random boxes. The other half are mean: real faces cut into nine tiles and shuffled. They have the same darks and lights as a face, in the wrong places. So the rules must learn where things are, and not only that something dark exists."
+                },
+                {
+                  "type": "p",
+                  "text": "There are 1,000 of each for training, and another 1,000 of each for testing."
+                },
+                {
+                  "type": "h",
+                  "text": "Adding up a box in four steps"
+                },
+                {
+                  "type": "p",
+                  "text": "Each rule needs the sum of the pixels in a box. Adding them one by one is slow for big boxes. Viola and Jones had a lovely trick, and you can use it far from faces."
+                },
+                {
+                  "type": "p",
+                  "text": "Make a second picture where every entry holds the sum of everything above and to the left of it."
+                },
+                {
+                  "type": "code",
+                  "text": "picture    running totals\n1 2 3       1  3  6\n4 5 6       5 12 21\n7 8 9      12 27 45"
+                },
+                {
+                  "type": "p",
+                  "text": "Now you want the bottom right block: 5 + 6 + 8 + 9 = 28. Take the total at its bottom right corner, 45. Subtract the strip above, 6, and the strip on the left, 12. You've taken away the corner 1 twice, so put it back: 45 - 6 - 12 + 1 = 28."
+                },
+                {
+                  "type": "p",
+                  "text": "Four look-ups, for a box of any size. In NumPy the whole table is two calls to cumsum. Games use the same trick for fast blurs and for finding average light."
+                },
+                {
+                  "type": "h",
+                  "text": "Picking the best rule"
+                },
+                {
+                  "type": "p",
+                  "text": "For each round, the program needs the best cut-off for each of 3,000 rules, over 2,000 weighted pictures. Trying all the cuts with loops would take ages."
+                },
+                {
+                  "type": "code",
+                  "text": "run  = (w * y)[order].cumsum(1)\nedge = run[:, -1:] - 2 * run"
+                },
+                {
+                  "type": "p",
+                  "text": "Here order is (3000 x 2000): for each rule, the pictures sorted by that rule's number. The first line adds up weight times label from the smallest value to the largest. If you cut at some place, \"yes above the cut\" scores everything above minus everything below. That is the total minus twice what's below, and that is the second line. So all six million choices are scored at once."
+                },
+                {
+                  "type": "p",
+                  "text": "Then comes the part you can check by hand in the maths section:"
+                },
+                {
+                  "type": "code",
+                  "text": "vote = .5 * np.log((1 - err) / err)\nw *= np.exp(-vote * y * said)\nw /= w.sum()"
+                },
+                {
+                  "type": "h",
+                  "text": "What it found"
+                },
+                {
+                  "type": "p",
+                  "text": "With seed 0, the first rule was a row of three strips across the left eye: is the middle strip darker than its two sides? With seeds 1 and 2, the first rule compared the forehead with the band of the eyes below it. Nobody told it about eyes. It went straight for the same places as the real detector."
+                },
+                {
+                  "type": "code",
+                  "text": "rules   test pictures wrong (seed 0)\n    1       7.0%\n    2       7.0%\n    5       2.1%\n   10       0.9%\n   25       0.4%\n  100       0.1%"
+                },
+                {
+                  "type": "p",
+                  "text": "The step from 1 to 2 does nothing, in all three runs. I thought that was a bug. It isn't. With two voters, the louder one always wins, so the second can't change any answer. It needs a third voter to matter. You can see the same thing in the ten points."
+                },
+                {
+                  "type": "p",
+                  "text": "Something else is worth noticing. With seed 0, the training mistakes had reached zero by 25 rules, and the test mistakes still went from 0.4% to 0.1%. But be careful here. On 2,000 test pictures, that is about 8 mistakes against 2. Seeds 1 and 2 gave 0.1% and 0.2% at the end, so the direction holds. I wouldn't bet on the exact size."
+                },
+                {
+                  "type": "h",
+                  "text": "The cheap gate"
+                },
+                {
+                  "type": "p",
+                  "text": "The program also builds the first stage of a chain. It takes only the first five rules and moves the cut-off until 99.5% of the training faces pass. On new pictures, this kept 98% to 99% of the faces, and let through only 2% to 3% of the rest. So 97 windows out of 100 can be thrown out after five questions."
+                },
+                {
+                  "type": "p",
+                  "text": "Real photos are harder than my drawings, so the real first stage let 40% through."
+                },
+                {
+                  "type": "h",
+                  "text": "Fooling it"
+                },
+                {
+                  "type": "p",
+                  "text": "Then come the attacks. The detector has never seen any of these."
+                },
+                {
+                  "type": "code",
+                  "text": "faces found:       seed 0   seed 1   seed 2\npainted              0.9%     0.2%     3.0%\nlight cut to 1/2    84.8%    80.0%    70.3%\nlight cut to 1/4     4.4%     2.3%     1.4%"
+                },
+                {
+                  "type": "p",
+                  "text": "The light result surprised me at first. The program rescales each picture to the same contrast, so darkness alone shouldn't matter. But the camera noise doesn't shrink with the light. After rescaling, a dim face is mostly noise. You can't get back what the sensor never saw."
+                },
+                {
+                  "type": "h",
+                  "text": "Guess first, then try"
+                },
+                {
+                  "type": "p",
+                  "text": "1. Add 300 painted faces to the training set. Does the painted score recover? Do normal faces suffer?"
+                },
+                {
+                  "type": "p",
+                  "text": "2. Remove the shuffled faces from the other pictures. Will the test score go up or down, and is that good news?"
+                },
+                {
+                  "type": "p",
+                  "text": "3. Flip the labels of 5% of the training pictures. Which points end up with the largest weights?"
+                },
+                {
+                  "type": "p",
+                  "text": "4. Take 28 by 28 handwritten digits in place of faces, and ask for \"3 or not 3\". How many rules do you need?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-typedin",
+          "kind": "ML paper",
+          "tint": "blue",
+          "title": "Nobody trained this network. An AI typed it in.",
+          "summary": "It solves 1,000 out of 1,000 hard mazes. Training the same network from scratch solves none of them.",
+          "source": "Elsayed et al., arXiv, December 2026",
+          "url": "https://arxiv.org/abs/2612.41432",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 39,
+              "y": 5,
+              "w": 240,
+              "h": 200,
+              "r": 8,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 64 30 L 64 180 L 104 180",
+              "c": "white",
+              "w": 20,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 64 70 L 104 70 L 104 30 L 184 30",
+              "c": "white",
+              "w": 20,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 64 110 L 144 110 L 144 70 L 224 70 L 224 30 L 254 30",
+              "c": "white",
+              "w": 20,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 144 110 L 144 180 L 184 180 L 184 110 L 254 110 L 254 180",
+              "c": "white",
+              "w": 20,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 224 110 L 224 180",
+              "c": "white",
+              "w": 20,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 64 30 L 64 110 L 144 110 L 144 180 L 184 180 L 184 110 L 254 110 L 254 172",
+              "c": "red",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 64,
+              "y": 30,
+              "r": 11,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 254,
+              "y": 176,
+              "r": 11,
+              "c": "red"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "On Christmas Eve a paper went online about a neural network that solves mazes perfectly. It got 1,000 out of 1,000 hard ones. And it was never trained."
+            },
+            {
+              "type": "p",
+              "text": "No examples went in. No gradient came out. An AI sat down, thought about mazes, and typed in every weight."
+            },
+            {
+              "type": "h",
+              "text": "What is inside"
+            },
+            {
+              "type": "p",
+              "text": "The network is a transformer, the kind of network behind chatbots. You need two ideas to follow it."
+            },
+            {
+              "type": "p",
+              "text": "First, tokens. The input is cut into pieces, and each piece holds a short list of numbers. Here a token is one square of the maze, with 35 numbers that can say \"I'm a wall\" or \"I'm the start\"."
+            },
+            {
+              "type": "p",
+              "text": "Second, attention. In a normal layer, each input has a fixed weight. With attention, every token can look at the others and choose whom to copy from. In this network each square looks at its four neighbours. Then a small ordinary network uses what it saw to update the square's own numbers."
+            },
+            {
+              "type": "p",
+              "text": "And there is one twist. It's a loop. The same block runs again and again, using the same weights."
+            },
+            {
+              "type": "h",
+              "text": "How do you type in an algorithm?"
+            },
+            {
+              "type": "p",
+              "text": "Think of water spreading from the goal. In the first loop, the squares next to the goal get wet. In the next loop, their neighbours do. Each square only needs to look next door and ask: \"is anyone near me wet, and am I still dry?\""
+            },
+            {
+              "type": "p",
+              "text": "When a square gets wet, it also writes down which neighbour the water came from. That's an arrow pointing one step closer to the goal."
+            },
+            {
+              "type": "p",
+              "text": "When the water reaches the start, follow the arrows back. You have a shortest path."
+            },
+            {
+              "type": "p",
+              "text": "You may know this as breadth-first search. Every step of it is a simple question about four neighbours, and a neuron can answer a simple question. So the maze network has 19,936 weights, and all but 922 of them are zero."
+            },
+            {
+              "type": "p",
+              "text": "The AI that wrote it was Claude Opus 5.5, working as a coding agent. It took about 39 minutes and three rounds of fixing, and would have cost about 19 dollars."
+            },
+            {
+              "type": "h",
+              "text": "Better than the trained ones"
+            },
+            {
+              "type": "p",
+              "text": "The best trained network of this looping kind got 99.8%, with about 90 times as many weights. The real gap shows up when the maze grows."
+            },
+            {
+              "type": "p",
+              "text": "The authors say the trained ones scored 0% on mazes from 60 by 60 up to 512 by 512. The written one kept going. They report that it solved a maze 100,000 squares wide, with a shortest path of 119,395 steps, though its author had only checked it up to 45 by 45."
+            },
+            {
+              "type": "p",
+              "text": "That makes sense. A trained network learns whatever works on the mazes it sees. A written one runs a real procedure, and water doesn't care how big the maze is."
+            },
+            {
+              "type": "h",
+              "text": "The part that should bother you"
+            },
+            {
+              "type": "p",
+              "text": "So the right weights exist. This network can hold a perfect answer. Then why not just train it?"
+            },
+            {
+              "type": "p",
+              "text": "They tried. They took the same network, started from random weights, and trained it. It solved 0% of the mazes. They made it 16 times wider and gave it extra hints. Still 0%."
+            },
+            {
+              "type": "p",
+              "text": "Then they started from the perfect weights and trained from there. Training moved away from them."
+            },
+            {
+              "type": "p",
+              "text": "\"This network can represent the answer\" and \"gradient descent will find the answer\" are two different claims. The perfect answer sits on a tiny island, and there's no slope leading up to it."
+            },
+            {
+              "type": "h",
+              "text": "The catch"
+            },
+            {
+              "type": "p",
+              "text": "You need to know the algorithm first. For mazes, sudoku and the Tower of Hanoi, we do. Nobody can type in the rules for \"is this a cat?\", and that's why we train networks at all."
+            },
+            {
+              "type": "p",
+              "text": "And if you know breadth-first search, why not just write breadth-first search? That's fair. To me, the interesting part is the proof that the answer was there and training missed it."
+            },
+            {
+              "type": "p",
+              "text": "The paper is days old, and it tested one AI model, which has surely read about mazes before."
+            },
+            {
+              "type": "p",
+              "text": "But you can check the main claim yourself. I wrote a smaller one, with 163 non-zero weights, and it's in the section below."
+            },
+            {
+              "type": "check",
+              "text": "The written network and the trained one have the same kind of layers. Why does only one of them work on much bigger mazes?",
+              "answer": "The written one spreads a wave one step per loop, and each step uses only the four neighbours. Nothing in it depends on the size of the maze. The trained one only had to do well on the sizes it saw, so nothing forced it to learn a rule that works on every size."
+            },
+            {
+              "type": "try",
+              "text": "On paper, design one neuron with 0/1 inputs a and b that gives 1 only when both are 1. Choose two weights and a bias, then relu. Next try \"a and not b\". Then try \"exactly one of them\", and find out why a single neuron can't do it."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: type in a network that solves mazes",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Let's type in a network. There is no training loop in this program. It is 148 lines with NumPy and takes about 25 seconds."
+                },
+                {
+                  "type": "link",
+                  "text": "Open written_maze.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/written_maze.py"
+                },
+                {
+                  "type": "p",
+                  "text": "The idea comes from the paper. The design is my own and smaller, so don't take my numbers for theirs."
+                },
+                {
+                  "type": "h",
+                  "text": "Fourteen numbers per square"
+                },
+                {
+                  "type": "p",
+                  "text": "Each square of the maze is a token with 14 numbers, all 0 or 1. The table for the whole maze is x, with shape (squares x 14)."
+                },
+                {
+                  "type": "code",
+                  "text": "0  wall        3     on the path\n1  start       4-6   wet, distance 0, 1 or 2 (mod 3)\n2  goal        7-10  arrow: up, down, left, right\n               11    wet"
+                },
+                {
+                  "type": "p",
+                  "text": "Two are spare. Why the distance mod 3? The wave only has to know \"one more than my neighbour\", and three labels in a circle are enough to tell \"one step closer\" from \"one step further\". So the network never needs a number that grows with the maze. My version stores arrows as well, so it could even manage without the labels."
+                },
+                {
+                  "type": "h",
+                  "text": "Attention as a look-up"
+                },
+                {
+                  "type": "p",
+                  "text": "In a trained transformer, each head computes a score for every pair of tokens and turns the scores into shares that add up to 1. Then it copies a mix."
+                },
+                {
+                  "type": "p",
+                  "text": "Here we want something very plain. Head \"up\" should put all of its share on the square above, and copy nine of its numbers. So I skip the scores and write the look-up directly. There are four heads, for up, down, left and right."
+                },
+                {
+                  "type": "p",
+                  "text": "After attention, each square holds 12 numbers of its own and 4 x 9 copied ones. That's 48. So the table is now (squares x 48)."
+                },
+                {
+                  "type": "h",
+                  "text": "A neuron that asks a question"
+                },
+                {
+                  "type": "p",
+                  "text": "The next layer is one line:"
+                },
+                {
+                  "type": "code",
+                  "text": "x = x + step(attention(x, n) @ A.T + b) @ B.T"
+                },
+                {
+                  "type": "p",
+                  "text": "A is (17 x 48), so there are 17 neurons, each reading 48 numbers. b is (17,). B is (14 x 17), and says what each neuron writes back."
+                },
+                {
+                  "type": "p",
+                  "text": "And step is made of two relus:"
+                },
+                {
+                  "type": "code",
+                  "text": "step(z) = relu(z) - relu(z - 1)"
+                },
+                {
+                  "type": "p",
+                  "text": "It gives 0 for anything below 0, and 1 for anything above 1. That is what keeps our numbers exactly 0 or 1, loop after loop. Without it, tiny errors would grow every time round."
+                },
+                {
+                  "type": "p",
+                  "text": "Let's do one neuron by hand. Its question is: \"is the square above me wet with distance 0, while I'm open and dry?\""
+                },
+                {
+                  "type": "code",
+                  "text": "z = 2 * (above is wet, distance 0)\n    - 9 * (I am a wall)\n    - 9 * (I am wet)\n    - 0.5"
+                },
+                {
+                  "type": "p",
+                  "text": "If the answer is yes: 2 - 0.5 = 1.5, and step gives 1. If the square above is dry: -0.5, and step gives 0. If I'm a wall: 2 - 9 - 0.5 = -7.5, which is 0 again."
+                },
+                {
+                  "type": "p",
+                  "text": "Notice the room on each side. A yes lands at 1.5, half a unit above 1. A no lands at -0.5, half a unit below 0. Remember that gap."
+                },
+                {
+                  "type": "p",
+                  "text": "When this neuron fires, its column in B writes three things: I'm wet, my distance is 1, and my arrow points up."
+                },
+                {
+                  "type": "p",
+                  "text": "There are 12 of these, for 3 distances and 4 neighbours. If two neighbours are wet at once, only the first should win, so each neuron also has a -9 on the neighbours before it. That is the \"else\" of an if-else, made from a weight."
+                },
+                {
+                  "type": "p",
+                  "text": "The last five neurons draw the path. One says \"I'm the start and I'm wet, so I'm on the path\". Four say \"that neighbour is on the path, and its arrow points at me, so I am too\"."
+                },
+                {
+                  "type": "p",
+                  "text": "That's the whole network. It has 1,071 weights, and 163 of them aren't zero."
+                },
+                {
+                  "type": "h",
+                  "text": "Does it work?"
+                },
+                {
+                  "type": "p",
+                  "text": "I checked every answer with an ordinary breadth-first search. A maze only counts if the path is a true shortest one."
+                },
+                {
+                  "type": "code",
+                  "text": "  ###############\n  #o      #     #\n  #o##### # ### #\n  #ooo  # #   # #\n  # #o### ##### #\n  # #ooo# #     #\n  # ###ooo# #####\n  # #   #o#     #\n  ##  # #o##### #\n  #     #o#     #\n  # ### #o# #####\n  #   # #o#     #\n  # # ###o##### #\n  # #    ooooooo#\n  ###############"
+                },
+                {
+                  "type": "p",
+                  "text": "With seeds 0, 1 and 2, it solved 200 of 200 mazes at 15 by 15, then 40 of 40 at 45 by 45, and 3 of 3 at 101 by 101. The weights are the same every time. Only the number of loops changes: up to 149 for the small ones, and up to 1,265 for the large ones."
+                },
+                {
+                  "type": "p",
+                  "text": "The loops are the price. A wave moves one square per loop, so a long path needs many of them. First the wave goes from the goal to the start, and then the path is drawn back."
+                },
+                {
+                  "type": "h",
+                  "text": "Then I shook it"
+                },
+                {
+                  "type": "p",
+                  "text": "The paper says its written network breaks when a tiny bit of a random network is mixed in. I wanted to see how mine would fail. So I added random noise to every weight, including the zeros, and tried 30 mazes."
+                },
+                {
+                  "type": "code",
+                  "text": "noise size    solved, seeds 0 / 1 / 2\n0.001         30 / 30 / 30\n0.01          30 / 30 / 30\n0.03          24 / 25 / 23\n0.1            0 /  0 /  0"
+                },
+                {
+                  "type": "p",
+                  "text": "I expected it to be fragile from the start. It isn't. Small noise does nothing at all, and then it falls off a cliff."
+                },
+                {
+                  "type": "p",
+                  "text": "The reason is that half unit of room. Small errors in z never reach the edge, and step wipes them out. When the noise is large enough to cross the gap, a dry square turns wet by mistake. Then the next loop builds on that mistake."
+                },
+                {
+                  "type": "p",
+                  "text": "It also hints at why training is so hard here. On the flat parts of step, the slope is exactly zero. So a small change in a weight changes nothing, and the gradient is silent. My shake test shows the flat top of the island. It doesn't prove what happens in the paper's network, which is different."
+                },
+                {
+                  "type": "p",
+                  "text": "Digital chips work the same way, by the way. A slightly wrong voltage is still a clear 0 or 1."
+                },
+                {
+                  "type": "h",
+                  "text": "Guess first, then try"
+                },
+                {
+                  "type": "p",
+                  "text": "1. Change the 2 in the wave neurons to 1.6. Does it still work? What about 1.4?"
+                },
+                {
+                  "type": "p",
+                  "text": "2. Remove the \"earlier neighbours\" weights. In which mazes will it go wrong? Think about squares with two wet neighbours."
+                },
+                {
+                  "type": "p",
+                  "text": "3. Make diagonal steps legal. How many heads and how many neurons do you need?"
+                },
+                {
+                  "type": "p",
+                  "text": "4. Add two goals. Do you have to change any weight?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-tinyvoice",
+          "kind": "New tech",
+          "tint": "",
+          "title": "A talking voice that fits on half a floppy disk",
+          "summary": "A new voice for the browser takes about 0.7 megabytes. The reason it can be so small is hiding in your mouth.",
+          "source": "Mesmer TTS, listed on Tolsai and GoKawiil, December 2026",
+          "url": "https://www.tolsai.com/tools/mesmer-tts-distilled-kokoro-browser-tts",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "fill",
+              "d": "M 18 104 C 50 44 78 40 100 58 C 122 40 152 44 184 104 C 152 176 50 176 18 104 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 56 94 C 76 82 126 82 146 94 L 140 106 L 62 106 Z",
+              "c": "white"
+            },
+            {
+              "t": "fill",
+              "d": "M 66 130 C 82 114 122 114 136 130 C 118 142 84 142 66 130 Z",
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 206 76 Q 224 104 206 132",
+              "c": "ink",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 230 56 Q 260 104 230 152",
+              "c": "ink",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 256 34 Q 300 104 256 174",
+              "c": "ink",
+              "w": 9,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "A floppy disk from the 1990s held 1.44 megabytes. You could fit one holiday photo on it, if you were lucky."
+            },
+            {
+              "type": "p",
+              "text": "Three days before Christmas, a developer who goes by mesmertech posted a talking computer voice that takes about 0.7 megabytes. Two of them would fit on that disk."
+            },
+            {
+              "type": "p",
+              "text": "It runs inside a browser tab. You type a sentence and it speaks. No text is sent to a server, and you don't need an account."
+            },
+            {
+              "type": "h",
+              "text": "The numbers"
+            },
+            {
+              "type": "p",
+              "text": "The maker says it speaks 600 to 1,200 times faster than real time. At 600, an hour of speech takes six seconds to make."
+            },
+            {
+              "type": "p",
+              "text": "The small file holds one voice, called Heart. Nine more voices are there too, at about 5 to 6 megabytes each."
+            },
+            {
+              "type": "p",
+              "text": "I should be honest about what I know. I couldn't open the tool from where I write, so the facts here come from two sites that list it. The speed is the maker's own claim, and nobody seems to have checked it on ordinary laptops yet. The way it was made isn't explained in what I could read. But you can test the main thing yourself in a minute."
+            },
+            {
+              "type": "link",
+              "text": "Try the voice",
+              "url": "https://mesmer.tools/free-tools/tts-generator"
+            },
+            {
+              "type": "h",
+              "text": "A student of a bigger voice"
+            },
+            {
+              "type": "p",
+              "text": "The tool is a \"distilled\" version of Kokoro, a free speech model with 82 million weights. If each weight takes 4 bytes, that's about 330 megabytes. So the new file is more than 400 times smaller."
+            },
+            {
+              "type": "p",
+              "text": "Distilling means teaching a small network with a big one. You don't need recordings of people. You let the big model read thousands of sentences aloud, and the small one learns to make the same sounds."
+            },
+            {
+              "type": "p",
+              "text": "Why is that easier than learning from people? Real recordings are messy. The same word comes out differently every time, with breath and room echo. The big model has already cleaned that up. It gives one steady answer for each sentence, and a small network can copy a steady answer much more easily."
+            },
+            {
+              "type": "p",
+              "text": "The price is range. The student only knows how to be this one voice. It gave up everything else its teacher could do."
+            },
+            {
+              "type": "h",
+              "text": "Why speech can be so small"
+            },
+            {
+              "type": "p",
+              "text": "A second of ordinary sound is a lot of data. At 16,000 samples a second, with 2 bytes each, that's 32 kilobytes. So how can a whole voice fit in the space of 22 seconds of raw sound?"
+            },
+            {
+              "type": "p",
+              "text": "Because your mouth is a simple machine."
+            },
+            {
+              "type": "p",
+              "text": "Say \"eeee\", then slowly change to \"oooo\" on the same note. Your vocal cords did the same thing the whole time: a steady buzz. Only the shape of your mouth changed. That shape makes some frequencies ring and others fade, like blowing over bottles of different sizes."
+            },
+            {
+              "type": "p",
+              "text": "So a vowel is a buzz plus a few numbers that say where it rings. You move your tongue and lips only a few times a second. The sound wave is fast and complicated. The instructions behind it are slow and few."
+            },
+            {
+              "type": "p",
+              "text": "A good speech model doesn't have to store sounds. It has to learn the instructions, and that's much less."
+            },
+            {
+              "type": "p",
+              "text": "I tested how far this goes. With a buzz, three simple filters and 18 numbers, plain Python made five vowels that you can tell apart. It sounds like a robot with a cold. The gap between those 18 numbers and 0.7 megabytes is everything that makes a voice sound alive: rhythm, stress, breath, and the way each sound leans into the next."
+            },
+            {
+              "type": "h",
+              "text": "Why it matters"
+            },
+            {
+              "type": "p",
+              "text": "Most talking apps send your text to a company's computers and wait. That costs money for every sentence, and it needs a connection."
+            },
+            {
+              "type": "p",
+              "text": "A voice that's smaller than a photo changes what you can build. A game can speak every line, even lines with the player's own name in them, without storing any recordings. A phone app can read aloud with no signal."
+            },
+            {
+              "type": "p",
+              "text": "Check two things before you use it in a project. I found no licence listed for this version, so ask first. And if you'd like something with clear terms, the big Kokoro model it comes from is published under Apache 2.0, which lets you use it in your own apps."
+            },
+            {
+              "type": "check",
+              "text": "The student model has far fewer weights than its teacher. Why can it still sound nearly as good for one voice?",
+              "answer": "It only has to do one job: copy one steady voice. The teacher needed its size for more voices, and for learning from messy recordings. Speech itself is also simpler than it looks, because it's a buzz shaped by a mouth that moves slowly."
+            },
+            {
+              "type": "try",
+              "text": "Open the tool and give it hard things: \"I read the book you will read\", a phone number, your street, \"Dr. Smith lives on Smith Dr.\" Note each mistake. Then turn off Wi-Fi and press the button again. Does it still speak?"
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: teach Python to say \"ah\"",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "You can make a computer say vowels with a buzz and three filters. This program is 95 lines of plain Python, and it writes a sound file you can play. Making the sound takes a fraction of a second. The listening test at the end takes about 7 seconds."
+                },
+                {
+                  "type": "link",
+                  "text": "Open tiny_voice.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/tiny_voice.py"
+                },
+                {
+                  "type": "h",
+                  "text": "Step 1: the buzz"
+                },
+                {
+                  "type": "p",
+                  "text": "Your vocal cords open and close about 120 times a second if you have a low voice. Each time, a small puff of air comes through."
+                },
+                {
+                  "type": "p",
+                  "text": "So the program makes one click per cycle, and softens it:"
+                },
+                {
+                  "type": "code",
+                  "text": "soft = .9 * soft + click"
+                },
+                {
+                  "type": "p",
+                  "text": "If you play this alone, it sounds like an angry insect. It has no vowel in it, but it contains many frequencies: 120, 240, 360 and so on. That's the raw material. I also let the pitch fall slowly, because a perfectly steady pitch sounds dead."
+                },
+                {
+                  "type": "h",
+                  "text": "Step 2: a mouth that rings"
+                },
+                {
+                  "type": "p",
+                  "text": "Now we need something that lets one frequency ring. Think of a child on a swing. Push at the right moments and the swing goes high. Push at the wrong moments and nothing much happens."
+                },
+                {
+                  "type": "p",
+                  "text": "In code, a swing is two lines of memory. Each output depends on the last two outputs:"
+                },
+                {
+                  "type": "code",
+                  "text": "y = a * x + b * y1 + c * y2"
+                },
+                {
+                  "type": "p",
+                  "text": "Here x is the buzz coming in, y1 is the last output, and y2 is the one before that. The numbers b and c decide how fast the swing goes and how quickly it dies."
+                },
+                {
+                  "type": "p",
+                  "text": "Let's work one out. We want a ring at 730 hertz, for \"ah\", with 16,000 samples a second. The program uses a width of 60 hertz, which means it dies away in about two hundredths of a second."
+                },
+                {
+                  "type": "code",
+                  "text": "r = e^(-pi * 60 / 16000)            = 0.9883\nb = 2 * r * cos(2 pi * 730 / 16000) = 1.8959\nc = -r * r                          = -0.9767\na = 1 - b - c                       = 0.0808"
+                },
+                {
+                  "type": "p",
+                  "text": "If r were 1, the swing would never stop. If r were above 1, each swing would be bigger than the last, and the sound would explode. You may have met this in games, when a spring gets too stiff and flies off the screen. It's the same maths."
+                },
+                {
+                  "type": "h",
+                  "text": "Step 3: three rings make a vowel"
+                },
+                {
+                  "type": "p",
+                  "text": "Your mouth has several of these at once. The three strongest are enough for a clear vowel. Here are average values for men, from a well-known study by Peterson and Barney in 1952:"
+                },
+                {
+                  "type": "code",
+                  "text": "ee   270   2290   3010\neh   530   1840   2480\nah   730   1090   2440\naw   570    840   2410\noo   300    870   2240"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at \"ee\" and \"oo\". The first number is nearly the same. The second is very different. Say them and feel what moves: your tongue slides forward or back, while your jaw stays put. The first number is mostly about how open your mouth is. The second is mostly about where your tongue is."
+                },
+                {
+                  "type": "p",
+                  "text": "So the program sends the buzz through three rings, one after another. Fifteen numbers for the vowels and three widths make 18 in total."
+                },
+                {
+                  "type": "h",
+                  "text": "What came out"
+                },
+                {
+                  "type": "code",
+                  "text": "wrote 3.0 s of sound in 0.01 s\n212 times faster than real time\nsize of the sound file: 96044 bytes"
+                },
+                {
+                  "type": "p",
+                  "text": "Plain Python, with loops and no NumPy, was over 200 times faster than real time on my machine. Yours will differ, but this is why the big claim for the real tool isn't crazy. Sound is slow, and computers are fast."
+                },
+                {
+                  "type": "p",
+                  "text": "Now play vowels.wav. It's clearly a robot, and clearly \"ee, eh, ah, aw, oo\"."
+                },
+                {
+                  "type": "h",
+                  "text": "A test for the ears"
+                },
+                {
+                  "type": "p",
+                  "text": "I didn't want to trust my own judgement, so the program also listens. It measures how strong each frequency is, looks for a peak in the low part and one in the high part, and picks the vowel with the closest pair."
+                },
+                {
+                  "type": "p",
+                  "text": "At a pitch of 120 hertz, it recognised 5 of 5. The same at 90, 180 and 260. Then I tried 400 hertz, a high singing note:"
+                },
+                {
+                  "type": "code",
+                  "text": "pitch 400 Hz: recognised 3 of 5\n   aw was heard as ah\n   oo was heard as aw"
+                },
+                {
+                  "type": "p",
+                  "text": "At first I blamed my listener. But think about what's in the buzz at that pitch: only 400, 800, 1200 and so on. \"Oo\" needs a ring at 300 hertz, and there's nothing there to ring. The mouth has the right shape and no sound to shape."
+                },
+                {
+                  "type": "p",
+                  "text": "This happens to people too. When a singer goes very high, vowels start to sound alike. It isn't bad singing. The information simply isn't in the sound any more."
+                },
+                {
+                  "type": "p",
+                  "text": "One warning about that test. The listener knows the same table that the speaker used, so of course it does well. It shows the sound contains what I put in. It doesn't show that people would agree, and for that you need to play it to a friend."
+                },
+                {
+                  "type": "h",
+                  "text": "What's missing"
+                },
+                {
+                  "type": "p",
+                  "text": "Vowels are the easy part. An \"s\" is a hiss, not a buzz. A \"p\" is a moment of silence and then a small burst. Most of all, real sounds melt into each other: your tongue is already moving to the next one. Early talking machines had long lists of hand-written rules for this, and they still sounded like robots. A trained network learns those details from examples, and that's what fills the 0.7 megabytes."
+                },
+                {
+                  "type": "h",
+                  "text": "Guess first, then try"
+                },
+                {
+                  "type": "p",
+                  "text": "1. Multiply all three rings by 1.2 and leave the pitch alone. Who is speaking now?"
+                },
+                {
+                  "type": "p",
+                  "text": "2. Slide smoothly from the \"ah\" numbers to the \"ee\" numbers in a quarter of a second. Which English word do you hear?"
+                },
+                {
+                  "type": "p",
+                  "text": "3. Replace the buzz with random noise. Can you still understand the vowels? What does it remind you of?"
+                },
+                {
+                  "type": "p",
+                  "text": "4. Set r to 1.0001. Guess what the file looks like before you run it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-boktai",
+          "kind": "Game",
+          "tint": "",
+          "title": "To kill this vampire, you had to go outside",
+          "summary": "A 2003 Game Boy game had a light sensor in the cartridge, and your gun ran on real sunshine. It began with a teddy bear that didn't sell.",
+          "source": "GamesRadar+, 2025; Kotaku; Wikipedia",
+          "url": "https://www.gamesradar.com/games/rpg/hideo-kojimas-cult-vampire-rpg-boktai-only-exists-because-konami-made-a-uv-teddy-bear-that-completely-flopped",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "circle",
+              "x": 64,
+              "y": 60,
+              "r": 44,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 102 20 L 117 5",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 118 50 L 139 47",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 113 84 L 132 93",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 90 109 L 100 127",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 56 114 L 53 135",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 26 100 L 11 115",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 10 70 L -11 73",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 112,
+              "y": 72,
+              "w": 196,
+              "h": 124,
+              "r": 26,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 156,
+              "y": 90,
+              "w": 108,
+              "h": 88,
+              "r": 8,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 126 134 L 146 134",
+              "c": "card",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 136 124 L 136 144",
+              "c": "card",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 286,
+              "y": 122,
+              "r": 9,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 278,
+              "y": 148,
+              "r": 9,
+              "c": "red"
+            },
+            {
+              "t": "fill",
+              "d": "M 210 132 C 200 112 178 108 162 120 C 172 122 174 132 176 140 C 184 134 192 138 196 146 C 202 142 206 146 210 156 C 214 146 218 142 224 146 C 228 138 236 134 244 140 C 246 132 248 122 258 120 C 242 108 220 112 210 132 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 201 124 L 204 108 L 210 117 L 216 108 L 219 124 L 210 136 Z",
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 206,
+              "y": 122,
+              "r": 2.5,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 214,
+              "y": 122,
+              "r": 2.5,
+              "c": "red"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "You're about to fight a vampire. You check your gun. It's empty. So you stand up, put on your shoes, and go outside."
+            },
+            {
+              "type": "p",
+              "text": "This isn't a joke. In 2003 Konami released a Game Boy Advance game with a light sensor built into the cartridge. Your weapon ran on sunlight. The real thing, falling on the plastic in your hands."
+            },
+            {
+              "type": "p",
+              "text": "It's called Boktai: The Sun Is in Your Hand. The man behind it was Hideo Kojima, who is better known for Metal Gear."
+            },
+            {
+              "type": "h",
+              "text": "It exists because of a teddy bear"
+            },
+            {
+              "type": "p",
+              "text": "Kojima wanted an ultraviolet sensor in the cartridge. It's a good way to spot the sun, because ordinary lamps give very little ultraviolet light. But in 2003 those parts cost far too much for a handheld game."
+            },
+            {
+              "type": "p",
+              "text": "The answer came from a failure in another part of the company. Konami's toy division had made a teddy bear with an ultraviolet sensor. It hadn't sold, and there was a storage container full of leftover sensors. Kojima bought them for much less than they were worth, and he had his game. He told the story in Sydney in 2025."
+            },
+            {
+              "type": "h",
+              "text": "What the sun does"
+            },
+            {
+              "type": "p",
+              "text": "You play a vampire hunter with a solar gun. In daylight the gun fills up. In the dark it runs down, and then you have to sneak around enemies or find a place inside the game that stores sunlight."
+            },
+            {
+              "type": "p",
+              "text": "The game also asks for the time and your time zone when you start. From that it works out sunrise and sunset, and moves its own sun to match. Midday for you is midday in the game."
+            },
+            {
+              "type": "p",
+              "text": "The bosses use the idea best. You fight a vampire in its lair, and that's not the end. You have to fight it again outdoors, with a machine called the Pile Driver that runs on sunlight. The more light there is, the more it hurts. You can play plenty of the game in bed, but you can't finish it there."
+            },
+            {
+              "type": "h",
+              "text": "Why it's more than a gimmick"
+            },
+            {
+              "type": "p",
+              "text": "Most games treat the room you're in as nothing. This one makes the weather part of the level. A cloud is a problem. A balcony is a power-up. Four in the afternoon in winter is a boss fight with a clock on it."
+            },
+            {
+              "type": "h",
+              "text": "And why nobody copied it"
+            },
+            {
+              "type": "p",
+              "text": "The Game Boy Advance had a screen that was hard to see outdoors, above all on the first model. So the game sent you to the one place where you couldn't see it well."
+            },
+            {
+              "type": "p",
+              "text": "Then there's the bigger problem. Not everyone can go out when they like. Think of night shifts, a hospital bed, a long rainy season, or a street that isn't safe. In a game that needs the sun, those players are locked out. Reviewers mostly liked it, with an average of 83 out of 100, but some scored it much lower."
+            },
+            {
+              "type": "p",
+              "text": "A fair version needs a second way through. Let the sun be the fast way, and let patience be the slow one."
+            },
+            {
+              "type": "h",
+              "text": "How you might build it"
+            },
+            {
+              "type": "p",
+              "text": "This part is my own idea, not how Konami did it."
+            },
+            {
+              "type": "p",
+              "text": "You don't need a special cartridge any more. Nearly every Android phone has a light sensor, because the screen has to know how bright to be. It gives you a number in lux, the unit of light falling on a surface."
+            },
+            {
+              "type": "p",
+              "text": "The surprise is the size of that number. A bright office is around 500 lux. Full sun is around 100,000. If you connect the number straight to a power bar, a cloudy day looks almost like night."
+            },
+            {
+              "type": "p",
+              "text": "So measure in steps of ten times, not in plain lux. Start counting at 1,000 lux, a level that few rooms reach. Then a cloudy day fills half the bar, a window seat fills a bit, and a desk lamp across the room fills nothing."
+            },
+            {
+              "type": "p",
+              "text": "One catch: the sensor usually sits on the front of the phone. The player has to turn the screen to the sun, just when it's hardest to read. So make charging something you can do without looking. Use sound and vibration."
+            },
+            {
+              "type": "check",
+              "text": "A cloudy day gives about 10,000 lux, and full sun about 100,000. Why does a bar that is proportional to lux feel wrong to the player?",
+              "answer": "On a cloudy day it would show only 10%, though the player is outside and sees a bright world. Eyes judge light by how many times brighter it is, not by the difference. Equal steps for each ten times more light fit what the player sees."
+            },
+            {
+              "type": "try",
+              "text": "Install a light meter app that shows lux. Before each reading, guess the number: your desk, under the lamp, beside the window, outside in the shade, in the sun. You will probably guess far too low for the outdoors. Then choose the level where your own solar gun should start to charge."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: a gun that runs on daylight",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Before you open Unity, get the feel right with numbers. This program is 83 lines of plain Python. It pretends to sit in seven places, watches the clouds for five minutes at a time, and tries to catch a cheater with a lamp."
+                },
+                {
+                  "type": "link",
+                  "text": "Open sun_gun.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/sun_gun.py"
+                },
+                {
+                  "type": "p",
+                  "text": "The lux values are ordinary textbook figures, rounded. The clouds are random numbers I made up. So treat this as a design tool, not a measurement."
+                },
+                {
+                  "type": "h",
+                  "text": "Three ways to read the sun"
+                },
+                {
+                  "type": "code",
+                  "text": "def straight(lux):\n    return min(1, lux / 100000)\n\ndef by_tens(lux):\n    return min(1, max(0, math.log10(max(lux, 1) / 10) / 4))\n\ndef gated(lux):\n    return min(1, max(0, math.log10(max(lux, 1) / 1000) / 2))"
+                },
+                {
+                  "type": "p",
+                  "text": "Do one by hand. A cloudy day is 10,000 lux. With \"gated\", divide by 1,000 to get 10. The log to base 10 of 10 is 1, because it's one step of ten times. Divide by 2, since full sun is two steps up. The answer is 0.5, half power."
+                },
+                {
+                  "type": "code",
+                  "text": "place                lux     straight  by tens  gated\ndark room              5      0.000     0.000   0.000\nliving room, night   100      0.001     0.250   0.000\nbright office        500      0.005     0.425   0.000\nbeside a window     2000      0.020     0.575   0.151\ncloudy day         10000      0.100     0.750   0.500\nshade, sunny day   20000      0.200     0.825   0.651\nfull sun          100000      1.000     1.000   1.000"
+                },
+                {
+                  "type": "p",
+                  "text": "Look down each column as a player. \"Straight\" is a game that only works in full sun. \"By tens\" is generous, and that's its problem: you can sit in your living room at a quarter of full power. There's no reason to get up. \"Gated\" keeps the comfortable steps and starts them at the door."
+                },
+                {
+                  "type": "p",
+                  "text": "If a full charge takes 20 seconds in the sun, \"gated\" needs 40 seconds under clouds and a bit over two minutes at a window. That's a good shape. Going out is always better, and staying in is never quite hopeless if you have a window."
+                },
+                {
+                  "type": "p",
+                  "text": "This is the real lesson, and it isn't about sensors. The formula between the input and the bar is the game design. The same is true for a stick, a microphone or a tilt sensor."
+                },
+                {
+                  "type": "h",
+                  "text": "The bar that wouldn't sit still"
+                },
+                {
+                  "type": "p",
+                  "text": "Next I drew the charge as eight bars and let some clouds pass. The bars changed about 52 times in 5 minutes. It looked broken, because the light often sat right on the edge between two bars and jumped back and forth."
+                },
+                {
+                  "type": "p",
+                  "text": "The fix is old and simple. Your fridge does it too. Don't switch at the edge. Wait until you're clearly past it."
+                },
+                {
+                  "type": "code",
+                  "text": "if x >= now + 1 + margin or x <= now - margin:\n    return min(count, int(x))\nreturn now"
+                },
+                {
+                  "type": "p",
+                  "text": "With a margin of a quarter bar, the changes fell from about 52 to about 14. With half a bar, about 7. It's called hysteresis, and you'll want it for every noisy sensor you ever use. The price is that the display is always slightly behind the truth."
+                },
+                {
+                  "type": "h",
+                  "text": "Catching a lamp"
+                },
+                {
+                  "type": "p",
+                  "text": "Somebody will hold a strong lamp against the phone. Kojima's answer was the ultraviolet sensor. A phone doesn't have one. So can we tell a lamp from the sun with brightness alone?"
+                },
+                {
+                  "type": "p",
+                  "text": "My idea was that daylight outdoors is restless. Clouds move and hands shake. A lamp is steady. So I measured the typical change from one second to the next, in logs, and drew a line at 0.03."
+                },
+                {
+                  "type": "code",
+                  "text": "outside:  0.086 to 0.113\nlamp:     0.010 to 0.013"
+                },
+                {
+                  "type": "p",
+                  "text": "It caught 200 lamps out of 200 and never blamed the real sun. I was quite pleased."
+                },
+                {
+                  "type": "p",
+                  "text": "Then I let the cheater's hand shake a little, and it caught 0 out of 200."
+                },
+                {
+                  "type": "p",
+                  "text": "That's worth sitting with. The test looked perfect because I had written both sides of it. I made the lamp steady, and then I checked whether it was steady. The moment the lamp behaved differently from my picture of it, the test was worthless. On a clear day with the phone lying on a table, it would also blame an honest player."
+                },
+                {
+                  "type": "p",
+                  "text": "So my advice is: don't fight the lamp. It's a single-player game, and somebody who holds a lamp to a phone to kill a vampire is having a good time. If you need a check, use the clock. Between sunset and sunrise, bright light can't be the sun, and the game could even answer with a joke."
+                },
+                {
+                  "type": "h",
+                  "text": "Into Unity"
+                },
+                {
+                  "type": "p",
+                  "text": "I haven't run this part, so check it against the Unity manual. Unity's Input System package has a light sensor class for Android phones. It's off until you switch it on:"
+                },
+                {
+                  "type": "code",
+                  "text": "using UnityEngine;\nusing UnityEngine.InputSystem;\n\npublic class SolarGun : MonoBehaviour {\n    public float charge;            // 0 to 1\n    void OnEnable() {\n        if (LightSensor.current != null)\n            InputSystem.EnableDevice(LightSensor.current);\n    }\n    void Update() {\n        if (LightSensor.current == null) return;\n        float lux = LightSensor.current.lightLevel.ReadValue();\n        float sun = Mathf.Clamp01(\n            Mathf.Log10(Mathf.Max(lux, 1f) / 1000f) / 2f);\n        charge = Mathf.Clamp01(charge + sun * Time.deltaTime / 20f);\n    }\n}"
+                },
+                {
+                  "type": "p",
+                  "text": "The two \"null\" checks matter. Some phones and all your laptops have no such sensor. In the editor, add a slider that fakes the lux, or you'll be walking to the balcony after every change."
+                },
+                {
+                  "type": "p",
+                  "text": "Phones also differ. Two models in the same light can give quite different numbers, so let the player calibrate once: \"Hold your phone to the brightest light you can find.\""
+                },
+                {
+                  "type": "h",
+                  "text": "Guess first, then try"
+                },
+                {
+                  "type": "p",
+                  "text": "1. Set the margin to 1 full bar. How does the display feel now, and what goes wrong at the top?"
+                },
+                {
+                  "type": "p",
+                  "text": "2. Turn the game around: a vampire player who loses power in the light. Which of the three formulas is fairest now?"
+                },
+                {
+                  "type": "p",
+                  "text": "3. Add a slow way for players who can't go out. How slow must it be, so that the sun is still worth it?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-slimerail",
+          "kind": "Wildcard",
+          "tint": "",
+          "title": "The blob that drew Tokyo's railway in 26 hours",
+          "summary": "It has one cell and no brain. Give it food laid out like the cities around Tokyo, and it builds a network close to the real one.",
+          "source": "Tero et al., Science, 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20093467/",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "fill",
+              "d": "M 112 100 C 108 66 146 56 166 70 C 196 62 212 88 200 110 C 206 138 170 150 152 136 C 124 146 104 124 112 100 Z",
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 120 84 C 90 70 70 60 40 38",
+              "c": "white",
+              "w": 13,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 150 70 C 150 44 160 34 166 22",
+              "c": "white",
+              "w": 11,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 190 82 C 220 66 240 60 282 34",
+              "c": "white",
+              "w": 13,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 200 112 C 230 116 256 122 290 112",
+              "c": "white",
+              "w": 12,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 176 134 C 196 160 220 172 252 182",
+              "c": "white",
+              "w": 12,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 140 134 C 130 160 120 170 112 188",
+              "c": "white",
+              "w": 12,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 116 110 C 90 116 66 120 34 128",
+              "c": "white",
+              "w": 12,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 40 38 C 26 70 28 100 34 128",
+              "c": "white",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 282 34 C 298 60 298 90 290 112",
+              "c": "white",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 112 188 C 160 196 210 196 252 182",
+              "c": "white",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 34 128 C 46 164 76 180 112 188",
+              "c": "white",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 166 22 C 200 10 244 16 282 34",
+              "c": "white",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 40,
+              "y": 38,
+              "r": 11,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 166,
+              "y": 22,
+              "r": 11,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 282,
+              "y": 34,
+              "r": 11,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 290,
+              "y": 112,
+              "r": 11,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 252,
+              "y": 182,
+              "r": 11,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 112,
+              "y": 188,
+              "r": 11,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 34,
+              "y": 128,
+              "r": 11,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 156,
+              "y": 102,
+              "r": 15,
+              "c": "red"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "A yellow blob sat on a wet plate in Japan. Around it lay 36 bits of food. Nobody told the blob that the plate was a map."
+            },
+            {
+              "type": "p",
+              "text": "The food was placed where the cities around Tokyo are. The blob started at Tokyo. And 26 hours later it had joined the cities with a network that looked a lot like the real railway."
+            },
+            {
+              "type": "p",
+              "text": "The blob has no brain. It doesn't even have a second cell."
+            },
+            {
+              "type": "h",
+              "text": "Meet the engineer"
+            },
+            {
+              "type": "p",
+              "text": "It's a slime mould called Physarum polycephalum. The yellow stage is one giant cell, sometimes as big as your hand, and it moves by flowing."
+            },
+            {
+              "type": "p",
+              "text": "When it looks for food, it first spreads out in a thin sheet and covers everything. After it finds something, the sheet thins out. What stays is a web of tubes between the food, and the liquid inside is pumped back and forth through them."
+            },
+            {
+              "type": "p",
+              "text": "Atsushi Tero and his colleagues published the Tokyo experiment in the journal Science in 2010. They had to give the blob some geography too. Slime mould avoids bright light, so they lit up the sea, the lakes and the high ground."
+            },
+            {
+              "type": "h",
+              "text": "How good was it?"
+            },
+            {
+              "type": "p",
+              "text": "A good railway has to do three things that pull against each other. It should be cheap, so not too much track. Trips should be short. And if one line breaks, no town should be cut off."
+            },
+            {
+              "type": "p",
+              "text": "The team measured all three. As a ruler they used the cheapest possible network, a tree that joins every town with no spare links."
+            },
+            {
+              "type": "p",
+              "text": "Tokyo's railway is about 1.8 times as long as that tree. The slime mould's networks were 1.75 times as long, on average. For the average trip, they came out the same."
+            },
+            {
+              "type": "p",
+              "text": "Humans won on one point. If you break a single random link, only 4% of the breaks cut off part of the railway. For the slime mould it was about 14%. Still, that's close for something that can't think."
+            },
+            {
+              "type": "h",
+              "text": "So how does it do it?"
+            },
+            {
+              "type": "p",
+              "text": "Here's the lovely part. There's no plan and no map. There is one rule, and every tube follows it alone."
+            },
+            {
+              "type": "p",
+              "text": "If a lot flows through you, get wider. If little flows through you, shrink."
+            },
+            {
+              "type": "p",
+              "text": "A wide tube lets more through. So it gets even wider, and takes flow from its neighbours, and they shrink. The good routes feed themselves, and the poor ones starve. Paths across a lawn appear the same way."
+            },
+            {
+              "type": "p",
+              "text": "The researchers wrote this down as a small equation. Their computer slime mould drew railway-like networks too. With the right settings, it even had a better balance between cost and safety than the real blob or the real trains."
+            },
+            {
+              "type": "h",
+              "text": "I tried it, and something odd came out"
+            },
+            {
+              "type": "p",
+              "text": "I wrote the model in Python and gave it 12 random towns. It worked quickly: hundreds of possible tubes shrank to a few dozen."
+            },
+            {
+              "type": "p",
+              "text": "Then I tried the smallest case I could think of. Two towns, and two tubes between them, one short and one twice as long. The short one wins, as you'd hope."
+            },
+            {
+              "type": "p",
+              "text": "But then I started the short tube off very thin. The long one won, and it stayed that way forever. The rule had locked in a bad road, only because it was there first."
+            },
+            {
+              "type": "p",
+              "text": "That's the weakness of any rule that says \"more for those who already have more\". It finds good answers when everything starts out equal. It can't notice that history was unfair. The real blob has a way round this: it covers the whole plate first, before it starts to choose."
+            },
+            {
+              "type": "h",
+              "text": "Don't believe too much"
+            },
+            {
+              "type": "p",
+              "text": "You may read that slime mould \"designed\" or \"solved\" Tokyo's railway. It didn't. It joined up food in a way that has similar numbers. The 21 test networks varied quite a lot, too. And a real railway must also deal with land prices, history and angry neighbours."
+            },
+            {
+              "type": "p",
+              "text": "What it does show is worth keeping. A hard problem that needs balance doesn't always need someone in the middle who understands it. Sometimes a simple rule, followed everywhere at once, is enough."
+            },
+            {
+              "type": "check",
+              "text": "Two tubes join the same two towns, and one is shorter. Why does the shorter one end up with all the flow, if both start with the same width?",
+              "answer": "The same push drives more liquid through a short tube, because it resists less. More flow makes it wider, so it resists even less and takes more flow from the other one. A small advantage feeds itself until the long tube is gone."
+            },
+            {
+              "type": "try",
+              "text": "Draw 6 dots on paper and join them in three ways: with as little line as possible, with every trip direct, and with the network you would really build. Measure the total length of each. Then rub out one line in each drawing. Which one falls apart?"
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: how the short tube wins, and when it doesn't",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "The whole model is two small steps, repeated. First, find out how much flows through each tube. Then change the widths. Let's do it by hand for the smallest railway there is."
+                },
+                {
+                  "type": "h",
+                  "text": "The picture"
+                },
+                {
+                  "type": "p",
+                  "text": "Two towns, A and B, are joined by two tubes. Tube 1 has length 1. Tube 2 has length 2. We push one unit of liquid in at A every second and take it out at B. How does it split?"
+                },
+                {
+                  "type": "p",
+                  "text": "If you know electric circuits, you know this already. Pressure is voltage, flow is current, and a tube is a resistor. A long tube resists more. A wide tube resists less. So for each tube:"
+                },
+                {
+                  "type": "code",
+                  "text": "flow = width * (pressure difference) / length\n\nQ = D * (pA - pB) / L"
+                },
+                {
+                  "type": "p",
+                  "text": "\"Width\" isn't quite the right word. D says how easily liquid passes, and it grows very quickly as a real tube gets wider. But think of it as width and you won't go wrong."
+                },
+                {
+                  "type": "h",
+                  "text": "Step 1: who gets the flow?"
+                },
+                {
+                  "type": "p",
+                  "text": "Start with D = 1 for both. Then D / L is 1 for tube 1 and 0.5 for tube 2. Both tubes feel the same pressure difference, so the flow splits in the ratio 1 to 0.5:"
+                },
+                {
+                  "type": "code",
+                  "text": "Q1 = 1   / 1.5 = 0.667\nQ2 = 0.5 / 1.5 = 0.333"
+                },
+                {
+                  "type": "h",
+                  "text": "Step 2: change the widths"
+                },
+                {
+                  "type": "p",
+                  "text": "The rule in the paper has two parts. A tube grows by an amount f that depends on its flow, and it always loses a share of itself, as if it were melting:"
+                },
+                {
+                  "type": "code",
+                  "text": "change in D = f(Q) - D\n\nf(Q) = Q^g / (1 + Q^g)"
+                },
+                {
+                  "type": "p",
+                  "text": "The f is an S-shaped curve. It's near 0 for a small flow. For a huge flow it goes to 1 and no further, since a tube can't grow forever. The number g decides how sharply the tubes judge. The researchers often used g = 1.8, so let's do that."
+                },
+                {
+                  "type": "code",
+                  "text": "Q1^1.8 = 0.482     f1 = 0.482 / 1.482 = 0.325\nQ2^1.8 = 0.138     f2 = 0.138 / 1.138 = 0.122"
+                },
+                {
+                  "type": "p",
+                  "text": "Move half of the way in each step:"
+                },
+                {
+                  "type": "code",
+                  "text": "D1 = 1 + 0.5 * (0.325 - 1) = 0.663\nD2 = 1 + 0.5 * (0.122 - 1) = 0.561"
+                },
+                {
+                  "type": "p",
+                  "text": "Both shrank. But tube 2 shrank more, and that's all it takes. Now repeat. Work out the new flows, and then the new widths:"
+                },
+                {
+                  "type": "code",
+                  "text": "step   D1      D2      Q1      Q2\n0     1.000   1.000   0.667   0.333\n1     0.663   0.561   0.703   0.297\n2     0.504   0.331   0.753   0.247\n4     0.424   0.125   0.872   0.128\n8     0.476   0.012   0.987   0.013"
+                },
+                {
+                  "type": "p",
+                  "text": "After eight steps, the long tube is as good as gone. Notice D1. It falls first and then climbs back as it inherits the flow. It ends at 0.5, because f(1) = 1 / 2."
+                },
+                {
+                  "type": "h",
+                  "text": "Why g decides everything"
+                },
+                {
+                  "type": "p",
+                  "text": "Think about a tube with a very small flow q. The f is then about q to the power g, and the flow is proportional to D. So you can ask: does a thin tube grow or shrink?"
+                },
+                {
+                  "type": "p",
+                  "text": "It grows by about D to the power g, and it shrinks by D. Say D is 0.01:"
+                },
+                {
+                  "type": "code",
+                  "text": "g = 1.8:   0.01^1.8 = 0.00025    much less than 0.01\ng = 0.7:   0.01^0.7 = 0.040      more than 0.01"
+                },
+                {
+                  "type": "p",
+                  "text": "With g above 1, a thin tube always loses. The rich get richer, and only one tube survives. With g below 1, a thin tube is helped, and both live. I ran both for a long time:"
+                },
+                {
+                  "type": "code",
+                  "text": "g = 0.7:   Q1 = 0.78, Q2 = 0.22    both stay\ng = 1.8:   Q1 = 1.00, Q2 = 0.00    winner takes all"
+                },
+                {
+                  "type": "p",
+                  "text": "So this one number sets the kind of world you get. The researchers found that a value a little above 1, with a small flow, made the networks that looked most like the railway."
+                },
+                {
+                  "type": "h",
+                  "text": "The bad road that stays"
+                },
+                {
+                  "type": "p",
+                  "text": "Now the odd result. Keep g = 1.8, but start with D1 = 0.05 for the short tube and D2 = 1 for the long one."
+                },
+                {
+                  "type": "p",
+                  "text": "Then D / L is 0.05 against 0.5. The long tube gets 91% of the flow at the start, though it's twice as long. It grows, the short one starves, and it ends like this:"
+                },
+                {
+                  "type": "code",
+                  "text": "D1 = 0.00     D2 = 0.50"
+                },
+                {
+                  "type": "p",
+                  "text": "The worse answer is completely stable. If you've used gradient descent on a function with two valleys, you know the feeling. Where you start decides where you end."
+                },
+                {
+                  "type": "p",
+                  "text": "With g = 0.7, I tried the same unfair start, and it ended exactly where the fair start did. So there's a trade. Sharp judging gives cheap, clean networks, and it locks in early luck. Gentle judging forgives, and it never finishes cleaning up."
+                },
+                {
+                  "type": "h",
+                  "text": "More traffic, more roads"
+                },
+                {
+                  "type": "p",
+                  "text": "One more dial: the amount of liquid. Keep g = 1.8 and start fairly, but push 8 units through and not 1. Now both tubes stay, carrying 5.58 and 2.42."
+                },
+                {
+                  "type": "p",
+                  "text": "Why? The curve f flattens out. Once a tube carries a lot, extra flow hardly makes it wider. So it stops running away from the other one. Busy networks keep their second roads. That's where the spare links in a railway come from: not from planning, but from traffic."
+                },
+                {
+                  "type": "h",
+                  "text": "Many junctions at once"
+                },
+                {
+                  "type": "p",
+                  "text": "With a real network you can't split the flow in your head. But the idea is the same. At each junction, what comes in must go out. That gives one equation per junction, with the pressures as unknowns."
+                },
+                {
+                  "type": "p",
+                  "text": "Take three points in a row: A, a junction J in the middle, and B. Tubes A-J and J-B both have D / L = 1. We push 1 unit in at A, and set the pressure at B to 0."
+                },
+                {
+                  "type": "code",
+                  "text": "at A:   pA - pJ = 1\nat J:   -pA + 2 pJ = 0\n\n[  1  -1 ] [ pA ]   [ 1 ]\n[ -1   2 ] [ pJ ] = [ 0 ]\n\n(2 x 2)    (2,)     (2,)"
+                },
+                {
+                  "type": "p",
+                  "text": "The second line gives pA = 2 pJ. Put it in the first: pJ = 1 and pA = 2. So the pressure falls evenly along the way, 2, 1, 0, as you'd guess."
+                },
+                {
+                  "type": "p",
+                  "text": "For 160 junctions the table is (159 x 159), because one pressure is fixed at 0. NumPy solves it in one line. And there's a pattern for filling it in: each tube adds its D / L twice on the diagonal, and subtracts it twice off the diagonal. This table is called a graph Laplacian. You'll meet it again in image editing, in heat, and in one way of finding clusters."
+                },
+                {
+                  "type": "h",
+                  "text": "What to take away"
+                },
+                {
+                  "type": "p",
+                  "text": "Two steps, repeated: let the flow find its way, then let the flow change the way. The short tube wins because its advantage feeds itself. That same feedback is why a bad start can win too."
+                }
+              ]
+            },
+            {
+              "title": "Build it yourself: grow a small railway",
+              "minutes": 4,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Let's give the same rule a map with 12 towns. The program is 102 lines with NumPy and takes about 6 seconds."
+                },
+                {
+                  "type": "link",
+                  "text": "Open slime_rail.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/slime_rail.py"
+                },
+                {
+                  "type": "h",
+                  "text": "The empty land"
+                },
+                {
+                  "type": "p",
+                  "text": "First we scatter 160 points in a square, and keep them well apart. The trick is easy: for each new point, throw 20 random darts and keep the one that is furthest from all the others. Games use this for trees and rocks, because pure random points look clumpy."
+                },
+                {
+                  "type": "p",
+                  "text": "Twelve of the points are towns. The rest are empty places where tubes can meet. Every point is joined to its nearest neighbours. That gives about 540 possible tubes, all fairly wide at the start. This is the thin sheet of slime that covers the plate."
+                },
+                {
+                  "type": "h",
+                  "text": "One small day of traffic"
+                },
+                {
+                  "type": "p",
+                  "text": "Now repeat this 6,000 times:"
+                },
+                {
+                  "type": "code",
+                  "text": "s, t = rng.choice(towns, 2, replace=False)\nq = np.abs(flows(a, b, L, D, n, s, t, amount)) ** gamma\nD += dt * (q / (1 + q) - D)"
+                },
+                {
+                  "type": "p",
+                  "text": "Pick two towns at random. Push liquid in at one and out at the other. Every tube that carries flow grows a little, and all of them melt a little. That's all."
+                },
+                {
+                  "type": "p",
+                  "text": "The random pairs matter. If one pair were used all the time, you'd get a single road. By changing the pair, the network has to serve everyone, and it only remembers what is used often."
+                },
+                {
+                  "type": "p",
+                  "text": "At the end, tubes with D below 0.01 count as dead."
+                },
+                {
+                  "type": "h",
+                  "text": "Measuring a railway"
+                },
+                {
+                  "type": "p",
+                  "text": "I used three numbers, like the researchers, but in my own versions."
+                },
+                {
+                  "type": "p",
+                  "text": "Length: the total length of the living tubes, divided by the length of a cheap tree. Trips: how long the average trip is, compared with the shortest trip possible if every tube were open. Safety: cut one random piece of track. How often does a town lose its connection?"
+                },
+                {
+                  "type": "h",
+                  "text": "What came out"
+                },
+                {
+                  "type": "p",
+                  "text": "Here are four settings, with seed 0:"
+                },
+                {
+                  "type": "code",
+                  "text": "flow  g     tubes  length  trips   cut off\n0.2   1.15   40    1.51    1.15     7%\n2     1.8    35    1.28    1.23    13%\n2     1.15   86    3.26    1.06     0%\n8     1.8    80    2.98    1.08     0%"
+                },
+                {
+                  "type": "p",
+                  "text": "Read it as a planner. The second line is the poor country. Little track, longer trips, and one cut in eight hurts someone. The third line is the rich country. It has more than twice as much track, trips are nearly perfect, and nothing breaks it."
+                },
+                {
+                  "type": "p",
+                  "text": "Now compare them. Going from 1.28 to 3.26 in track makes trips shorter by only about 14%. After the first bit, you pay mostly for safety, and not for speed. With seeds 1 and 2, the exact numbers moved, but the order was the same."
+                },
+                {
+                  "type": "p",
+                  "text": "The first line uses the setting that the researchers found most like the railway. In seed 0 it gives a good middle. I liked it, and I was ready to write that it's simply the best one."
+                },
+                {
+                  "type": "h",
+                  "text": "The town that didn't starve"
+                },
+                {
+                  "type": "p",
+                  "text": "Then I ran seed 1, and the program said: \"some towns are cut off.\""
+                },
+                {
+                  "type": "p",
+                  "text": "I had a nice explanation ready. A lonely town at the edge was unlucky, its tubes melted, and it starved. A good story, with a moral about averages."
+                },
+                {
+                  "type": "p",
+                  "text": "Then I tested it. I changed one number, the limit for \"dead\", from 0.01 to 0.005. The town was back. The network was complete, 1.46 times the tree, with trips of 1.17."
+                },
+                {
+                  "type": "p",
+                  "text": "So no town had starved. My ruler was wrong. You can see why with a small sum. In this setting the flow is only 0.2. A tube that carries all of it, all the time, settles at:"
+                },
+                {
+                  "type": "code",
+                  "text": "0.2^1.15 = 0.157\n0.157 / 1.157 = 0.136"
+                },
+                {
+                  "type": "p",
+                  "text": "But a town is one of the pair in only 1 of 6 trips. So its tube settles near 0.136 / 6 = 0.023. If it has two tubes that share the flow, each gets about 0.011. That's a healthy tube, sitting right on my line for a dead one."
+                },
+                {
+                  "type": "p",
+                  "text": "I had picked 0.01 while looking at the settings with a big flow, and then used it for all of them."
+                },
+                {
+                  "type": "p",
+                  "text": "There's a useful habit here: when a result comes with a good story, change the measuring tool before you tell it. And let your program say \"this failed\" out loud. If mine had quietly skipped that map, I'd never have looked."
+                },
+                {
+                  "type": "h",
+                  "text": "Guess first, then try"
+                },
+                {
+                  "type": "p",
+                  "text": "1. Choose pairs so that one town is in half of all trips. That's a capital city. What will the network look like around it?"
+                },
+                {
+                  "type": "p",
+                  "text": "2. Add a mountain: make every tube in one circle three times as long. Does the railway go around it, or through it?"
+                },
+                {
+                  "type": "p",
+                  "text": "3. Replace the fixed limit with one that fits each setting. What would you base it on?"
+                },
+                {
+                  "type": "p",
+                  "text": "4. After 3,000 steps, cut the busiest tube. Will the network heal? Remember what happened to the short tube with a bad start."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-tunny",
+          "kind": "Long read",
+          "tint": "",
+          "title": "Four lazy letters gave away a secret machine",
+          "summary": "In 1941 a tired operator typed NR in place of NUMMER. From that, a young chemist drew a machine he had never seen.",
+          "source": "W. T. Tutte's own account; Codes and Ciphers Heritage Trust",
+          "url": "https://cryptocellar.org/tutte/tutte.pdf",
+          "minutes": 10,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": -10,
+              "y": 14,
+              "w": 338,
+              "h": 82,
+              "r": 0,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 44,
+              "y": 40.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 44,
+              "y": 55.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 70,
+              "y": 40.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 70,
+              "y": 55.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 70,
+              "y": 69.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 96,
+              "y": 40.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 96,
+              "y": 55.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 96,
+              "y": 69.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 122,
+              "y": 40.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 122,
+              "y": 69.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 148,
+              "y": 26.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 148,
+              "y": 55.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 148,
+              "y": 69.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 174,
+              "y": 40.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 174,
+              "y": 55.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 174,
+              "y": 84.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 200,
+              "y": 26.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 200,
+              "y": 40.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 200,
+              "y": 84.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 226,
+              "y": 40.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 226,
+              "y": 55.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 226,
+              "y": 69.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 226,
+              "y": 84.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 252,
+              "y": 26.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 252,
+              "y": 40.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 252,
+              "y": 69.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 278,
+              "y": 26.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 278,
+              "y": 40.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 278,
+              "y": 69.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 278,
+              "y": 84.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 304,
+              "y": 26.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 304,
+              "y": 55.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 304,
+              "y": 84.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": -10,
+              "y": 114,
+              "w": 338,
+              "h": 82,
+              "r": 0,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 18,
+              "y": 140.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 18,
+              "y": 155.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 18,
+              "y": 169.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 44,
+              "y": 140.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 44,
+              "y": 169.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 70,
+              "y": 126.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 70,
+              "y": 155.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 70,
+              "y": 169.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 96,
+              "y": 140.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 96,
+              "y": 155.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 96,
+              "y": 184.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 122,
+              "y": 126.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 122,
+              "y": 140.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 122,
+              "y": 184.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 148,
+              "y": 140.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 148,
+              "y": 155.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 148,
+              "y": 169.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 148,
+              "y": 184.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 174,
+              "y": 126.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 174,
+              "y": 140.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 174,
+              "y": 169.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 200,
+              "y": 126.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 200,
+              "y": 140.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 200,
+              "y": 169.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 200,
+              "y": 184.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 226,
+              "y": 126.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 226,
+              "y": 155.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 226,
+              "y": 184.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 252,
+              "y": 155.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 252,
+              "y": 184.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 278,
+              "y": 140.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 278,
+              "y": 155.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 278,
+              "y": 169.5,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 304,
+              "y": 126.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 304,
+              "y": 184.0,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "line",
+              "d": "M 135 7 L 213 7 L 213 103 L 135 103 Z",
+              "c": "red",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 57 107 L 135 107 L 135 203 L 57 203 Z",
+              "c": "red",
+              "w": 8,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "On 30 August 1941 a German radio operator had a bad day at work."
+            },
+            {
+              "type": "p",
+              "text": "He had just sent a long secret message, nearly 4,000 letters, probably from Athens to Vienna. It went out through a new cipher machine. Then the answer came back: please send that again."
+            },
+            {
+              "type": "p",
+              "text": "You can imagine his face. He would have to type the whole thing a second time."
+            },
+            {
+              "type": "p",
+              "text": "So he broke a rule. The machine's wheels had to be set to a new starting point for every message. He and the other operator put them back to the same start. And then he did something worse. He got lazy."
+            },
+            {
+              "type": "p",
+              "text": "The message opened with the German word for \"message number\", SPRUCHNUMMER. This time he typed SPRUCHNR."
+            },
+            {
+              "type": "p",
+              "text": "In Britain, someone was listening and writing down every letter. Those four missing letters would open some of the most secret messages of the German army. They also let a young man describe a machine that he had never seen, down to the last wheel."
+            },
+            {
+              "type": "h",
+              "text": "Not Enigma"
+            },
+            {
+              "type": "p",
+              "text": "Most people have heard of Enigma. This was a different machine, and it was meant for more important people."
+            },
+            {
+              "type": "p",
+              "text": "Enigma was a box with a keyboard. One person typed, another wrote down the letters, and a third sent them in Morse code. The new machine worked with teleprinters, which are something like typewriters connected by radio. An operator typed normal text at one end, and normal text came out at the other. Nobody ever had to look at the secret version."
+            },
+            {
+              "type": "p",
+              "text": "The British gave this kind of traffic the family name Fish. This machine was Tunny. It was made by a company called Lorenz."
+            },
+            {
+              "type": "p",
+              "text": "Teleprinters don't use letters inside. They use five yes-or-no signals for each letter. Today we'd call that a 5-bit code. So in 1941 the German army was sending encrypted binary by radio."
+            },
+            {
+              "type": "h",
+              "text": "The lock that opens itself"
+            },
+            {
+              "type": "p",
+              "text": "The way it hid messages was simple and good."
+            },
+            {
+              "type": "p",
+              "text": "The machine made a stream of letters that looked random. That's the key. It added each key letter to a letter of the message, bit by bit, with one rule: if the two bits are the same, write 0. If they're different, write 1."
+            },
+            {
+              "type": "p",
+              "text": "You know this as XOR. It has a beautiful property. Do it twice with the same key and you're back where you started. So the same machine, with the same settings, could lock a message and unlock it."
+            },
+            {
+              "type": "p",
+              "text": "If the key is truly random, and you never use it again, nobody can break this. That isn't an opinion. It can be proved."
+            },
+            {
+              "type": "p",
+              "text": "But look at the second condition. Never use it again."
+            },
+            {
+              "type": "p",
+              "text": "If two messages use the same key, add them together. The key cancels itself out. What's left is message one added to message two, with no secret in it at all. It's still a mess, but it's a mess made only of German."
+            },
+            {
+              "type": "p",
+              "text": "That's what the tired operator had put on the air."
+            },
+            {
+              "type": "h",
+              "text": "Two messages, one mess"
+            },
+            {
+              "type": "p",
+              "text": "Even so, it isn't easy. If you're told that two numbers add up to 12, you can't say what they are."
+            },
+            {
+              "type": "p",
+              "text": "And if he had typed exactly the same text again, it would have been useless. The two messages would have been the same, letter for letter, and their sum would have been all zeros. He'd have given away nothing."
+            },
+            {
+              "type": "p",
+              "text": "But he wrote NR and not NUMMER. From that point on, the second message was four letters ahead of the first. He changed other things too. By the end, the second message was about 500 letters shorter."
+            },
+            {
+              "type": "p",
+              "text": "The two texts landed on the desk of John Tiltman, one of the best codebreakers in Britain. He tried a likely word in one message at some position and looked at what it made of the other. If it made nonsense, the guess was wrong. If it made German, he had both."
+            },
+            {
+              "type": "p",
+              "text": "And because the second text was nearly the first text moved along, each letter he found in one helped him to a letter in the other. Letter by letter, he worked his way through the whole thing."
+            },
+            {
+              "type": "p",
+              "text": "Then he took one more step. Add the message to its secret version, and the message cancels out. What remains is the key itself, about 4,000 letters of it. A long piece of what the machine produced, with no message in the way."
+            },
+            {
+              "type": "p",
+              "text": "It looked like complete nonsense."
+            },
+            {
+              "type": "h",
+              "text": "\"I thought it best to seem busy\""
+            },
+            {
+              "type": "p",
+              "text": "The specialists tried to find a pattern in it for about three months. They couldn't."
+            },
+            {
+              "type": "p",
+              "text": "Then an officer, Major Morgan, handed the strip to a new man, saying \"See what you can do with this.\""
+            },
+            {
+              "type": "p",
+              "text": "The new man was Bill Tutte. He was a young chemist from Cambridge, quiet, and not known for anything yet. Many years later he gave a talk about what he did next. He admitted that he didn't have much faith in his method. \"I thought it best to seem busy,\" he said."
+            },
+            {
+              "type": "p",
+              "text": "His method was to write things out by hand, in rows. \"I hope no one is going to ask why I didn't use a computer,\" he told the audience."
+            },
+            {
+              "type": "p",
+              "text": "He took only the first of the five bits of each letter. So he had about 4,000 crosses and dots. If a wheel inside the machine made these, its pattern should come back after one full turn. So write the marks in rows, with each row as long as the wheel. If you guessed the right length, the repeats will sit under each other, and you'll see stripes."
+            },
+            {
+              "type": "p",
+              "text": "But how long is a row? He had one clue. Each message began with 12 letters that told the other side how to set the machine. That smelled like 12 wheels. Eleven of those letters could be one of 25 different ones, and the last could only be one of 23."
+            },
+            {
+              "type": "p",
+              "text": "So perhaps there were wheels of size 25 and 23. He could test both at once, by writing rows of 25 times 23, which is 575."
+            },
+            {
+              "type": "p",
+              "text": "He wrote it all out. There were no clear columns. But something else caught his eye. Some patterns seemed to repeat on a slant, each time one place further to the left."
+            },
+            {
+              "type": "p",
+              "text": "If things move one place to the left in each row, the row is one too long. So he wrote everything again, in rows of 574. And there were more repeats than luck should give."
+            },
+            {
+              "type": "p",
+              "text": "A wheel of 574 would be absurdly large. But 574 is 2 times 7 times 41. So he tried rows of 41."
+            },
+            {
+              "type": "p",
+              "text": "And there they were."
+            },
+            {
+              "type": "p",
+              "text": "His first idea had been wrong. There was no wheel of 25, and the 23 belonged to another part of the machine. He got to the right number because a wrong guess happened to land next door to a multiple of it, and because he looked closely enough at a failure to see that it leaned."
+            },
+            {
+              "type": "p",
+              "text": "He later joked that people thought he'd had a stroke of undeserved good luck, and that there must be a moral in it."
+            },
+            {
+              "type": "h",
+              "text": "A machine made of paper"
+            },
+            {
+              "type": "p",
+              "text": "The stripes at 41 weren't perfect. That was the next clue."
+            },
+            {
+              "type": "p",
+              "text": "If a single wheel made these marks, every row would be the same. They were only similar. So something else was being added on top. Tutte took out the wheel of 41 and looked at what was left. It had long stretches where nothing changed."
+            },
+            {
+              "type": "p",
+              "text": "That told him there was a second wheel, of size 43, and that it sometimes stood still."
+            },
+            {
+              "type": "p",
+              "text": "Now the others joined in, and they did the same with the other four bits. In about two months they had the whole design. Twelve wheels, just as the letters had suggested."
+            },
+            {
+              "type": "p",
+              "text": "Five of them moved one step with each letter. They had 41, 31, 29, 26 and 23 places. Five more had 43, 47, 51, 53 and 59 places, and these either moved together or stopped together. The last two, with 37 and 61, decided when."
+            },
+            {
+              "type": "p",
+              "text": "Look at those sizes. No two of them share a factor. So the combination doesn't come back to the start until every wheel has made its own full number of turns. Multiply all twelve and you get about 16 billion billion letters."
+            },
+            {
+              "type": "p",
+              "text": "It was a well-made machine. And a few people with pencils had just drawn its plan, without ever seeing one. They wouldn't see a real one until the war was nearly over."
+            },
+            {
+              "type": "p",
+              "text": "Britain then had its own copies built, from relays and telephone parts. They looked nothing like the German machine. They only did the same sums."
+            },
+            {
+              "type": "h",
+              "text": "The weak spot inside"
+            },
+            {
+              "type": "p",
+              "text": "Knowing how the machine works isn't the same as reading the mail. For every message you still need the starting place of each wheel. The first five wheels alone have about 22 million combinations."
+            },
+            {
+              "type": "p",
+              "text": "At first the British waited for more lazy operators. But by late 1942 there was a better way, and it came from Tutte again."
+            },
+            {
+              "type": "p",
+              "text": "Remember that the second group of wheels sometimes stands still. When it does, it adds the same thing to two letters in a row. So don't look at the letters. Look at the changes from one letter to the next. The wheels that stand still vanish from the changes. Alan Turing had shown how useful changes could be, a few months earlier."
+            },
+            {
+              "type": "p",
+              "text": "German text has its own habits too, and so the changes in it aren't evenly spread."
+            },
+            {
+              "type": "p",
+              "text": "Put these together and you get a tiny leak. Take only the first two wheels, with 41 and 31 places. That's 1,271 possible starts. Test each against the secret message. For a wrong start, the marks agree about half the time. For the right one, they agree up to 55% of the time."
+            },
+            {
+              "type": "p",
+              "text": "That's the whole signal. It's a coin that is slightly bent."
+            },
+            {
+              "type": "p",
+              "text": "It's enough, though, if the message is thousands of letters long. You just have to count, for all 1,271 positions, without a mistake. By hand that would take far too long."
+            },
+            {
+              "type": "p",
+              "text": "There was no computer to do it. So they built one. Max Newman got the job of making a machine do the counting. The first one, called Heath Robinson, was followed by a much better one, designed by a telephone engineer named Tommy Flowers. It was called Colossus. It was one of the first electronic computers in the world, and its job was to look for a bent coin."
+            },
+            {
+              "type": "h",
+              "text": "The quiet part"
+            },
+            {
+              "type": "p",
+              "text": "Afterwards nobody could talk about it."
+            },
+            {
+              "type": "p",
+              "text": "Tutte went back to Cambridge, and in 1948 he moved to Canada. There he became famous for something else, the mathematics of networks and graphs. In 1962 he joined the University of Waterloo and helped to make its name. When people asked about the war, he couldn't tell them that he had done anything special."
+            },
+            {
+              "type": "p",
+              "text": "In 2001 Canada gave him one of its highest honours. The text called his work \"one of the greatest intellectual feats of World War II\". He died the next year."
+            },
+            {
+              "type": "p",
+              "text": "It's tempting to tell this as a story about one genius. It's better than that. It took a listener who wrote down thousands of letters without a slip. It took Tiltman, who read two messages out of one mess. It took Tutte, who was willing to keep drawing rows when he didn't believe in them. And it took one tired operator who wanted to save himself four letters."
+            },
+            {
+              "type": "p",
+              "text": "The maths of the lock was fine. It still is. When systems like this break today, it's very often for the same reason: somebody used a key twice."
+            },
+            {
+              "type": "check",
+              "text": "Two different messages were locked with the same key. Why does adding the two secret texts help, if you don't know the key?",
+              "answer": "Each secret text is a message plus the key. Add them and the key appears twice, so it cancels. What's left depends only on the two messages, and ordinary language has patterns you can guess."
+            },
+            {
+              "type": "try",
+              "text": "Write a sentence of 20 letters and make a random key of 20 numbers from 0 to 25. Add them (A = 0, and after Z start again). Lock a second sentence with the same key. Give both secret texts to a friend, with one word of the first sentence and its position. Can they find a piece of the second?"
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: find a wheel you have never seen",
+              "minutes": 7,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "We'll do both halves of the story in plain Python. First we read two messages that share a key. Then we look at the key alone and find the sizes of the wheels that made it. The program is 104 lines and takes a second or two."
+                },
+                {
+                  "type": "link",
+                  "text": "Open two_messages.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/two_messages.py"
+                },
+                {
+                  "type": "p",
+                  "text": "The wheel sizes are the real ones. The patterns on the wheels are random, and I made up the German message. So it's a toy, and much kinder than the real thing."
+                },
+                {
+                  "type": "h",
+                  "text": "Letters as five bits"
+                },
+                {
+                  "type": "p",
+                  "text": "The teleprinter code gives every letter a number from 0 to 31. Here are the ones we need. I write 9 for a space, as the codebreakers did."
+                },
+                {
+                  "type": "code",
+                  "text": "U = 7    M = 28    E = 1    R = 10\n9 = 4    V = 30    I = 6"
+                },
+                {
+                  "type": "p",
+                  "text": "XOR in Python is ^. Try one: 7 is 00111 and 10 is 01010. Where they differ you get 01101, which is 13."
+                },
+                {
+                  "type": "h",
+                  "text": "The message that unrolls itself"
+                },
+                {
+                  "type": "p",
+                  "text": "Here is the start of both messages, one under the other:"
+                },
+                {
+                  "type": "code",
+                  "text": "1:  S P R U C H N U M M E R 9 V I E R\n2:  S P R U C H N R 9 V I E R 9 ..."
+                },
+                {
+                  "type": "p",
+                  "text": "From the eighth letter on, message 2 is message 1 moved four places to the left. We can't see either of them. We only see their sum, and it begins like this:"
+                },
+                {
+                  "type": "code",
+                  "text": "0 0 0 0 0 0 0 13 24 2 7 11 ..."
+                },
+                {
+                  "type": "p",
+                  "text": "Seven zeros: the messages start with the same seven letters. Then they part."
+                },
+                {
+                  "type": "p",
+                  "text": "Now guess that message 1 says SPRUCHNUMMER, and that message 2 has a shorter form. That means the eighth letter of message 1 is U. So the eighth letter of message 2 is:"
+                },
+                {
+                  "type": "code",
+                  "text": "U ^ 13  =  7 ^ 13  = 10  = R"
+                },
+                {
+                  "type": "p",
+                  "text": "But message 2 is message 1 moved by four. So this R is also the letter four places later in message 1. We have just learned a new letter. Go on:"
+                },
+                {
+                  "type": "code",
+                  "text": "M ^ 24  = 28 ^ 24  =  4  = space\nM ^ 2   = 28 ^ 2   = 30  = V\nE ^ 7   =  1 ^ 7   =  6  = I\nR ^ 11  = 10 ^ 11  =  1  = E"
+                },
+                {
+                  "type": "p",
+                  "text": "Do you see what happened on the last line? We used the R that we'd found ourselves. From now on, each letter we find gives us another one, four places on. The message pulls itself out of the noise like a zip."
+                },
+                {
+                  "type": "p",
+                  "text": "In code it's one line in a loop:"
+                },
+                {
+                  "type": "code",
+                  "text": "first.append(first[i] ^ mix[i])"
+                },
+                {
+                  "type": "p",
+                  "text": "And out comes:"
+                },
+                {
+                  "type": "code",
+                  "text": "SPRUCHNUMMER9VIER9ZWEI9SIEBEN.9AN9DIE9HEERESGRUPPE..."
+                },
+                {
+                  "type": "p",
+                  "text": "\"Message number four two seven. To the army group.\""
+                },
+                {
+                  "type": "h",
+                  "text": "A wrong guess is almost right"
+                },
+                {
+                  "type": "p",
+                  "text": "What if you guess the wrong word? I tried NUMBER in place of NUMMER:"
+                },
+                {
+                  "type": "code",
+                  "text": "SPRUCHNUMBER9?IEREZWEA9SI9BENU9ANEDIEEHEEKESGKUPP9"
+                },
+                {
+                  "type": "p",
+                  "text": "I expected rubbish. But it's nearly readable. One wrong letter only hurts every fourth letter after it, because the zip has four separate tracks. So you can see where the damage is, and fix it."
+                },
+                {
+                  "type": "p",
+                  "text": "A second change by the operator is worse. In my third test he also shortens HEERESGRUPPE, the army group, to HGR. The program reads well up to that word, and then the shift is no longer four:"
+                },
+                {
+                  "type": "code",
+                  "text": "...SIEBEN.9AN9DIE9HGR.9LR.E?WIL?JWQYIXSFPCKSJREAVR"
+                },
+                {
+                  "type": "p",
+                  "text": "Now you'd need a new guess and a new shift. The real second message had many changes like this. A computer would help with the search. Tiltman had a pencil."
+                },
+                {
+                  "type": "h",
+                  "text": "Now the key"
+                },
+                {
+                  "type": "p",
+                  "text": "Add message 1 to its secret text, and you have the key. Say we have 4,000 letters of it. The toy machine makes them like this:"
+                },
+                {
+                  "type": "code",
+                  "text": "key bit = (bit from a steady wheel)\n        ^ (bit from a wheel that sometimes stops)"
+                },
+                {
+                  "type": "p",
+                  "text": "We take one channel only, the first bit of each letter. That's a string of 4,000 zeros and ones. A steady wheel of 41 is hiding in it, and we pretend we don't know that."
+                },
+                {
+                  "type": "p",
+                  "text": "First we use the trick from the end of the story. Don't look at the bits. Look at the changes: put a 1 when a bit differs from the one before. When the second wheel stands still, it adds nothing to the change, and the steady wheel shines through."
+                },
+                {
+                  "type": "h",
+                  "text": "Stripes, with a number"
+                },
+                {
+                  "type": "p",
+                  "text": "Then we do what Tutte did. Write the marks in rows of some length, and look down the columns. If the length is wrong, each column is a mix, with about the same share of ones as anywhere else. If it's right, some columns are nearly all ones and others nearly all zeros."
+                },
+                {
+                  "type": "p",
+                  "text": "We need a number for \"how uneven\". Say half of all the marks are ones, and a column holds 100 marks. We expect 50 ones. Luck will move that a bit, usually by about 5, since the variance is 100 * 0.5 * 0.5 = 25."
+                },
+                {
+                  "type": "p",
+                  "text": "So for each column take (found - expected) squared, and divide by that variance:"
+                },
+                {
+                  "type": "code",
+                  "text": "55 ones:   25 / 25  = 1     just luck\n70 ones:  400 / 25  = 16    not luck"
+                },
+                {
+                  "type": "p",
+                  "text": "Average this over the columns. If only luck is at work, the result is close to 1, for every row length. That's what makes the number useful: you know what \"nothing here\" looks like."
+                },
+                {
+                  "type": "p",
+                  "text": "Here are some row lengths for channel 1, with seed 0:"
+                },
+                {
+                  "type": "code",
+                  "text": "rows of 23:   0.6\nrows of 25:   1.0\nrows of 40:   0.9\nrows of 41:  12.4\nrows of 42:   0.7\nrows of 43:   0.8"
+                },
+                {
+                  "type": "p",
+                  "text": "It's a spike. Being wrong by one gives you nothing at all. No hint says \"warmer\". That's why Tutte's slanted pattern was such luck, and why noticing it was such skill."
+                },
+                {
+                  "type": "p",
+                  "text": "All five channels worked, in all three seeds I ran:"
+                },
+                {
+                  "type": "code",
+                  "text": "channel   seed 0        seed 1        seed 2\n1         41  (12.4)    41  (2.8)     41  (5.4)\n2         31  (16.9)    31  (7.1)     31  (10.5)\n3         29  (16.1)    29  (11.4)    29  (22.2)\n4         26  (10.3)    26  (16.1)    26  (7.0)\n5         23  (10.7)    23  (15.0)    23  (18.1)"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at the 2.8. That machine nearly got away. Its two wheels happened to have patterns that hid each other better."
+                },
+                {
+                  "type": "p",
+                  "text": "There's a trap, too. Rows of 62 also score well for the wheel of 31, because two turns fit in one row. The score is about half as high, since each column has only half as many marks. So take the highest spike, and not just any spike."
+                },
+                {
+                  "type": "h",
+                  "text": "How long must the message be?"
+                },
+                {
+                  "type": "p",
+                  "text": "This is the question the operator should have asked. I built 40 different machines for each length, and counted how many of the five wheels came out right:"
+                },
+                {
+                  "type": "code",
+                  "text": "key letters    right wheels out of 5 (seed 0)\n  75             0.62\n 150             1.90\n 300             3.12\n 600             4.10\n1200             4.50\n4000             4.90"
+                },
+                {
+                  "type": "p",
+                  "text": "At 75 letters you get almost nothing. At 4,000, almost everything. A short repeated message would probably have kept its secret. This one was nearly 4,000 letters long."
+                },
+                {
+                  "type": "p",
+                  "text": "And notice that 4,000 letters still isn't always enough. With an average of 4.90, one channel in fifty got away."
+                },
+                {
+                  "type": "h",
+                  "text": "Guess first, then try"
+                },
+                {
+                  "type": "p",
+                  "text": "1. Skip the changes, and count stripes in the plain bits. The spike at 41 disappears in this count. Can you say why?"
+                },
+                {
+                  "type": "p",
+                  "text": "2. Let the second group of wheels move with every letter. The machine gets simpler. Is it easier or harder to break this way?"
+                },
+                {
+                  "type": "p",
+                  "text": "3. Try rows of 574 and 575 for channel 1. In my runs 574 scored a little higher, and never by much. Why is it so much weaker than 41, when it is a multiple of it?"
+                },
+                {
+                  "type": "p",
+                  "text": "4. Encrypt two different English sentences with one key. Slide the word \" the \" along the sum, and print what it makes of the other sentence. How many places look like English?"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "items": [
         {
