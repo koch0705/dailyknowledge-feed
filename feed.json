@@ -2,6 +2,3023 @@
   "version": 1,
   "days": [
     {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "id": "2026-12-31-strokes",
+          "kind": "ML paper",
+          "tint": "",
+          "title": "The simplest method in the room beat the deep ones",
+          "summary": "It only sorts things into piles, with no labels and almost nothing to tune. In a fair race on photos in 2011, it came first.",
+          "source": "Coates, Lee and Ng, 2011",
+          "url": "https://web.eecs.umich.edu/~honglak/aistats11-AnalysisSingleLayerUnsupervisedFeatureLearning.pdf",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 88 106 L 88 34",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 88 106 L 146 62",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 88 106 L 144 136",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 88 106 L 116 176",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 88 106 L 54 172",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 88 106 L 22 126",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 88 106 L 32 64",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 88,
+              "y": 34,
+              "r": 15,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 146,
+              "y": 62,
+              "r": 15,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 144,
+              "y": 136,
+              "r": 15,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 116,
+              "y": 176,
+              "r": 15,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 54,
+              "y": 172,
+              "r": 15,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 22,
+              "y": 126,
+              "r": 15,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 32,
+              "y": 64,
+              "r": 15,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 68,
+              "y": 86,
+              "w": 40,
+              "h": 40,
+              "r": 8,
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 234 106 L 234 34",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 234 106 L 288 60",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 234 106 L 294 128",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 234 106 L 264 174",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 234 106 L 206 176",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 234 106 L 184 140",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 234 106 L 180 66",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 234,
+              "y": 34,
+              "r": 15,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 288,
+              "y": 60,
+              "r": 15,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 294,
+              "y": 128,
+              "r": 15,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 264,
+              "y": 174,
+              "r": 15,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 206,
+              "y": 176,
+              "r": 15,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 184,
+              "y": 140,
+              "r": 15,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 180,
+              "y": 66,
+              "r": 15,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 214,
+              "y": 86,
+              "w": 40,
+              "h": 40,
+              "r": 8,
+              "c": "red"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "In 2011, if you wanted a computer to recognise what was in a photo, you had a long menu of clever networks to choose from. Many had several layers. Most needed careful tuning, with settings for the learning rate, the sparsity, the weight penalty and more."
+            },
+            {
+              "type": "p",
+              "text": "Adam Coates, Honglak Lee and Andrew Ng tried a fair race. They kept everything else the same and swapped only the part that learns what to look for. Three of the runners were serious models. The fourth was k-means, a method you can explain to a child in two sentences."
+            },
+            {
+              "type": "p",
+              "text": "K-means won."
+            },
+            {
+              "type": "h",
+              "text": "Two sentences"
+            },
+            {
+              "type": "p",
+              "text": "You have a heap of points and want k groups. Put down k markers, then repeat: every point joins its nearest marker, and every marker moves to the middle of the points that joined it."
+            },
+            {
+              "type": "p",
+              "text": "That's the whole algorithm. There are no labels, so nobody tells it what the groups mean. There is no learning rate. The main thing you choose is k."
+            },
+            {
+              "type": "h",
+              "text": "Piles of patches"
+            },
+            {
+              "type": "p",
+              "text": "How does sorting things into piles help you see? The trick is what goes in the piles."
+            },
+            {
+              "type": "p",
+              "text": "They didn't cluster whole photos. They cut out tiny squares, 6 pixels by 6, from random places, and clustered those. With three colours per pixel that is 108 numbers, so each square is a point in space like any other, just with more directions."
+            },
+            {
+              "type": "p",
+              "text": "When you group little squares of photos and look at the middle of each pile, you mostly find edges: light on one side, dark on the other, at every angle. Nobody asked for edges. They are simply what small pieces of the world look like, over and over."
+            },
+            {
+              "type": "p",
+              "text": "So now you have a dictionary of common pieces. Take a new photo, slide a small window across it, and at every stop ask which dictionary entries this piece resembles. Add up the answers for each quarter of the picture. Hand those totals to a plain linear classifier, a close cousin of logistic regression."
+            },
+            {
+              "type": "h",
+              "text": "The score"
+            },
+            {
+              "type": "p",
+              "text": "The test was CIFAR-10: small colour photos in ten classes, such as frogs, trucks and ships. The same kind of classifier on raw pixels got 37.3%."
+            },
+            {
+              "type": "p",
+              "text": "With 1,600 features each, a sparse autoencoder (a network that learns to copy its input using only a few of its units at a time) got 73.4%. K-means got 77.9%. With 4,000 centres it reached 79.6%, a little above the best earlier result in their table, 78.9%, from a two-layer deep network."
+            },
+            {
+              "type": "p",
+              "text": "One detail did a lot of work. If each patch votes only for its nearest centre, the score is 68.6%. If it gives part marks to every centre that is closer than average, you get the 77.9%. They called this the triangle."
+            },
+            {
+              "type": "p",
+              "text": "The authors' message wasn't \"k-means is magic\". It was that people had been arguing about the learning method while dull choices mattered as much: how many features, and how closely you slide the window. Moving the window 2 pixels at a time instead of 1 cost at least 3 points."
+            },
+            {
+              "type": "h",
+              "text": "Two warnings"
+            },
+            {
+              "type": "p",
+              "text": "Is 79.6 really better than 78.9? CIFAR-10 has 10,000 test photos, so that gap is about 70 photos. By luck alone, two scores of this size wobble against each other by about 57 photos. So treat it as a tie. The gap to raw pixels, over 4,000 photos, is no tie."
+            },
+            {
+              "type": "p",
+              "text": "And this record is long gone. Deep networks trained on far more data now do much better. But the lesson has aged well: before you build something clever, find out how far something simple gets."
+            },
+            {
+              "type": "link",
+              "text": "Read the 2011 paper",
+              "url": "https://web.eecs.umich.edu/~honglak/aistats11-AnalysisSingleLayerUnsupervisedFeatureLearning.pdf"
+            },
+            {
+              "type": "check",
+              "text": "Nobody told k-means which photos were frogs or trucks. So how did it help tell them apart?",
+              "answer": "It learned the common small pieces that photos are made of. Describing a photo by its pieces is much more useful than listing raw pixels, and a simple classifier with labels could do the rest."
+            },
+            {
+              "type": "try",
+              "text": "Take a photo and list its pixels as rows of red, green and blue. Run k-means with k = 8 on those rows (scikit-learn has it), then replace each pixel with its centre and look at the picture. Guess first: which small but important colour will vanish? Then try k = 16."
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: why the piles never get worse",
+              "minutes": 11,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "K-means looks too simple to need maths. But a fair question is hiding in it. Two rules take turns moving things around. Why don't they undo each other's work and go round in circles for ever? By the end of this section you will be able to prove that they can't, and you'll have done one full run by hand."
+                },
+                {
+                  "type": "h",
+                  "text": "The picture first"
+                },
+                {
+                  "type": "p",
+                  "text": "Imagine a city with six houses and two water tankers. Every house sends someone to the nearest tanker. Now the driver of each tanker looks at who came and parks in the middle of them. Some people find that the other tanker is now closer, so they switch. The drivers move again."
+                },
+                {
+                  "type": "p",
+                  "text": "Every house that switches does so because its walk gets shorter. Every driver who moves does so because the total for that group gets smaller. Nobody ever makes a change that makes the total worse. A total that only goes down can't go in circles."
+                },
+                {
+                  "type": "p",
+                  "text": "That is the proof, in words. Now let's make each step exact."
+                },
+                {
+                  "type": "h",
+                  "text": "Six points by hand"
+                },
+                {
+                  "type": "code",
+                  "text": "point   x   y\n  1     1   1\n  2     2   1\n  3     1   3\n  4     6   5\n  5     7   5\n  6     6   7"
+                },
+                {
+                  "type": "p",
+                  "text": "You can see two groups. To make it harder, start with both markers in the same one: c1 = (1, 1) and c2 = (2, 1)."
+                },
+                {
+                  "type": "p",
+                  "text": "We measure everything with squared distance: difference in x squared, plus difference in y squared. For point 3 and c1 that is 0 + 4 = 4. For point 3 and c2 it is 1 + 4 = 5. So point 3 joins c1. Do that for all six:"
+                },
+                {
+                  "type": "code",
+                  "text": "point   to c1   to c2   joins\n  1       0       1      c1\n  2       1       0      c2\n  3       4       5      c1\n  4      41      32      c2\n  5      52      41      c2\n  6      61      52      c2"
+                },
+                {
+                  "type": "p",
+                  "text": "The total cost is the distance each point has to its own marker: 0 + 0 + 4 + 32 + 41 + 52 = 129."
+                },
+                {
+                  "type": "p",
+                  "text": "Now the markers move to the averages. c1 owns points 1 and 3, so it goes to (1, 2). c2 owns points 2, 4, 5 and 6, so it goes to (21/4, 18/4) = (5.25, 4.5). The cost, with nobody changing sides, drops to 35.75."
+                },
+                {
+                  "type": "p",
+                  "text": "Round two. Point 2 is now at distance 2 from c1 and 22.81 from c2, so it switches. The cost falls to 14.94. The markers move to (1.33, 1.67) and (6.33, 5.67), and the cost falls to 6.67. In round three nobody wants to switch, so it is finished."
+                },
+                {
+                  "type": "code",
+                  "text": "129  ->  35.75  ->  14.94  ->  6.67  ->  stop\n   move       join        move"
+                },
+                {
+                  "type": "p",
+                  "text": "Every arrow goes down. Let's see why it must."
+                },
+                {
+                  "type": "h",
+                  "text": "Why the average is the best spot"
+                },
+                {
+                  "type": "p",
+                  "text": "The joining step is easy. Each point picks the smaller of two numbers, so it can't make things worse."
+                },
+                {
+                  "type": "p",
+                  "text": "The moving step needs one line of calculus. Take a single group and a single coordinate. The cost of putting the marker at c is the sum of (x_i - c) squared. You know this move: take the slope and set it to zero."
+                },
+                {
+                  "type": "code",
+                  "text": "slope = -2 * sum of (x_i - c) = 0\nso      sum of x_i = n * c\nso      c = average of the x_i"
+                },
+                {
+                  "type": "p",
+                  "text": "This is the same sum that gives you the mean of a Gaussian by maximum likelihood. That isn't a coincidence, and we'll come back to it."
+                },
+                {
+                  "type": "p",
+                  "text": "There is a more useful version, which tells you exactly how much you gain. For any spot c:"
+                },
+                {
+                  "type": "code",
+                  "text": "cost at c = cost at the average + n * (squared distance from c to the average)"
+                },
+                {
+                  "type": "p",
+                  "text": "In words: standing in the wrong place costs you a fixed fee for every member, and the fee is how far off you are, squared. Check it on c2's group. Before moving, its four points cost 0 + 32 + 41 + 52 = 125. The average is (5.25, 4.5), which is 3.25 and 3.5 away from (2, 1). The fee is 4 * (10.5625 + 12.25) = 91.25. The cost at the average is 33.75. And 33.75 + 91.25 = 125. It works."
+                },
+                {
+                  "type": "p",
+                  "text": "Since the fee can never be negative, moving to the average can never hurt."
+                },
+                {
+                  "type": "h",
+                  "text": "Why it must stop"
+                },
+                {
+                  "type": "p",
+                  "text": "Six points and two groups give 2 to the power 6, or 64, ways to split them. For each split, the best marker positions are fixed. The cost goes down every time the split changes, so no split can come back. With 64 splits and no repeats, it has to stop. With real data the number of splits is astronomical, but it usually stops after a few dozen rounds."
+                },
+                {
+                  "type": "h",
+                  "text": "The same thing with matrices"
+                },
+                {
+                  "type": "p",
+                  "text": "Now the shapes. This is worth going through slowly, because it turns the loops into three lines of NumPy."
+                },
+                {
+                  "type": "p",
+                  "text": "Put the points in X (6 x 2), one point per row. Put the markers in C (2 x 2), one marker per row. Let D (6 x 2) hold every squared distance, so D[i, k] is from point i to marker k. That is the table above, without the last column."
+                },
+                {
+                  "type": "p",
+                  "text": "The last column, \"joins\", becomes A (6 x 2). Each row has a single 1, in the column of the marker it joined:"
+                },
+                {
+                  "type": "code",
+                  "text": "A = [1 0]     point 1 joined c1\n    [0 1]     point 2 joined c2\n    [1 0]     point 3 joined c1\n    [0 1]\n    [0 1]\n    [0 1]"
+                },
+                {
+                  "type": "p",
+                  "text": "The cost is usually written as a double sum:"
+                },
+                {
+                  "type": "code",
+                  "text": "J = sum over i, sum over k, of A[i, k] * D[i, k]"
+                },
+                {
+                  "type": "p",
+                  "text": "Double sums look worse than they are. Take only points 3 and 4 and write all of it out. There are two points and two markers, so four terms:"
+                },
+                {
+                  "type": "code",
+                  "text": "J = A[3,1]*D[3,1] + A[3,2]*D[3,2]\n  + A[4,1]*D[4,1] + A[4,2]*D[4,2]\n\n  = 1*4  + 0*5\n  + 0*41 + 1*32   =  36"
+                },
+                {
+                  "type": "p",
+                  "text": "The zeros in A switch terms off. All that is left is each point's distance to its own marker. In NumPy it is (A * D).sum(), with an ordinary star, because we multiply matching cells and don't mix rows with columns."
+                },
+                {
+                  "type": "h",
+                  "text": "The moving step in one line"
+                },
+                {
+                  "type": "p",
+                  "text": "We need the sum of the points in each group, and the size of each group. Look at A.T @ X. The shapes are (2 x 6) times (6 x 2), which gives (2 x 2). Its first row uses the first column of A, which is 1 for points 1 and 3 and 0 elsewhere. So it adds up points 1 and 3:"
+                },
+                {
+                  "type": "code",
+                  "text": "A.T @ X = [ 2   4]      A.T @ A = [2  0]\n          [21  18]                [0  4]"
+                },
+                {
+                  "type": "p",
+                  "text": "And A.T @ A (2 x 2) counts members. The zeros off the diagonal say that no point is in both groups. Divide the first by the second:"
+                },
+                {
+                  "type": "code",
+                  "text": "new C = inverse(A.T @ A) @ (A.T @ X) = [1     2  ]\n                                       [5.25  4.5]"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at that formula again. It is the normal equation from linear regression. The inputs are the group memberships and the targets are the points themselves. K-means keeps solving a least squares problem: \"predict each point using only the name of its group\". The best prediction for a group is its average."
+                },
+                {
+                  "type": "h",
+                  "text": "All the distances without a loop"
+                },
+                {
+                  "type": "p",
+                  "text": "One more trick, because you will need it with 20,000 patches. Expand the square:"
+                },
+                {
+                  "type": "code",
+                  "text": "|x - c|^2 = |x|^2 + |c|^2 - 2 * (x dot c)"
+                },
+                {
+                  "type": "p",
+                  "text": "For point 4 and the first c2: |x|^2 = 36 + 25 = 61, |c|^2 = 4 + 1 = 5, and the dot product is 6*2 + 5*1 = 17. So 61 + 5 - 34 = 32, just as in the table."
+                },
+                {
+                  "type": "p",
+                  "text": "All the dot products at once are X @ C.T, which is (6 x 2) times (2 x 2), giving (6 x 2). That is the shape of D. This one line makes k-means fast."
+                },
+                {
+                  "type": "h",
+                  "text": "The whole method"
+                },
+                {
+                  "type": "p",
+                  "text": "Put the pieces together and one full round looks like this:"
+                },
+                {
+                  "type": "code",
+                  "text": "D = (X**2).sum(1)[:, None] + (C**2).sum(1) - 2 * X @ C.T    # (6 x 2)\nA = np.eye(2)[D.argmin(1)]                                  # (6 x 2)\nC = np.linalg.inv(A.T @ A) @ (A.T @ X)                      # (2 x 2)"
+                },
+                {
+                  "type": "p",
+                  "text": "The [:, None] turns a list of 6 numbers into a (6 x 1) column, so that NumPy adds it to every column of the table. The second line looks up rows of the identity matrix, which is a neat way to make the 1s and 0s. The third line breaks if a marker owns no points, because A.T @ A then has a 0 on its diagonal and has no inverse. Real code checks for that and leaves the lonely marker where it is, or moves it to a random point."
+                },
+                {
+                  "type": "p",
+                  "text": "Run those three lines three times on our six points and you'll get the numbers above."
+                },
+                {
+                  "type": "h",
+                  "text": "Where it goes wrong"
+                },
+                {
+                  "type": "p",
+                  "text": "\"Never gets worse\" isn't the same as \"finds the best\". Take four points at the corners of a wide rectangle: (0, 0), (0, 2), (6, 0) and (6, 2). Put the markers at (3, 0) and (3, 2)."
+                },
+                {
+                  "type": "p",
+                  "text": "The bottom two points join the bottom marker. The average of (0, 0) and (6, 0) is (3, 0), so the marker is already there. Nothing moves. It stops at once, with a cost of 36."
+                },
+                {
+                  "type": "p",
+                  "text": "The sensible answer is a left pair and a right pair, with markers at (0, 1) and (6, 1). That costs 4, which is nine times better. K-means can't see it, because every single step from where it stands goes uphill. So people run it many times from random starts and keep the cheapest result. Never trust one run."
+                },
+                {
+                  "type": "h",
+                  "text": "You've nearly met this before"
+                },
+                {
+                  "type": "p",
+                  "text": "In GDA you had labels, and you gave each class a Gaussian with its own mean. K-means is what's left when somebody deletes the labels. You guess them, fit the means, use the means to guess better labels, and go again."
+                },
+                {
+                  "type": "p",
+                  "text": "Seen that way, \"joins the nearest\" is a rather stubborn guess. A point halfway between two markers is forced to choose. You could let it be 60% in one group and 40% in the other, using the Gaussian probabilities. That change turns k-means into a famous method called EM. Everything here carries over: two steps, taking turns, and a quantity that never gets worse."
+                },
+                {
+                  "type": "h",
+                  "text": "The triangle, by hand"
+                },
+                {
+                  "type": "p",
+                  "text": "Once training is finished, how do you describe a new point? The stubborn way is a 1 for the nearest marker and 0 for the rest. The paper's better way: measure the plain distance to every marker, take the average, and give each marker the amount by which it beats that average, or 0 if it doesn't."
+                },
+                {
+                  "type": "code",
+                  "text": "point (3, 3), four markers\ndistances:  2.828   1.000   3.606   4.472     average 2.977\nfeatures:   0.148   1.977   0       0"
+                },
+                {
+                  "type": "p",
+                  "text": "You keep the winner, and you also keep \"and it was slightly like the first one\". About half of the values become zero."
+                },
+                {
+                  "type": "h",
+                  "text": "Whitening, and a gentle eigenvector"
+                },
+                {
+                  "type": "p",
+                  "text": "The authors also found that k-means needed one bit of cleaning first. Neighbouring pixels are nearly always similar. So most patches differ mainly in overall brightness, and distances get swamped by it."
+                },
+                {
+                  "type": "p",
+                  "text": "Take only two neighbouring pixels, each with variance 1 and a correlation of 0.8. Plot them and you get a long thin cloud along the diagonal. The eigenvectors of the covariance matrix (2 x 2) are simply the directions of that cloud: the long way, (1, 1), and the short way, (1, -1). The eigenvalues are the spread along each: 1.8 and 0.2."
+                },
+                {
+                  "type": "p",
+                  "text": "Whitening squeezes the long direction and stretches the short one until the cloud is round. You divide by the square root of each spread, then turn back to the original axes. For our two pixels it comes out as:"
+                },
+                {
+                  "type": "code",
+                  "text": "W (2 x 2) = [ 1.49  -0.75]\n            [-0.75   1.49]"
+                },
+                {
+                  "type": "p",
+                  "text": "Read the first row: new pixel 1 is 1.49 times (old pixel 1 minus half of its neighbour). It is an edge detector. If both pixels are 1, the output is 0.75. If they are 1 and -1, it is 2.24. Sameness is turned down, and difference is turned up."
+                },
+                {
+                  "type": "p",
+                  "text": "That is why clustering works better afterwards. The boring thing that all patches share no longer decides who is close to whom."
+                }
+              ]
+            },
+            {
+              "title": "Build it yourself: the winner that lost at home",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "I wanted to see this work on a laptop, so I built a pocket version. It didn't agree with the paper, which was the best part."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: stroke_finder.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/stroke_finder.py"
+                },
+                {
+                  "type": "h",
+                  "text": "A nasty little test"
+                },
+                {
+                  "type": "p",
+                  "text": "The program draws digits from a tiny font, 5 dots wide and 7 high. It drops each one at a random spot on a 12 by 12 picture and adds noise. There are 500 labelled pictures to learn from and 2,000 to be tested on. It needs only NumPy and takes about 15 seconds."
+                },
+                {
+                  "type": "p",
+                  "text": "The random spot is what makes it nasty. A linear classifier on raw pixels gives every pixel a fixed weight, so it learns things like \"ink at row 3, column 5 suggests a 7\". When the 7 can be anywhere, that is worthless. In four runs it scored between 19.4% and 20.4%. Guessing gets 10%."
+                },
+                {
+                  "type": "h",
+                  "text": "The recipe"
+                },
+                {
+                  "type": "p",
+                  "text": "Step one: cut 20,000 patches of 4 by 4 from pictures with no labels. Subtract each patch's own average, so that overall brightness doesn't matter. The patches form A (20,000 x 16)."
+                },
+                {
+                  "type": "p",
+                  "text": "Step two: k-means. The centres are C (k x 16). Two lines do the real work:"
+                },
+                {
+                  "type": "code",
+                  "text": "near = distances(A, C).argmin(1)\nC[j] = A[near == j].mean(0)      # for each j"
+                },
+                {
+                  "type": "p",
+                  "text": "Step three: describe a picture. It has 81 patches. Each one is compared with every centre, and the results are added up for each quarter of the picture. That gives 4 * k numbers per picture, wherever the digit is."
+                },
+                {
+                  "type": "p",
+                  "text": "Step four: fit a linear classifier on those numbers with a squared penalty, the same penalty you get from a Gaussian prior in MAP estimation."
+                },
+                {
+                  "type": "h",
+                  "text": "What it found"
+                },
+                {
+                  "type": "p",
+                  "text": "Here are four of the first centres in the first run. Darker marks mean more ink:"
+                },
+                {
+                  "type": "code",
+                  "text": "  ....       ####       ..oooo\n  ##       ##  ..     ..oo..\n  ..####       ..       oo  ..\n           ######oo   ..####..   ####.."
+                },
+                {
+                  "type": "p",
+                  "text": "You can make out a corner, a curve, the end of a stroke and a diagonal. Nobody told it that digits are made of strokes."
+                },
+                {
+                  "type": "p",
+                  "text": "The cost went 1.930, 1.557, 1.459 in the first three rounds and reached 1.334 by round 25. It never went up, as promised in the maths section. Most of the gain comes in the first few rounds."
+                },
+                {
+                  "type": "h",
+                  "text": "The scores"
+                },
+                {
+                  "type": "p",
+                  "text": "With 40 centres, k-means with \"only the winner gets a 1\" scored between 84.8% and 88.8% over four runs. With 160 centres it got between 99.0% and 99.8%. From 20% to 99%, with the same labels and the same kind of classifier. Only the description changed."
+                },
+                {
+                  "type": "p",
+                  "text": "Then I tried the triangle, the part marks that lifted the paper's score by 9 points. I expected the same here."
+                },
+                {
+                  "type": "code",
+                  "text": "                      k = 40            k = 160\nwinner only        84.8 to 88.8%     99.0 to 99.8%\ntriangle           66.5 to 68.1%     84.5 to 87.8%"
+                },
+                {
+                  "type": "p",
+                  "text": "It was worse by a mile, in every run. I tried other penalties and a different training method, and it still lost."
+                },
+                {
+                  "type": "h",
+                  "text": "Why might that be?"
+                },
+                {
+                  "type": "p",
+                  "text": "This is my best guess, not a proven fact. My digits come from one font, so the world has a small, fixed set of true pieces. A patch either is the left end of a 7's top bar, or it isn't. \"Which one?\" is the perfect question, and part marks only blur the answer. On top of that, most of the 81 patches are empty background, and with the triangle each of those adds a bit of noise to about half of the features."
+                },
+                {
+                  "type": "p",
+                  "text": "In photos, no piece appears twice exactly. A piece is always somewhat like several entries, so throwing away the runners-up hurts."
+                },
+                {
+                  "type": "p",
+                  "text": "The lesson is one you'll use again. A trick that wins in a paper wins on that data. Run it on yours before you believe it."
+                },
+                {
+                  "type": "h",
+                  "text": "Does the clustering matter at all?"
+                },
+                {
+                  "type": "p",
+                  "text": "A good experiment needs a lazy rival. I had two. The first skips k-means and simply copies k patches at random to use as centres. The second uses pure noise that has never seen a digit."
+                },
+                {
+                  "type": "code",
+                  "text": "winner only        k = 10          k = 40          k = 160\nk-means          40.8 to 44.6%   84.8 to 88.8%   99.0 to 99.8%\ncopied patches   40.9 to 50.4%   64.5 to 77.9%   84.4 to 89.0%\nrandom noise     26.6 to 37.5%   47.9 to 56.0%   55.9 to 61.0%"
+                },
+                {
+                  "type": "p",
+                  "text": "At 40 and 160, learning clearly pays. At 10, the lazy copies win three times out of four. My guess is that with so few centres, too many get spent on empty background, because that's where most of the patches are. K-means cares about what is common, not about what is useful."
+                },
+                {
+                  "type": "p",
+                  "text": "And noise getting 60% should make you suspicious of any score that comes without a rival next to it."
+                },
+                {
+                  "type": "h",
+                  "text": "Now change it"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess before you run each one."
+                },
+                {
+                  "type": "p",
+                  "text": "Throw away patches with almost no ink before clustering. Does k = 10 recover?"
+                },
+                {
+                  "type": "p",
+                  "text": "Change P from 4 to 2, then to 6. A 2 by 2 patch is too small to hold a stroke. A 6 by 6 patch needs more centres. Which hurts more?"
+                },
+                {
+                  "type": "p",
+                  "text": "Cut the labelled pictures from 500 to 100. The clusters don't need labels, so how much is lost?"
+                },
+                {
+                  "type": "p",
+                  "text": "Then take it to MNIST: use 6 by 6 patches, 400 centres, and both kinds of features. Handwriting isn't a font. My bet is that the triangle gets its revenge."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-arrowoftime",
+          "kind": "ML paper",
+          "tint": "blue",
+          "title": "The AI knew the film ran backwards. It had cheated.",
+          "summary": "It seemed to understand that broken glass doesn't fix itself. It may have been reading the dirt that video files leave behind.",
+          "source": "Bader et al., arXiv, December 2026",
+          "url": "https://arxiv.org/abs/2612.17284",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 10,
+              "y": 14,
+              "w": 298,
+              "h": 130,
+              "r": 10,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 22,
+              "y": 22,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 22,
+              "y": 124,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 54,
+              "y": 22,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 54,
+              "y": 124,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 86,
+              "y": 22,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 86,
+              "y": 124,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 118,
+              "y": 22,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 118,
+              "y": 124,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 150,
+              "y": 22,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 150,
+              "y": 124,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 182,
+              "y": 22,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 182,
+              "y": 124,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 214,
+              "y": 22,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 214,
+              "y": 124,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 246,
+              "y": 22,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 246,
+              "y": 124,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 278,
+              "y": 22,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 278,
+              "y": 124,
+              "w": 16,
+              "h": 12,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 22,
+              "y": 42,
+              "w": 86,
+              "h": 74,
+              "r": 4,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 116,
+              "y": 42,
+              "w": 86,
+              "h": 74,
+              "r": 4,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 210,
+              "y": 42,
+              "w": 86,
+              "h": 74,
+              "r": 4,
+              "c": "white"
+            },
+            {
+              "t": "fill",
+              "d": "M 45 58 L 85 58 L 77 106 L 53 106 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 139 62 L 179 58 L 171 84 L 147 88 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 146 94 L 158 92 L 150 108 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 166 92 L 178 96 L 168 108 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 226 100 L 242 90 L 246 108 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 250 108 L 256 86 L 268 106 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 268 92 L 282 98 L 272 109 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 234 78 L 246 72 L 244 84 Z",
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 268 176 L 60 176",
+              "c": "red",
+              "w": 10,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 80 158 L 56 176 L 80 194",
+              "c": "red",
+              "w": 10,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Play a video of a glass falling off a table. Now play it backwards, with the pieces jumping up and joining together. You need no physics to know which is real."
+            },
+            {
+              "type": "p",
+              "text": "So here's a neat exam for an AI that watches videos. Show it a clip, either forwards or backwards, and ask which way time is running. If it can tell, it must understand something about how the world works."
+            },
+            {
+              "type": "p",
+              "text": "Some models do well at this. A paper from this month suggests that part of the reason has nothing to do with glass or milk. The models may be reading the damage left behind by the video file."
+            },
+            {
+              "type": "h",
+              "text": "A video file is lopsided"
+            },
+            {
+              "type": "p",
+              "text": "A raw video is enormous, so nobody stores one. A codec such as H.264 keeps a full picture only now and then. For the frames in between, it writes notes: \"same as before, but this bit moved left\"."
+            },
+            {
+              "type": "p",
+              "text": "The first frame of a clip has nothing before it, so it has to be a full picture, stored with care. Later frames are built from earlier ones, and small errors creep in. The result is that quality tends to be a little higher near the start."
+            },
+            {
+              "type": "p",
+              "text": "You can't see it. A computer can. The authors, from Jagiellonian University in Poland and the University of Copenhagen, compressed 100 clips with four different codec settings. In 99.2% of cases, more of the full pictures sat in the first half."
+            },
+            {
+              "type": "p",
+              "text": "Now reverse the clip. The good frames are at the end. For a machine looking for any clue at all, that's much easier than physics."
+            },
+            {
+              "type": "h",
+              "text": "The trap"
+            },
+            {
+              "type": "p",
+              "text": "To prove it, they made videos in which time has no direction. Objects cut out of photos drift about at random over a background. Forwards or backwards, it makes equal sense. They tested ten people, who scored 50.6%. That is guessing, just as planned."
+            },
+            {
+              "type": "p",
+              "text": "Then they trained a simple classifier on ordinary videos and showed it these. It saw only raw pixels, with no clever model at all. On clips compressed in the normal direction, it was right 98% of the time."
+            },
+            {
+              "type": "p",
+              "text": "Here comes the killer blow. They took the same clips, compressed them from the last frame to the first, and turned them back to normal. Only the direction of the damage has changed. The classifier's score fell to 2%."
+            },
+            {
+              "type": "p",
+              "text": "A score of 2% isn't ignorance. Ignorance is 50%. It means the machine is sure, and wrong, nearly every time. It was reading the file, not the film."
+            },
+            {
+              "type": "h",
+              "text": "What about the clever models?"
+            },
+            {
+              "type": "p",
+              "text": "They did a similar test on V-JEPA 2, a large network from Meta that learned by watching video and predicting the missing parts. With a small extra network on top to answer the question, it got 92% on one set of real videos. When those were compressed backwards, it got 18%."
+            },
+            {
+              "type": "p",
+              "text": "So what is left when you take the clue away? The team filmed 100 real events, such as things falling and changing shape, using an iPhone's burst mode. That saves separate photos, so no codec ever compares one frame with the next."
+            },
+            {
+              "type": "p",
+              "text": "All ten people got 100%. V-JEPA 2 got 58%. Qwen3-VL, a model that can talk about pictures and video, got 57%."
+            },
+            {
+              "type": "h",
+              "text": "What it doesn't say"
+            },
+            {
+              "type": "p",
+              "text": "It doesn't show that these models understand nothing. 58% is still above a coin flip, although with 100 clips you shouldn't build much on that. The new test is small and was filmed with one kind of device."
+            },
+            {
+              "type": "p",
+              "text": "But the trap is everywhere. A classifier has no idea which clue you had in mind. It takes the one that works. If you have ever had a model that did suspiciously well, ask what else differs between your classes: the camera, the file size, the order in which the rows were saved."
+            },
+            {
+              "type": "link",
+              "text": "Read the paper",
+              "url": "https://arxiv.org/abs/2612.17284"
+            },
+            {
+              "type": "check",
+              "text": "Why is a score of 2% stronger evidence of cheating than a score of 50% would be?",
+              "answer": "At 50% the clue would simply be missing. At 2% the machine is following a clue that now points the wrong way. Only the direction of compression was changed, so that must be the clue."
+            },
+            {
+              "type": "try",
+              "text": "Check your own data for a leak. Take any image dataset with two classes and train logistic regression on just three numbers per picture: file size, width and height. If it beats guessing, your classes differ in something that has nothing to do with what is in the picture."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: catch a cheat with 16 numbers",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Let's build the whole trap: a film with no direction, a small video codec, and a detector that \"knows\" which way time runs. All of it is about 90 lines of NumPy, and it runs in about ten seconds."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: arrow_of_time.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/arrow_of_time.py"
+                },
+                {
+                  "type": "h",
+                  "text": "A film with no direction"
+                },
+                {
+                  "type": "p",
+                  "text": "Each film has 16 frames of 24 by 24 pixels. Three soft dots glide in straight lines over a speckled wall and bounce off the edges. A bouncing dot played backwards is still a bouncing dot. No friction, no breaking glass. There is no honest way to answer the question."
+                },
+                {
+                  "type": "h",
+                  "text": "A codec in two rules"
+                },
+                {
+                  "type": "p",
+                  "text": "Rule one: store the first frame carefully. Rule two: for every later frame, store only the change from the last decoded frame, and store it roughly."
+                },
+                {
+                  "type": "p",
+                  "text": "\"Roughly\" means rounding. Follow one pixel through four frames, where the first frame is rounded to steps of 0.1 and changes are rounded to steps of 0.5:"
+                },
+                {
+                  "type": "code",
+                  "text": "frame   true value   change to store   rounded   decoded\n  1        0.62            -              -        0.6\n  2        0.70           0.10            0        0.6\n  3        0.81           0.21            0        0.6\n  4        0.90           0.30           0.5       1.1"
+                },
+                {
+                  "type": "p",
+                  "text": "The first frame is nearly right. Then the picture gets stuck, then it jumps too far. Later frames carry a kind of grit. Note that the codec compares with the decoded frame, not with the true one. If it didn't, the errors would pile up without end."
+                },
+                {
+                  "type": "p",
+                  "text": "Real codecs, like mine, don't round pixels directly. They take blocks of 8 by 8, turn each into a sum of waves, and round the amount of each wave. The turning is just two matrix products, M @ B @ M.T, where the block B is (8 x 8) and M is (8 x 8). The last stage is M.T @ W @ M, which turns it back."
+                },
+                {
+                  "type": "h",
+                  "text": "The world's laziest detective"
+                },
+                {
+                  "type": "p",
+                  "text": "Our detector isn't allowed to see the film. For each frame it gets a single number: how rough is the picture? You compare each pixel with its four neighbours and average the difference. That is 16 numbers per film, F (n x 16)."
+                },
+                {
+                  "type": "p",
+                  "text": "Then I subtract the film's own average from its 16 numbers. So the detector can't know how rough the film is. It only knows whether some frames are rougher than others."
+                },
+                {
+                  "type": "p",
+                  "text": "On top sits plain logistic regression, with weights w (16) and one bias. Each film is shown twice, once forwards with label 1 and once backwards with label 0."
+                },
+                {
+                  "type": "h",
+                  "text": "The result"
+                },
+                {
+                  "type": "p",
+                  "text": "I ran it with five random seeds. Trained and tested on clean films, it scored between 48.0% and 52.6%. That's guessing, as it should be."
+                },
+                {
+                  "type": "p",
+                  "text": "Then I put the films through the codec. Nothing else changed."
+                },
+                {
+                  "type": "code",
+                  "text": "seed   clean films   compressed   compressed backwards\n 0        48.6%         90.6%            6.8%\n 1        49.2%         93.6%            6.8%\n 2        52.6%         91.6%            7.8%\n 3        50.4%         93.4%            7.2%\n 4        48.0%         89.6%            9.6%"
+                },
+                {
+                  "type": "p",
+                  "text": "In the first column the detector was trained on clean films. In the other two it was trained on compressed ones. From 16 numbers about roughness, it gets over 90% on a question that has no answer. And when the same films are compressed from the end to the start, it is wrong more than 90% of the time. It is the pattern in the paper, on your laptop."
+                },
+                {
+                  "type": "h",
+                  "text": "How small is the clue?"
+                },
+                {
+                  "type": "p",
+                  "text": "Here is the average roughness of a few frames, measured against the film's own average:"
+                },
+                {
+                  "type": "code",
+                  "text": "frame             1        2        3        8       16\nclean          0.000    0.000    0.000    0.000    0.000\ncompressed    -0.007   -0.003   -0.001   +0.001   +0.001"
+                },
+                {
+                  "type": "p",
+                  "text": "The first frame is smoother by 0.007, when the dots have a brightness of 1. You would never notice. The grit from rounding builds up over the first few frames and then levels off. That's all the detector needs."
+                },
+                {
+                  "type": "h",
+                  "text": "The part I didn't expect"
+                },
+                {
+                  "type": "p",
+                  "text": "I also took the detector trained on clean films and tested it on compressed ones. It had learned nothing, so I expected about 50%. The five runs gave 22.6%, 53.4%, 82.4%, 28.6% and 69.6%."
+                },
+                {
+                  "type": "p",
+                  "text": "How can a detector that knows nothing score 82%, or 23%? Because its weights aren't zero. They are small, random leftovers from fitting noise. In compressed films, every film has the same tilt in roughness, so the same leftovers push nearly all of the films in the same direction. By luck, that direction is right or wrong for almost everybody at once."
+                },
+                {
+                  "type": "p",
+                  "text": "This is worth remembering. The usual sum for \"how lucky could I be on 1,000 test films?\" assumes that each film is a separate roll of the dice. When all of them share a hidden pattern, it is closer to a single roll. One seed would have given me a very confident wrong story."
+                },
+                {
+                  "type": "h",
+                  "text": "Now change it"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess each result before you run it."
+                },
+                {
+                  "type": "p",
+                  "text": "Set later to 0.1, so all frames are stored equally well. Does the clue vanish completely?"
+                },
+                {
+                  "type": "p",
+                  "text": "Give the codec a new full picture every 8 frames. Now there are two clean frames, one at the start and one in the middle. Can the detector still tell?"
+                },
+                {
+                  "type": "p",
+                  "text": "Compress each film, reverse it, then compress it again. Whose damage wins: the first pass or the second?"
+                },
+                {
+                  "type": "p",
+                  "text": "Last, put the fix in: train on films compressed in both directions, with equal numbers of each. The detector has nothing left to hold. This is the cheapest cure for a leak that you can't remove. Make it point both ways."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-malbolge",
+          "kind": "New tech",
+          "tint": "",
+          "title": "A new tool for a language nobody can write",
+          "summary": "Malbolge was built to be impossible, and its first program was written by a search. Now a small free tool writes it for you.",
+          "source": "nn-ht/chasm on GitHub, December 2026",
+          "url": "https://github.com/nn-ht/chasm",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 14 66 L 74 66",
+              "c": "ink",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 14 105 L 74 105",
+              "c": "ink",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 14 144 L 74 144",
+              "c": "ink",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 74,
+              "y": 34,
+              "w": 84,
+              "h": 142,
+              "r": 12,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 116,
+              "y": 82,
+              "r": 20,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 116,
+              "y": 82,
+              "r": 8,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 96 130 L 106 142 L 116 130 L 126 142 L 136 130",
+              "c": "white",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 158 66 C 230 10 300 60 240 110 C 190 150 180 60 250 50 C 320 50 310 150 250 160 C 190 170 190 110 240 90 C 290 80 300 130 296 190",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 158 105 C 200 200 290 200 280 120 C 270 60 200 70 200 130 C 200 190 260 200 304 150",
+              "c": "white",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 158 144 C 190 190 220 40 270 30 C 310 24 310 90 270 100 C 220 110 210 170 230 196",
+              "c": "red",
+              "w": 7,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Here is a complete computer program. It prints \"Hi\"."
+            },
+            {
+              "type": "code",
+              "text": "(=<`#9]J<;:9876543210/.-,+*)('&%$#\"!~}|{zLx7IY4"
+            },
+            {
+              "type": "p",
+              "text": "It looks like a cat walked over the keyboard. It is written in Malbolge, a language that Ben Olmstead released in 1998 with one goal: to be as close to unusable as a language can get. He named it after a circle of hell in Dante's Inferno."
+            },
+            {
+              "type": "p",
+              "text": "It worked. No program appeared for two years, and when one finally did, no human had written it. Andrew Cooke had built a search program to hunt for it. Olmstead himself has never written one."
+            },
+            {
+              "type": "p",
+              "text": "On 19 December, someone going by nn-ht shared a tool called Chasm. You write a normal little program, and it hands you back Malbolge."
+            },
+            {
+              "type": "h",
+              "text": "How to make a language hurt"
+            },
+            {
+              "type": "p",
+              "text": "Malbolge has only eight instructions. The pain comes from three rules."
+            },
+            {
+              "type": "p",
+              "text": "First, a character doesn't have a fixed meaning. The machine adds the character's code to its position in the program, and that decides what it does. The same letter means \"print\" in one place and \"stop\" in another. Insert one character near the start and everything after it changes."
+            },
+            {
+              "type": "p",
+              "text": "Second, instructions rot. As soon as one has run, it is swapped for a different character using a scrambled table. So a loop is a nightmare: the second time round, your code is not your code any more."
+            },
+            {
+              "type": "p",
+              "text": "Third, there is no adding. The machine works in base three, and its only way to combine two numbers is officially called the crazy operation. It looks up each pair of digits in a small table that seems to have been filled in out of spite."
+            },
+            {
+              "type": "p",
+              "text": "Memory is 59,049 cells, which is 3 to the power 10. That's the entire world."
+            },
+            {
+              "type": "h",
+              "text": "What Chasm does"
+            },
+            {
+              "type": "p",
+              "text": "Chasm is an assembler, which means it turns simple readable commands into the raw form a machine needs. You write things like read, write, add, jump if equal. It works out which mad characters will have that effect, at those positions, after all that rotting."
+            },
+            {
+              "type": "p",
+              "text": "It also optimises. By default it looks for a version that runs in fewer steps. With the -golf option it looks for the shortest source instead. The search has limits, so the README is careful to say that results are the best found, not the best possible."
+            },
+            {
+              "type": "p",
+              "text": "The author says the first release beats 26 public code golf solutions, which are contest entries for the shortest program. The showpiece is bigger. In 2020, Kamila Szewczyk published a working Lisp interpreter written in a relative of Malbolge that has no memory limit. According to the author, Chasm rebuilds it so that its example programs run with 65.4% fewer instructions. The file is 42.5 megabytes of keyboard noise, and it is a programming language."
+            },
+            {
+              "type": "p",
+              "text": "I haven't checked those claims myself. The project is new and small, with a handful of commits."
+            },
+            {
+              "type": "h",
+              "text": "Try it"
+            },
+            {
+              "type": "p",
+              "text": "It is one C file with no installer. On Windows you need a C compiler such as gcc from MinGW, and then the README's build line:"
+            },
+            {
+              "type": "code",
+              "text": "cc -std=c99 -O3 chasm.c -o chasm"
+            },
+            {
+              "type": "p",
+              "text": "With MinGW, type gcc in place of cc. It comes with examples, including hello, reverse and a tiny Lisp. To run what comes out, you need a Malbolge interpreter. There's one in the section below that you can read in a few minutes."
+            },
+            {
+              "type": "h",
+              "text": "Is there a point?"
+            },
+            {
+              "type": "p",
+              "text": "Not a practical one. But there is a nice idea in it. Nobody beats Malbolge by thinking in Malbolge. You beat it by building a layer on top, where the horror is somebody else's problem. That is what every compiler does. The code your processor runs isn't pretty either. You've just never had to look."
+            },
+            {
+              "type": "link",
+              "text": "Chasm on GitHub",
+              "url": "https://github.com/nn-ht/chasm"
+            },
+            {
+              "type": "check",
+              "text": "You have a working Malbolge program and delete one character near the start. Why does nearly everything break?",
+              "answer": "Each character's meaning depends on its position. Deleting one shifts all the later ones by a place, so they turn into different instructions."
+            },
+            {
+              "type": "try",
+              "text": "Design one evil rule of your own. Write a tiny calculator language in Python with commands such as \"+3\" and \"*2\", then add a rule that every command changes into the next one after it runs. Write a program that gives exactly 100. Then write ten lines that search for one instead."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: let a search write Malbolge",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "You will never write Malbolge by hand, and you don't need to. In about 115 lines of plain Python we can build the machine, then build a searcher that finds programs for it. The \"Hi\" program above came from this one."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: malbolge.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/malbolge.py"
+                },
+                {
+                  "type": "h",
+                  "text": "The machine"
+                },
+                {
+                  "type": "p",
+                  "text": "There are three registers. a holds a number. c is where we are in the code. d points at some data. Code and data share the same memory, and after every step both c and d move on by one."
+                },
+                {
+                  "type": "p",
+                  "text": "To find out what a cell does, take (character code + position) % 94. The results that mean something are:"
+                },
+                {
+                  "type": "code",
+                  "text": " 4  jump           39  rotate the cell at d, copy it to a\n 5  print a        40  d = the value in the cell at d\n23  read input     62  crazy: mix the cell at d with a\n81  stop           68  do nothing"
+                },
+                {
+                  "type": "p",
+                  "text": "I tested the interpreter with a well-known Hello World program from Wikipedia. It printed \"Hello, world.\", so the machine works."
+                },
+                {
+                  "type": "h",
+                  "text": "The crazy operation by hand"
+                },
+                {
+                  "type": "p",
+                  "text": "Write both numbers in base three and go through them digit by digit. Look up each pair here:"
+                },
+                {
+                  "type": "code",
+                  "text": "                 a: 0  1  2\nmemory digit 0      1  0  0\nmemory digit 1      1  0  2\nmemory digit 2      2  2  1"
+                },
+                {
+                  "type": "p",
+                  "text": "The \"Hi\" program does this in its third step. Memory holds the letter x, which is 120. a holds 29560."
+                },
+                {
+                  "type": "code",
+                  "text": "memory   0 0 0 0 0 1 1 1 1 0\na        1 1 1 1 1 1 2 2 1 1\nresult   0 0 0 0 0 0 2 2 0 0"
+                },
+                {
+                  "type": "p",
+                  "text": "The result is 2 * 27 + 2 * 9 = 72. And 72 is the code for H. We have made a letter."
+                },
+                {
+                  "type": "p",
+                  "text": "There is no way to look at H and see that you should mix x with 29560. But a computer can try everything. The question is whether \"everything\" is small enough."
+                },
+                {
+                  "type": "h",
+                  "text": "Making the problem small"
+                },
+                {
+                  "type": "p",
+                  "text": "Full Malbolge is hopeless to search, because code changes itself and jumps about. So I only allow one simple shape of program."
+                },
+                {
+                  "type": "p",
+                  "text": "The first character is always \"(\". There it means \"d = the value in the cell at d\", and the value is the code of \"(\" itself, which is 40. After the step, c is 1 and d is 41. From then on they walk side by side, 40 cells apart."
+                },
+                {
+                  "type": "p",
+                  "text": "So c walks over the code, and d walks over cells that haven't been run and never will be, if we stop in time. We can put what we like in them. Well, nearly. When the program is loaded, every character must be a legal instruction for its position. That leaves exactly 8 choices per cell."
+                },
+                {
+                  "type": "p",
+                  "text": "At each step we can do one of three useful things: print a, rotate the data cell, or mix it with a. There are 8 kinds of data, so there are about 17 possible moves per step. The \"Hi\" program needs 8 steps in all. Trying every path would mean 17 multiplied by itself again and again, which explodes."
+                },
+                {
+                  "type": "h",
+                  "text": "The trick: forget how you got here"
+                },
+                {
+                  "type": "p",
+                  "text": "What matters for the future? Only two things: the number in a, and how many letters have been printed. If two different paths lead to the same pair, they are equally good from here on. Keep one and throw the other away."
+                },
+                {
+                  "type": "p",
+                  "text": "And a is always below 59,049. So however long the program is, there are never more than 59,049 situations for each letter count. The explosion is gone."
+                },
+                {
+                  "type": "code",
+                  "text": "layer = {(0, 0)}                  # a = 0, no letters yet\nfor each step:\n    for each situation in layer:\n        try all the moves, note where each one leads\n        remember one way to get there\n    layer = all the new situations"
+                },
+                {
+                  "type": "p",
+                  "text": "We go one step at a time, so the first time the whole word has been printed, it is a shortest program of this shape. Then we walk backwards through the notes to read off the characters. This is called dynamic programming. It's the same idea as finding the shortest path through a maze."
+                },
+                {
+                  "type": "h",
+                  "text": "What came out"
+                },
+                {
+                  "type": "code",
+                  "text": "A          6 steps    under 0.1 s\nHi         8 steps    under 0.1 s\nBoo!      14 steps    under 0.1 s\nHello     15 steps    0.1 s\nMalbolge  27 steps    0.3 s"
+                },
+                {
+                  "type": "p",
+                  "text": "The first Malbolge program took two years to appear. Now a laptop does a word in a third of a second. Each program is then run on the interpreter, to check that it really prints the word."
+                },
+                {
+                  "type": "p",
+                  "text": "I tried all 95 printable characters. Every one can be made, in 4 to 8 steps."
+                },
+                {
+                  "type": "p",
+                  "text": "Then a surprise. My program for \"Hello\" starts with these characters:"
+                },
+                {
+                  "type": "code",
+                  "text": "(=<`#9]~6ZY32"
+                },
+                {
+                  "type": "p",
+                  "text": "The famous Hello World program starts with exactly the same 13. I didn't copy it. The search simply came to the same place, because there are only so many quick ways to reach an H, an e and two l's."
+                },
+                {
+                  "type": "h",
+                  "text": "Where it breaks"
+                },
+                {
+                  "type": "p",
+                  "text": "We only have 40 steps before c walks into the cells that d has been scribbling on. After that, the code isn't what we wrote. So long messages don't fit."
+                },
+                {
+                  "type": "p",
+                  "text": "I tried 20 random lowercase words for each length. With 10 letters, all 20 worked. With 12, only 3 did. With 14, one. With 16, none. \"Hello World!\" fits, at 37 steps. \"Daily Knowledge\" doesn't."
+                },
+                {
+                  "type": "p",
+                  "text": "That is a sharp edge. It isn't that long words are slow to find. In this shape, they don't exist."
+                },
+                {
+                  "type": "h",
+                  "text": "Now change it"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess first, then run."
+                },
+                {
+                  "type": "p",
+                  "text": "What does your own name cost, in steps? Try python malbolge.py followed by the name."
+                },
+                {
+                  "type": "p",
+                  "text": "Change one entry in TABLE and search again. Do all words get longer, or do some get shorter? How cruel was Olmstead's choice, compared with a random table?"
+                },
+                {
+                  "type": "p",
+                  "text": "Find a program that prints any greeting ending in \"!\", and let the search choose the letters."
+                },
+                {
+                  "type": "p",
+                  "text": "Hard: before c reaches the scribbled cells, use the \"d = value at d\" instruction again, to send d somewhere fresh. Can you now fit \"Daily Knowledge\"?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-slowlight",
+          "kind": "Game",
+          "tint": "",
+          "title": "In this game, every orb you collect slows down light",
+          "summary": "By the end, light moves at walking pace. Run forward and the whole world seems to rush away from you.",
+          "source": "MIT Game Lab, 2012",
+          "url": "https://gamelab.mit.edu/games/a-slower-speed-of-light/",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 8 200 Q 159 170 310 200",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 20 196 Q 6 104 64 26",
+              "c": "ink",
+              "w": 11,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 298 196 Q 312 104 254 26",
+              "c": "ink",
+              "w": 11,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 62 196 Q 48 126 92 70",
+              "c": "ink",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 256 196 Q 270 126 226 70",
+              "c": "ink",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 98 196 Q 84 148 116 114",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 220 196 Q 234 148 202 114",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 92,
+              "r": 34,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 92,
+              "r": 17,
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 159 34 L 159 14",
+              "c": "white",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 104 60 L 118 68",
+              "c": "white",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 214 60 L 200 68",
+              "c": "white",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 132 210 C 132 158 186 158 186 210 Z",
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 152,
+              "r": 17,
+              "c": "ink"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "You are the ghost of a child in a small, strange world. You collect glowing orbs. There are 100 of them, and at first it's easy."
+            },
+            {
+              "type": "p",
+              "text": "But each orb slows down light."
+            },
+            {
+              "type": "p",
+              "text": "Not you. Light itself. In the real world it is so fast that you never notice it travelling. In this game it gets slower and slower, until it moves at about walking pace. And you can walk."
+            },
+            {
+              "type": "p",
+              "text": "The game is A Slower Speed of Light. It was made at the MIT Game Lab in 2012, together with the physicist Gerd Kortemeyer, and it's free. He wanted to ask students a simple question: what would it be like if relativity were part of your everyday life?"
+            },
+            {
+              "type": "h",
+              "text": "What you see"
+            },
+            {
+              "type": "p",
+              "text": "Press forward and something feels wrong straight away. The world seems to rush away from you. Buildings ahead stretch into the distance. Things beside you slide round to the front."
+            },
+            {
+              "type": "p",
+              "text": "Then the colours go. What's ahead turns bluer, and what's behind turns redder, just as a siren sounds higher when it comes towards you. The view ahead gets brighter, as if you had a torch."
+            },
+            {
+              "type": "p",
+              "text": "This isn't an artist's idea. It follows the equations of special relativity."
+            },
+            {
+              "type": "p",
+              "text": "At the end the game shows you two times: how long you took by the world's clock, and how long you took by your own. They don't match, because a moving clock runs slow."
+            },
+            {
+              "type": "h",
+              "text": "Rain on a windscreen"
+            },
+            {
+              "type": "p",
+              "text": "Why does running forward push the world away?"
+            },
+            {
+              "type": "p",
+              "text": "Think of driving in the rain. The drops fall straight down. But from a moving car they seem to come at you from the front. The faster you go, the more they slant."
+            },
+            {
+              "type": "p",
+              "text": "Light does this too. When you run into the light, rays that were coming from the side now seem to come from ahead. So the whole view gets squeezed towards the point you're running to. Things in front look smaller, and your brain reads smaller as further away."
+            },
+            {
+              "type": "p",
+              "text": "Astronomers see this for real. As the Earth goes round the Sun, the stars shift very slightly in the sky. The game just turns the effect up."
+            },
+            {
+              "type": "h",
+              "text": "How they built it"
+            },
+            {
+              "type": "p",
+              "text": "The game runs in Unity, and the team gave away the hard part as a free toolkit called OpenRelativity."
+            },
+            {
+              "type": "p",
+              "text": "Its trick is to bend the world corner by corner. A 3D model is a mesh of triangles. In every frame, for each corner, the graphics card works out when the light you see now must have left it. Then it finds where that corner was at that moment, converts the position to the runner's point of view, and shifts the colour."
+            },
+            {
+              "type": "p",
+              "text": "This is why the models need far more triangles than usual. A long wall with four corners can't bend. Only corners move, and the lines between them stay straight."
+            },
+            {
+              "type": "p",
+              "text": "The toolkit has honest limits. Only the player can move freely. Everything else must stand still or glide in a straight line at a steady speed, because the program keeps no record of where things used to be. There is no gravity. The authors also warn that the game gave some players bad motion sickness."
+            },
+            {
+              "type": "h",
+              "text": "A game you could build"
+            },
+            {
+              "type": "p",
+              "text": "This idea is mine, not the studio's. Skip relativity and keep only the delay."
+            },
+            {
+              "type": "p",
+              "text": "Make a 2D game seen from above, in which light crawls. You see every enemy where it was, not where it is. One at the far side of the room is two seconds old. To hit it, you must aim at where it will be, starting from where it used to be."
+            },
+            {
+              "type": "p",
+              "text": "The missing record is easy in 2D. Each enemy saves its position in a list on every frame. To draw it, divide its distance by the speed of light, and look that far back in the list."
+            },
+            {
+              "type": "p",
+              "text": "Now light is a thing to play with. A lamp you switch on fills the room slowly. Two players would honestly disagree about who shot first."
+            },
+            {
+              "type": "link",
+              "text": "Play the game (free, Windows, Mac and Linux)",
+              "url": "https://gamelab.mit.edu/games/a-slower-speed-of-light/"
+            },
+            {
+              "type": "check",
+              "text": "You start running towards a post and it seems to jump further away. Did it move?",
+              "answer": "No. Your motion changed the angles at which its light reaches you. The view is squeezed towards the direction you run in, so the post looks smaller and more distant."
+            },
+            {
+              "type": "try",
+              "text": "Build the delay in Unity. Let one circle move around on a loop, save its last 300 positions, and draw it at the place where it was distance / lightSpeed seconds ago. Move your player closer and further away. Watch the circle seem to speed up when you run towards it."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: a street at half light speed",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Let's work out exactly what a runner sees, with one small formula and a street of seven posts. The program is plain Python and finishes at once."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: late_light.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/late_light.py"
+                },
+                {
+                  "type": "h",
+                  "text": "The set-up"
+                },
+                {
+                  "type": "p",
+                  "text": "The street runs along x. A wall stands 2 units to your left, with seven posts on it, called a to g, at x = -6, -4, -2, 0, 2, 4 and 6. You are at x = 0, right beside post d. To keep the numbers clean, light travels 1 unit per second. So a speed of 0.5 means half the speed of light."
+                },
+                {
+                  "type": "p",
+                  "text": "We'll ask one question: at the instant you pass post d, where does each post seem to be?"
+                },
+                {
+                  "type": "h",
+                  "text": "Step one: when did the light leave?"
+                },
+                {
+                  "type": "p",
+                  "text": "Picture first. You don't see a post now. You see light that set off some time ago. The further away the post is, the older the light."
+                },
+                {
+                  "type": "p",
+                  "text": "Light covers 1 unit per second, so the age of the light is simply the distance. For post e at (2, 2) the distance is the square root of 8, or 2.828. Its light left at t = -2.828."
+                },
+                {
+                  "type": "h",
+                  "text": "Step two: change your point of view"
+                },
+                {
+                  "type": "p",
+                  "text": "Someone standing still and someone running don't agree about where and when things happen. The rule for swapping between them is called the Lorentz transform. For a runner at speed v along x:"
+                },
+                {
+                  "type": "code",
+                  "text": "g      = 1 / sqrt(1 - v*v)\nx_seen = g * (x - v * t)\ny_seen = y"
+                },
+                {
+                  "type": "p",
+                  "text": "The part in brackets is ordinary. If you're moving, things slide backwards relative to you by v times the time. The factor g is the new part. It is 1 when you stand still, 1.155 at half light speed, and 1.667 at 0.8."
+                },
+                {
+                  "type": "p",
+                  "text": "Do post e by hand at v = 0.5:"
+                },
+                {
+                  "type": "code",
+                  "text": "x_seen = 1.155 * (2 + 0.5 * 2.828) = 1.155 * 3.414 = 3.94"
+                },
+                {
+                  "type": "p",
+                  "text": "A post that is really 2 units ahead looks 3.94 units ahead. It has slid away from you."
+                },
+                {
+                  "type": "p",
+                  "text": "Notice the plus sign. t is negative, so minus v times t is positive. Because the light is old, it always pushes the post forward. That's the whole secret of the game."
+                },
+                {
+                  "type": "h",
+                  "text": "The street, seen from above"
+                },
+                {
+                  "type": "p",
+                  "text": "You are the @, running to the right."
+                },
+                {
+                  "type": "code",
+                  "text": "standing still\n                  a   b   c   d   e   f   g\n                              @\n0.5 of light speed\n                       a  b  c  d     e     f      g\n                              @\n0.8 of light speed\n                           a b c   d        e          f\n                              @\n0.95 of light speed\n                              a b c       d\n                              @"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at post d. You're right beside it, so it ought to be at 90 degrees, straight out to the left. At half light speed you see it at 60 degrees, clearly ahead of you. At 0.8 it is at 36.9 degrees."
+                },
+                {
+                  "type": "p",
+                  "text": "And at 0.95, look at post a. It is really 6 units behind you. But you see it at 89.2 degrees, just ahead of straight sideways. That isn't a misprint. Every post on the street, even the ones you've passed, is now in front of you."
+                },
+                {
+                  "type": "p",
+                  "text": "Seen from inside, the posts far ahead spread out and the ones behind bunch up. That is what \"the world rushes away\" means in numbers."
+                },
+                {
+                  "type": "h",
+                  "text": "A post straight ahead"
+                },
+                {
+                  "type": "p",
+                  "text": "There's a neat short form when the post is directly in front. Then the age of its light equals its distance, so t = -x:"
+                },
+                {
+                  "type": "code",
+                  "text": "x_seen = g * (x + v*x) = x * g * (1 + v) = x * sqrt((1 + v) / (1 - v))"
+                },
+                {
+                  "type": "p",
+                  "text": "For a post 10 units away:"
+                },
+                {
+                  "type": "code",
+                  "text": "speed 0.2     it looks 12.25 away\nspeed 0.5     it looks 17.32 away\nspeed 0.8     it looks 30.00 away\nspeed 0.95    it looks 62.45 away"
+                },
+                {
+                  "type": "p",
+                  "text": "Tap the forward key and the finish line jumps away from you. It isn't a trick to make the game harder. It's the honest view."
+                },
+                {
+                  "type": "p",
+                  "text": "But don't you arrive sooner if you run? You do. The street is shorter for you, and your clock runs slow. Over 100 units at 0.8 of light speed, the street's clock says 125 seconds and yours says 75."
+                },
+                {
+                  "type": "h",
+                  "text": "Colour for free"
+                },
+                {
+                  "type": "p",
+                  "text": "The program also prints how much faster the light waves reach you. This comes from the same numbers: divide the distance you see by the true distance. For post e at half light speed, the seen distance is 4.42, the true one is 2.83, and the ratio is 1.56. The waves arrive 1.56 times as often, so the colour moves towards blue. For post a it is 0.61, which is towards red."
+                },
+                {
+                  "type": "p",
+                  "text": "So position and colour aren't two separate effects. They are one calculation."
+                },
+                {
+                  "type": "h",
+                  "text": "Into Unity"
+                },
+                {
+                  "type": "p",
+                  "text": "Here is the delay idea from the main article, as a sketch. I haven't run it, because I can't run Unity here."
+                },
+                {
+                  "type": "code",
+                  "text": "Queue<Vector2> past = new Queue<Vector2>();   // oldest first\n\nvoid FixedUpdate() {\n    past.Enqueue(body.position);\n    if (past.Count > 300) past.Dequeue();\n    float age = Vector2.Distance(player.position, body.position) / lightSpeed;\n    int back = Mathf.RoundToInt(age / Time.fixedDeltaTime);\n    int i = Mathf.Clamp(past.Count - 1 - back, 0, past.Count - 1);\n    ghost.position = past.ElementAt(i);\n}"
+                },
+                {
+                  "type": "p",
+                  "text": "It needs System.Collections.Generic for the queue and System.Linq for ElementAt. It also cheats: it measures the distance to where the enemy is now, but the light left from where it was then. To do it properly, walk back through the list until age * lightSpeed is at least the distance to that old position."
+                },
+                {
+                  "type": "h",
+                  "text": "Now change it"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess first."
+                },
+                {
+                  "type": "p",
+                  "text": "Move the wall from 2 units away to 0.2. Which posts change most?"
+                },
+                {
+                  "type": "p",
+                  "text": "Make v negative, so you're running backwards. Where does the street go now? Try it before you think about it, then think about it."
+                },
+                {
+                  "type": "p",
+                  "text": "Which speed puts post c, really 2 units behind you, at exactly 90 degrees? Find it by trial, then solve it: you need x = v * t."
+                },
+                {
+                  "type": "p",
+                  "text": "Make an enemy that runs straight at you at 0.9 of light speed in the 2D game. How much warning do you get? The answer would make a wonderful, unfair boss."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-coinflips",
+          "kind": "Wildcard",
+          "tint": "",
+          "title": "They flipped coins 350,757 times. It isn't 50-50.",
+          "summary": "A flipped coin remembers which way up it started, just a little. It took 48 people and a lot of sore thumbs to prove it.",
+          "source": "Bartoš et al., 2023",
+          "url": "https://arxiv.org/abs/2310.04153",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "fill",
+              "d": "M 254 126 C 259 145 220 170 167 183 C 115 196 68 192 64 174 C 59 155 98 130 151 117 C 203 104 250 108 254 126 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 254 114 C 259 133 220 158 167 171 C 115 184 68 180 64 162 C 59 143 98 118 151 105 C 203 92 250 96 254 114 Z",
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 254 114 C 259 133 220 158 167 171 C 115 184 68 180 64 162 C 59 143 98 118 151 105 C 203 92 250 96 254 114 Z",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 225 122 C 228 132 200 148 164 157 C 127 166 96 165 93 154 C 90 144 118 128 154 119 C 191 110 222 111 225 122 Z",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 156 136 L 138 56",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 122 70 L 136 50 L 154 64",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 233 51 C 232 62 203 67 169 62 C 135 57 109 44 111 33 C 112 22 141 17 175 22 C 209 27 235 40 233 51 Z",
+              "c": "ink",
+              "w": 5,
+              "dash": true
+            },
+            {
+              "t": "line",
+              "d": "M 30 190 Q 14 160 30 130",
+              "c": "white",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 288 170 Q 304 140 288 110",
+              "c": "white",
+              "w": 7,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Somewhere in Europe, a group of grown-ups sat in a room and flipped coins all day. Flip, catch, look, write it down. They filmed themselves. They called it a coin flipping marathon."
+            },
+            {
+              "type": "p",
+              "text": "By the end, 48 people had flipped 350,757 times, with coins of 44 different types. Nearly all of them became authors of the paper that came out of it."
+            },
+            {
+              "type": "p",
+              "text": "They wanted to test an odd idea: that a flipped coin remembers which way up it started."
+            },
+            {
+              "type": "h",
+              "text": "The coin that wobbles"
+            },
+            {
+              "type": "p",
+              "text": "Most of us think of a flip as perfect chaos. The coin spins so fast that nobody could follow it, so it must be 50-50."
+            },
+            {
+              "type": "p",
+              "text": "In 2007, the mathematician Persi Diaconis and two colleagues argued that it isn't. A human thumb never flips a coin perfectly. It adds a slight wobble, like a badly thrown frisbee. And a wobbling coin, seen from above, shows its starting face a little more than half the time it's in the air. If you catch it at a random moment, that face is slightly ahead. They guessed about 51%."
+            },
+            {
+              "type": "p",
+              "text": "How do you check a guess of 51%? You can't do it over lunch. Flip a coin 100 times and luck alone moves the result by about 5 either way. An effect of 1 flip in 100 is invisible."
+            },
+            {
+              "type": "p",
+              "text": "So you need a silly number of flips. František Bartoš of the University of Amsterdam went and got them."
+            },
+            {
+              "type": "h",
+              "text": "The result"
+            },
+            {
+              "type": "p",
+              "text": "The coin landed on the side it started on 178,079 times. That's 50.8%."
+            },
+            {
+              "type": "p",
+              "text": "It sounds like nothing. But with this many flips, luck should put you within about 600 of an even split almost every time. They were 2,700 over. The coin does remember."
+            },
+            {
+              "type": "p",
+              "text": "What about the other question: is a coin fair between heads and tails? They got heads 175,421 times, which is 50.01%. Perfect. So the coin is fair, and the flip isn't."
+            },
+            {
+              "type": "p",
+              "text": "That's the lovely part. If you don't know which side was up at the start, it's still an honest 50-50. The bias only helps someone who looked at the coin first."
+            },
+            {
+              "type": "h",
+              "text": "Not everybody wobbles"
+            },
+            {
+              "type": "p",
+              "text": "The average hides a mess. One person got the same side only 48.7% of the time. Another got 60.1%. The bias seems to belong to the thumb, not to the coin. The type of coin made no clear difference."
+            },
+            {
+              "type": "p",
+              "text": "The bias also got smaller as people went on. Perhaps they learned to flip more cleanly. Perhaps they were just tired. The authors say they can't tell."
+            },
+            {
+              "type": "h",
+              "text": "Could you get rich?"
+            },
+            {
+              "type": "p",
+              "text": "Bet 1 euro a thousand times on the side that starts facing up. With a 50.8% chance, you'd expect to be up by about 16 euros. You would also need a friend with a great deal of patience and very little curiosity."
+            },
+            {
+              "type": "p",
+              "text": "But for a single big decision, the fix costs nothing. Hide the starting side before anyone calls. Or let one person flip while the other calls without looking."
+            },
+            {
+              "type": "h",
+              "text": "Reasons to be careful"
+            },
+            {
+              "type": "p",
+              "text": "The people flipping knew what the study was looking for. It's possible that some of them, without meaning to, flipped in a way that helped. The team checked a sample of the videos and found no sign of anything made up, but the films weren't clear enough to measure the wobble itself. So the wobble is a very good explanation, not a proven one."
+            },
+            {
+              "type": "p",
+              "text": "And all of this is for coins caught in the hand. A coin that bounces on a table is a different story."
+            },
+            {
+              "type": "p",
+              "text": "Still, think about what it took. The idea was a page of physics. The proof was hundreds of thousands of flips by people with sore thumbs. A small effect isn't harder to believe than a big one. It just costs more to see."
+            },
+            {
+              "type": "link",
+              "text": "Read the paper",
+              "url": "https://arxiv.org/abs/2310.04153"
+            },
+            {
+              "type": "check",
+              "text": "The study found that heads came up 50.01% of the time. So how can coin flips be biased?",
+              "answer": "The bias isn't towards heads or tails. It's towards whichever side was up at the start. Since both sides start on top equally often, heads and tails still come out even."
+            },
+            {
+              "type": "try",
+              "text": "Flip a coin 100 times. Always note the side that starts up, and count how often it lands on the same side. Before you start, write down what result would convince you that your thumb is biased. Then ask how many flips you would need to notice 51%."
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: how a wobble becomes 50.8%",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "There are two puzzles here. How can a wobble favour one side? And how can anyone be sure about a gap as small as 0.8%? Both can be worked out with a pencil."
+                },
+                {
+                  "type": "h",
+                  "text": "The picture first"
+                },
+                {
+                  "type": "p",
+                  "text": "Hold a coin flat with heads up. Imagine a pin sticking straight up out of the heads side. When the pin points above the horizon, someone looking from above sees heads."
+                },
+                {
+                  "type": "p",
+                  "text": "In a perfect flip, the pin swings round like the hand of a clock: up, sideways, down, sideways, up. It's above the horizon exactly half the time."
+                },
+                {
+                  "type": "p",
+                  "text": "Now add a wobble. The pin doesn't swing through a full flat circle any more. It moves round the surface of a cone, tilted to one side. Since the pin began by pointing straight up, the cone always contains \"straight up\". But it needn't contain \"straight down\". So the pin spends more time high than low, and heads gets more than half."
+                },
+                {
+                  "type": "p",
+                  "text": "That's the whole mechanism. No loaded coin, just a cone that starts at the top."
+                },
+                {
+                  "type": "h",
+                  "text": "Put a number on the cone"
+                },
+                {
+                  "type": "p",
+                  "text": "Call the angle between the pin and the middle line of the cone the wobble angle, psi. A perfect flip has psi = 90 degrees. The cone has opened so wide that it's a flat circle. At a small psi, the coin just wobbles like a plate and never turns over."
+                },
+                {
+                  "type": "p",
+                  "text": "How high is the pin at any moment? If w is how far it has gone round the cone, then:"
+                },
+                {
+                  "type": "code",
+                  "text": "height = cos(psi)^2 + sin(psi)^2 * cos(w)"
+                },
+                {
+                  "type": "p",
+                  "text": "Check the two ends. At w = 0, the height is cos^2 + sin^2 = 1, which is straight up, as it should be at the start. For a perfect flip, cos(psi) is 0, so the height is cos(w), an ordinary swing between 1 and -1."
+                },
+                {
+                  "type": "p",
+                  "text": "Read it as two pieces. The second piece swings up and down equally. The first piece is a fixed lift. It's the cone's tilt, and it never goes negative. It is a small push upwards that is there all the time."
+                },
+                {
+                  "type": "p",
+                  "text": "At psi = 80 degrees the lift is 0.030 and the swing is 0.970. So the pin goes up to 1.000, and down only to -0.940."
+                },
+                {
+                  "type": "h",
+                  "text": "What share of the time is it up?"
+                },
+                {
+                  "type": "p",
+                  "text": "Heads shows when the height is above 0. That means:"
+                },
+                {
+                  "type": "code",
+                  "text": "cos(w) > -cos(psi)^2 / sin(psi)^2"
+                },
+                {
+                  "type": "p",
+                  "text": "Call the number on the right -q. For a perfect flip q = 0, and cos(w) is above 0 for exactly half of the circle. When q is a bit bigger than 0, we also get a small slice on each side. Each slice is arcsin(q) wide. The full circle is 2 * pi, so:"
+                },
+                {
+                  "type": "code",
+                  "text": "share with heads up = 1/2 + arcsin(q) / pi"
+                },
+                {
+                  "type": "p",
+                  "text": "At 80 degrees, q = 0.030 / 0.970 = 0.0311. The arcsin of a small number is almost the number itself, so the extra is 0.0311 / 3.1416 = 0.0099. The share is 0.5099."
+                },
+                {
+                  "type": "code",
+                  "text": "wobble angle    same side\n    90            50.0%\n    85            50.2%\n    80            51.0%\n    70            54.2%\n    60            60.8%\n    45           100%"
+                },
+                {
+                  "type": "p",
+                  "text": "I also checked 60, 70 and 80 degrees by picking two million random moments for each. They agreed to within 0.03%."
+                },
+                {
+                  "type": "p",
+                  "text": "So the 50.8% in the study fits an average tilt of about 9 degrees away from perfect. The person who got 60.1% would need nearly 30 degrees. That's my own sum from this simple formula. It pretends that everyone's wobble is constant and that the coin is caught at a truly random moment."
+                },
+                {
+                  "type": "p",
+                  "text": "And at 45 degrees something funny happens. The coin never turns over at all, but it still looks as if it's spinning."
+                },
+                {
+                  "type": "h",
+                  "text": "Now, how sure can we be?"
+                },
+                {
+                  "type": "p",
+                  "text": "Suppose the coin is fair. Flip it n times. You expect n / 2 on the same side, but luck spreads the result out. The size of the spread, one standard deviation, is:"
+                },
+                {
+                  "type": "code",
+                  "text": "spread = sqrt(n) / 2"
+                },
+                {
+                  "type": "p",
+                  "text": "This comes from the variance of a single flip, 0.5 * 0.5 = 0.25. Add up n of them and take the root."
+                },
+                {
+                  "type": "p",
+                  "text": "For 350,757 flips, the spread is 296. The study was 2,700.5 above half. Divide: 9.1 spreads. A fair coin goes past 2 spreads about one time in twenty. It goes past 9 essentially never."
+                },
+                {
+                  "type": "p",
+                  "text": "For heads against tails, they were 42.5 above half. That's 0.14 spreads, which is as boring as a result can be."
+                },
+                {
+                  "type": "h",
+                  "text": "Why small effects are so expensive"
+                },
+                {
+                  "type": "p",
+                  "text": "Compare how the two things grow. The effect grows with n: 0.008 * n extra flips. The noise grows only with the square root of n. So the effect wins in the end, but slowly:"
+                },
+                {
+                  "type": "code",
+                  "text": "flips        extra from 0.8%    one spread of luck\n100                0.8                 5\n1,000              8                  15.8\n10,000            80                  50\n100,000          800                 158"
+                },
+                {
+                  "type": "p",
+                  "text": "At 1,000 flips, the noise is still twice as big as the thing you're looking for. The two cross at about 3,900 flips. For the effect to reach 2 spreads you need 15,625. And that only gives you an even chance of getting past 2. To have a good chance, about 80%, you need roughly 30,000."
+                },
+                {
+                  "type": "p",
+                  "text": "There's a rule hiding in it. To see an effect half as big, you need four times the data."
+                },
+                {
+                  "type": "h",
+                  "text": "The same sum for your models"
+                },
+                {
+                  "type": "p",
+                  "text": "This isn't only about coins. \"Which of my two models is better?\" is a coin problem."
+                },
+                {
+                  "type": "p",
+                  "text": "Say models A and B are tested on the same examples. On most of them, both are right or both are wrong. Those tell you nothing. Look only at the ones where they disagree. If the models are equally good, each disagreement is a fair coin flip."
+                },
+                {
+                  "type": "p",
+                  "text": "Suppose they disagree on 40 examples, and A wins 24 to 16. The expected split is 20-20, and the spread is sqrt(40) / 2 = 3.2. A is 4 above, so 1.3 spreads. Luck does that quite often. You can't say that A is better."
+                },
+                {
+                  "type": "p",
+                  "text": "If it were 240 to 160, the percentage would be the same. But now the spread is 10 and A is 40 above. That is 4 spreads, and it's real."
+                },
+                {
+                  "type": "p",
+                  "text": "Same percentage, opposite conclusion. Next time you see one model beat another by 0.5%, don't ask how big the gap is. Ask how many coins were flipped."
+                },
+                {
+                  "type": "h",
+                  "text": "The Bayesian way to say it"
+                },
+                {
+                  "type": "p",
+                  "text": "The authors used a different language. They asked how much better \"slightly biased\" explains the data than \"fair\". For one flip that lands on the same side, a coin with 50.8% explains it 0.508 / 0.5 = 1.016 times as well. For one that lands the other way, it's 0.492 / 0.5 = 0.984 times."
+                },
+                {
+                  "type": "p",
+                  "text": "Each flip barely moves you. But you multiply. After 100 flips with 51 on the same side, the total is 1.02. You've learned nothing. After all 350,757, my multiplication gives about 1 followed by 18 zeros."
+                },
+                {
+                  "type": "p",
+                  "text": "It's 350,757 tiny whispers, nearly all of them useless alone, and together they are a shout."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-garbo",
+          "kind": "Long read",
+          "tint": "",
+          "title": "He ran 27 spies in Britain. None of them existed.",
+          "summary": "The British turned him away, so he became a German spy and made everything up. Then Hitler believed him about D-Day.",
+          "source": "MI5, and Wikipedia on Juan Pujol García",
+          "url": "https://www.mi5.gov.uk/agent-garbo",
+          "minutes": 10,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 159 140 L 44 56",
+              "c": "red",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 140 L 120 40",
+              "c": "red",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 140 L 198 40",
+              "c": "red",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 140 L 274 56",
+              "c": "red",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 140 L 36 128",
+              "c": "red",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 140 L 282 128",
+              "c": "red",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 27,
+              "y": 24,
+              "w": 34,
+              "h": 26,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 14,
+              "y": 46,
+              "w": 60,
+              "h": 9,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 103,
+              "y": 8,
+              "w": 34,
+              "h": 26,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 90,
+              "y": 30,
+              "w": 60,
+              "h": 9,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 181,
+              "y": 8,
+              "w": 34,
+              "h": 26,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 168,
+              "y": 30,
+              "w": 60,
+              "h": 9,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 257,
+              "y": 24,
+              "w": 34,
+              "h": 26,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 244,
+              "y": 46,
+              "w": 60,
+              "h": 9,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 19,
+              "y": 96,
+              "w": 34,
+              "h": 26,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 6,
+              "y": 118,
+              "w": 60,
+              "h": 9,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 265,
+              "y": 96,
+              "w": 34,
+              "h": 26,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 252,
+              "y": 118,
+              "w": 60,
+              "h": 9,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 122,
+              "r": 24,
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 112 196 C 112 138 206 138 206 196 Z",
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 135,
+              "y": 100,
+              "w": 48,
+              "h": 9,
+              "r": 4,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 143,
+              "y": 82,
+              "w": 32,
+              "h": 22,
+              "r": 6,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 60,
+              "y": 184,
+              "w": 198,
+              "h": 14,
+              "r": 4,
+              "c": "ink"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Early in the Second World War, British codebreakers noticed something alarming. They were reading secret German messages, and the messages quoted a spy. He was somewhere in Britain. He had agents. He was sending long, detailed reports to Madrid, and nobody in London had any idea who he was."
+            },
+            {
+              "type": "p",
+              "text": "MI5, the British security service, started a full-scale hunt for him."
+            },
+            {
+              "type": "p",
+              "text": "They didn't find him, because he wasn't in Britain. He had never been to Britain. He was sitting in Portugal with a tourist guide, a railway timetable and a very good imagination. And he was on their side."
+            },
+            {
+              "type": "h",
+              "text": "The man nobody wanted"
+            },
+            {
+              "type": "p",
+              "text": "Juan Pujol was born in Barcelona in 1912. He studied chicken farming. He managed a cinema. When the Spanish Civil War came, he managed to serve in both armies, and later claimed that he never fired a shot for either. He came out of it hating fascists and communists about equally."
+            },
+            {
+              "type": "p",
+              "text": "When the Second World War began, he decided that he had to do something for Britain. So he went to the British in Madrid and offered to be a spy."
+            },
+            {
+              "type": "p",
+              "text": "They weren't interested. He tried again. They still weren't. In all, he and his wife Araceli made three attempts, and the door stayed shut."
+            },
+            {
+              "type": "p",
+              "text": "Most people would have gone home. Pujol had a different thought. The British didn't need a man off the street. But they might want a man who was already a German spy."
+            },
+            {
+              "type": "p",
+              "text": "So he became one."
+            },
+            {
+              "type": "p",
+              "text": "He invented a character: a Spanish official, mad about Hitler, who often travelled to London. He got hold of a false diplomatic passport to match. German intelligence in Madrid liked him very much. They trained him and gave him invisible ink, a codebook and £600. Go to England, they said, and recruit some agents."
+            },
+            {
+              "type": "p",
+              "text": "He said goodbye and went to Lisbon."
+            },
+            {
+              "type": "h",
+              "text": "A country made of paper"
+            },
+            {
+              "type": "p",
+              "text": "From there, he began writing letters from \"London\"."
+            },
+            {
+              "type": "p",
+              "text": "Everything in them was built from things you could find in a library. He had a guidebook to Britain, some reference books, magazines and the newsreels at the cinema. He described ships he hadn't seen in ports he couldn't have described if you had asked him one more question."
+            },
+            {
+              "type": "p",
+              "text": "It nearly went wrong all the time. British money in those days was a jungle, with twelve pence in a shilling and twenty shillings in a pound. Pujol couldn't add up his own expenses. So he listed every item and told the Germans he'd send the total later."
+            },
+            {
+              "type": "p",
+              "text": "Then came the wine. He reported that he had a contact in Glasgow, and explained that there were men there who \"would do anything for a litre of wine\". Anyone who had spent an evening in Glasgow might have wondered about that. It was a city of beer and whisky, and nobody there ordered anything by the litre."
+            },
+            {
+              "type": "p",
+              "text": "In Madrid, nobody noticed. They had never been to Glasgow either."
+            },
+            {
+              "type": "p",
+              "text": "He began to add agents. If a report turned out to be wrong, it was useful to have somebody to blame. So he made up a person, gave him a job and a town, and let him make the mistake."
+            },
+            {
+              "type": "p",
+              "text": "Then he reported a large convoy that didn't exist, and the German navy spent real effort hunting for it. In London, this changed everything. Whoever this man was, the Germans believed him. That was worth more than a squadron."
+            },
+            {
+              "type": "p",
+              "text": "At about the same time, contact was finally made. An American naval officer in Lisbon listened to the story and passed it on. In April 1942, Pujol was brought to England. He saw the country he had been describing for months."
+            },
+            {
+              "type": "h",
+              "text": "The best actor in the world"
+            },
+            {
+              "type": "p",
+              "text": "At first his codename was Bovril, after a beef drink. Then an officer renamed him Garbo, after the film star Greta Garbo, because he was \"the best actor in the world\"."
+            },
+            {
+              "type": "p",
+              "text": "He was put together with Tomás Harris, an MI5 officer who spoke Spanish and had just as much imagination. The official history later called it \"one of those rare partnerships between two exceptionally gifted men\". They sat in an office and wrote a novel together. It had only one group of readers, and they had to believe every word."
+            },
+            {
+              "type": "p",
+              "text": "By 1944 the novel had 27 characters. There was a Venezuelan in Glasgow with money of his own. There was a talkative American sergeant. There was a group in Swansea with the splendid name Brothers of the Aryan World Order. Each had a life story, habits and a way of talking. None of them existed. The Germans paid for all of them."
+            },
+            {
+              "type": "p",
+              "text": "The letters went on and on. There were 315 of them, about 2,000 words each. That adds up to more than 600,000 words, longer than War and Peace."
+            },
+            {
+              "type": "p",
+              "text": "The characters had troubles, too. One of them lived near Liverpool, where a big fleet was about to gather. He'd have to see it, and he'd have to report it. So he fell ill at a very convenient moment. Later, he died. MI5 had a death notice printed in a local newspaper, and Garbo sent it on. The Germans agreed to pay a pension to the widow."
+            },
+            {
+              "type": "p",
+              "text": "There was no widow. There had never been a husband."
+            },
+            {
+              "type": "h",
+              "text": "How to be right and useless"
+            },
+            {
+              "type": "p",
+              "text": "You might think that a double agent's job is to tell lies. Mostly it isn't. Somebody who tells only lies is soon found out. The art is in telling the truth in a way that does no harm."
+            },
+            {
+              "type": "p",
+              "text": "In November 1942 the Allies landed in North Africa. Shortly before, one of Garbo's agents saw a convoy leave the River Clyde, painted in Mediterranean colours. Garbo wrote it all down and posted it. It was true, it was important, and the postmark showed that he had sent it in time."
+            },
+            {
+              "type": "p",
+              "text": "The British made sure that the letter was delayed. It reached Madrid too late to be of any use."
+            },
+            {
+              "type": "p",
+              "text": "The Germans weren't angry. They were impressed. They wrote back that they were sorry the reports had come too late, but that they were \"magnificent\"."
+            },
+            {
+              "type": "p",
+              "text": "That trick was the heart of the whole thing. Each true report that came too late cost the Allies nothing. And each one was a deposit in a bank account of trust. Garbo saved for two years. Then he spent it all in one week."
+            },
+            {
+              "type": "h",
+              "text": "The night nobody answered"
+            },
+            {
+              "type": "p",
+              "text": "In January 1944 the Germans told Garbo that they expected an invasion of Europe, and asked him to keep his eyes open. He did. Over the next months he sent more than 500 radio messages, about four a day."
+            },
+            {
+              "type": "p",
+              "text": "Now the Allies did something daring. They let Garbo warn the enemy about D-Day itself."
+            },
+            {
+              "type": "p",
+              "text": "The plan was for him to send the news at three in the morning on 6 June, a few hours before the first soldiers reached the beaches. It would be too late for the Germans to do much with it. But afterwards they would remember that Garbo had told them."
+            },
+            {
+              "type": "p",
+              "text": "He asked Madrid to stay by the radio that night. At three o'clock, the message went out. There was no reply. The operator in Madrid wasn't there."
+            },
+            {
+              "type": "p",
+              "text": "Hours later, when someone finally answered, the invasion was well under way. Garbo could now add even more true details, since they were worthless. And he could be furious. He had risked everything for them, and nobody had been listening. \"I cannot accept excuses or negligence,\" he told them."
+            },
+            {
+              "type": "h",
+              "text": "One message"
+            },
+            {
+              "type": "p",
+              "text": "Three days later came the message that all of it had been for."
+            },
+            {
+              "type": "p",
+              "text": "The landings in Normandy were real, and they hung by a thread. If the Germans rushed their best divisions there, the Allies might be thrown back into the sea. So Garbo wrote a very long report. He had gathered his agents together, he said, and compared their notes. There were still huge forces in the south-east of England that hadn't moved. General Patton had an army group of eleven divisions there, about 150,000 men. Not one of them had been used in Normandy."
+            },
+            {
+              "type": "p",
+              "text": "So Normandy was a trick. The real attack was still to come, further north, at the Pas de Calais."
+            },
+            {
+              "type": "p",
+              "text": "Patton was real. His army group was not. The Allies had been building it for months out of false radio traffic and stories. Garbo said that there were 75 divisions in Britain. In fact there were about 50."
+            },
+            {
+              "type": "p",
+              "text": "The report went all the way up to Hitler. And the divisions stayed where they were. All through July and August, the Germans kept two armoured divisions and 19 infantry divisions near Calais, waiting for an army that didn't exist. Two months after D-Day, there were more German troops there than on the day itself."
+            },
+            {
+              "type": "p",
+              "text": "Garbo wasn't the only reason. There were other double agents, and a huge plan around them. But after the war, 62 of his reports were found quoted in the summaries of the German high command."
+            },
+            {
+              "type": "h",
+              "text": "Two medals"
+            },
+            {
+              "type": "p",
+              "text": "On 29 July 1944, Germany gave its best agent in England the Iron Cross for his \"extraordinary services\". It was normally for soldiers at the front, and it needed Hitler's personal approval."
+            },
+            {
+              "type": "p",
+              "text": "Before the end of that year, Britain gave the same man an MBE for deceiving the people who had given him the first one. Very few people in that war were decorated by both sides."
+            },
+            {
+              "type": "p",
+              "text": "There was a price, and he wasn't the only one who paid it. Araceli had helped to start it all. In London she was lonely, she spoke no English, and MI5 kept her away from other Spaniards. At one point she threatened to go to the Spanish embassy and tell everything. Garbo's answer was one more piece of theatre. He and MI5 pretended that he had been put in prison because of her, until she signed a promise. It worked. It isn't a pleasant thing to read."
+            },
+            {
+              "type": "h",
+              "text": "One last lie"
+            },
+            {
+              "type": "p",
+              "text": "After the war, Pujol was afraid that surviving Nazis would come looking for him. So he used the method he knew best. He went to Angola, and in 1949 the news came that he had died there of malaria."
+            },
+            {
+              "type": "p",
+              "text": "In fact he had moved to Venezuela, where he ran a bookshop and gift shop. For more than thirty years, even his first wife and their children believed that he was dead."
+            },
+            {
+              "type": "p",
+              "text": "A writer named Nigel West didn't quite believe it. He had been asking about Garbo since 1971, but nobody would tell him the real name. In 1984 a retired officer finally did. West had an assistant ring up every J. García in the Barcelona telephone book, one after another, until a nephew answered."
+            },
+            {
+              "type": "p",
+              "text": "On 6 June 1984, forty years after D-Day, an old man walked on the beaches of Normandy. By his own account, he had never fired a shot in any war. He had invented 27 people, and fought with those."
+            },
+            {
+              "type": "link",
+              "text": "MI5's own account of Garbo",
+              "url": "https://www.mi5.gov.uk/agent-garbo"
+            },
+            {
+              "type": "check",
+              "text": "Why did the British let Garbo send true reports, even about D-Day?",
+              "answer": "True reports that arrive too late do no damage, but they build trust. That trust made the Germans believe the one big lie that mattered: that Normandy was only a diversion."
+            },
+            {
+              "type": "try",
+              "text": "Play it with friends. One person is secretly a double agent. Each round, everyone sees one card and reports whether it's red or black, and the card is then shown. In round six, the report decides the game. When should the double agent lie? Play a few times and see how early trust gets built, and how it gets spent."
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: how much is a true report worth?",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Garbo's masters earned trust with true reports. Can we measure trust? Yes, with one rule that you've probably met as Bayes' theorem. This version of it is easier to carry around in your head. And it shows the exact mistake that the Germans made."
+                },
+                {
+                  "type": "h",
+                  "text": "The picture first"
+                },
+                {
+                  "type": "p",
+                  "text": "Imagine a pair of scales. On the left pan sits \"he is honest\". On the right sits \"he is a double agent\". Before any reports, you put some weights on, based on what you believe about spies in general. That's the prior."
+                },
+                {
+                  "type": "p",
+                  "text": "Then a report comes in, and it turns out to be true. Which way do the scales tip? Honest agents send true reports. But so do clever double agents. So the question isn't \"is this what an honest agent would do?\" It is \"how much more often would an honest agent do this than a double agent?\""
+                },
+                {
+                  "type": "p",
+                  "text": "That ratio is the weight of the evidence. If both would do it equally often, it weighs nothing, however impressive it looks."
+                },
+                {
+                  "type": "h",
+                  "text": "Numbers for a German officer"
+                },
+                {
+                  "type": "p",
+                  "text": "All of the numbers in this section are mine, made up to be reasonable. Nobody measured them."
+                },
+                {
+                  "type": "p",
+                  "text": "Say you're the officer in Madrid. You know that agents often get caught and turned. So before the first report, you give him a 1 in 5 chance of being honest. As odds, that is 1 to 4, or 0.25."
+                },
+                {
+                  "type": "p",
+                  "text": "Now the reports. You believe that an honest agent gets things right 95% of the time. You think that a double agent sends a true report 30% of the time, because he has to throw you something now and then."
+                },
+                {
+                  "type": "code",
+                  "text": "weight of a true report = 0.95 / 0.30 = 3.17"
+                },
+                {
+                  "type": "p",
+                  "text": "The rule for updating is a single multiplication:"
+                },
+                {
+                  "type": "code",
+                  "text": "new odds = old odds * weight"
+                },
+                {
+                  "type": "p",
+                  "text": "That is all of Bayes' theorem. Old odds are the prior, the weight is the ratio of the two likelihoods, and new odds are the posterior. To turn odds back into a probability, divide by odds + 1."
+                },
+                {
+                  "type": "h",
+                  "text": "Three good reports"
+                },
+                {
+                  "type": "code",
+                  "text": "start                 odds 0.25     20% honest\nafter true report 1   odds 0.79     44% honest\nafter true report 2   odds 2.51     71% honest\nafter true report 3   odds 7.94     89% honest"
+                },
+                {
+                  "type": "p",
+                  "text": "Do the first one by hand. 0.25 * 3.17 = 0.79. As a probability, 0.79 / 1.79 = 0.44."
+                },
+                {
+                  "type": "p",
+                  "text": "In three letters, you have gone from doubt to near certainty. After six, you'd be at 99.6%. And each of these reports came too late to help you. You noticed that, of course. You just didn't think it mattered."
+                },
+                {
+                  "type": "h",
+                  "text": "Why one lie doesn't hurt"
+                },
+                {
+                  "type": "p",
+                  "text": "Now he reports a convoy, and it doesn't exist. Say an honest agent makes a mistake like that with a chance of 30% on a hard question, and a double agent with a chance of 60%. The weight is 0.30 / 0.60 = 0.5. The odds are halved."
+                },
+                {
+                  "type": "code",
+                  "text": "lie comes after three true reports    7.94 * 0.5 = 3.97     80% honest\nlie comes first                       0.25 * 0.5 = 0.125    11% honest"
+                },
+                {
+                  "type": "p",
+                  "text": "It's the same lie with the same weight. But after three true reports you still trust him at 80%. If it had come first, you would have dropped him."
+                },
+                {
+                  "type": "p",
+                  "text": "The order doesn't matter to the maths. All four reports together give the same answer, whichever comes first. It matters to people, because you'd have stopped reading after the first one."
+                },
+                {
+                  "type": "p",
+                  "text": "This is why Garbo had to save up. Trust in odds is like money in a bank. Lies are withdrawals."
+                },
+                {
+                  "type": "h",
+                  "text": "Adding instead of multiplying"
+                },
+                {
+                  "type": "p",
+                  "text": "Take logarithms, and the multiplications turn into sums. Use base 2, so that +1 means \"the odds double\":"
+                },
+                {
+                  "type": "code",
+                  "text": "prior           log2(0.25)  =  -2.00\ntrue report     log2(3.17)  =  +1.66   each\nfalse convoy    log2(0.50)  =  -1.00\n\n-2.00 + 1.66 + 1.66 + 1.66 - 1.00 = +1.99"
+                },
+                {
+                  "type": "p",
+                  "text": "And 2 to the power 1.99 is 3.97, as before."
+                },
+                {
+                  "type": "p",
+                  "text": "You know this shape. A starting number, plus a contribution from each piece of evidence, and then a squash into a probability. It is logistic regression. The bias is the prior and each weight is a log ratio. It is also Naive Bayes, which you get when you assume that the pieces of evidence are independent. A German officer with a notebook was running a classifier."
+                },
+                {
+                  "type": "h",
+                  "text": "The mistake"
+                },
+                {
+                  "type": "p",
+                  "text": "Now look again at what he left out. The report was true. It was also late."
+                },
+                {
+                  "type": "p",
+                  "text": "He ought to have asked for the weight of both together. An honest spy's letters are sometimes late. Say 30% of the time. But for a double agent, true and important reports are nearly always late, since that's the only safe way to send them. Say 90%."
+                },
+                {
+                  "type": "code",
+                  "text": "honest:         true and late = 0.95 * 0.30 = 0.285\ndouble agent:   true and late = 0.30 * 0.90 = 0.270\n\nweight = 0.285 / 0.270 = 1.06"
+                },
+                {
+                  "type": "p",
+                  "text": "The weight has fallen from 3.17 to 1.06. A report like that says almost nothing. After three of them, the odds go from 0.25 to 0.29, and he is 23% honest. You are back where you began."
+                },
+                {
+                  "type": "code",
+                  "text": "                      ignoring \"late\"    counting \"late\"\nafter three reports        89%                23%"
+                },
+                {
+                  "type": "p",
+                  "text": "The reports are the same, and so is the arithmetic. The only difference is one question: how often would a double agent do exactly this?"
+                },
+                {
+                  "type": "p",
+                  "text": "The British trick was to make the evidence look heavy when it was nearly weightless. The Germans saw \"true\" and felt impressed. They saw \"late\" and thought it was bad luck."
+                },
+                {
+                  "type": "h",
+                  "text": "The second mistake: 27 friends"
+                },
+                {
+                  "type": "p",
+                  "text": "There's a deeper problem. At the end, the big lie seemed to be confirmed by many agents. An officer could multiply: ten agents, each with a weight of 3, gives 3 to the power 10. That's 59,049 to 1. Who could doubt it?"
+                },
+                {
+                  "type": "p",
+                  "text": "But you may only multiply when the sources are independent. These all had the same source, a man at a desk in London. If you know one, you know them all. Ten copies of a report weigh the same as one."
+                },
+                {
+                  "type": "p",
+                  "text": "Naive Bayes has the same weakness. Give it the same feature ten times and it'll count it ten times, and become wildly sure of itself. That's why its probabilities are often too close to 0 or 1, even when its choices are good."
+                },
+                {
+                  "type": "h",
+                  "text": "Take it with you"
+                },
+                {
+                  "type": "p",
+                  "text": "Whenever something convinces you, ask two things. First: would I be seeing this even if the opposite were true? If so, it weighs little. A model that gets 95% when 95% of the examples belong to one class is in the same position as Garbo's late letters."
+                },
+                {
+                  "type": "p",
+                  "text": "Second: are these really separate witnesses, or one witness with many hats?"
+                },
+                {
+                  "type": "p",
+                  "text": "The Germans had hundreds of letters full of evidence. What they never had was a good answer to either question."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "items": [
         {
