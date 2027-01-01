@@ -2,6 +2,2876 @@
   "version": 1,
   "days": [
     {
+      "date": "2027-01-01",
+      "items": [
+        {
+          "id": "2027-01-01-copiale",
+          "kind": "ML paper",
+          "tint": "",
+          "title": "105 pages of code, and a secret society of eyes",
+          "summary": "For over 260 years nobody could read this little book. A computer's guess was almost useless, and that faint hint was enough to open it.",
+          "source": "Knight, Megyesi and Schaefer, 2011",
+          "url": "https://aclanthology.org/W11-1202/",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "fill",
+              "d": "M 159 52 C 120 24 60 24 14 40 L 14 184 C 60 168 120 168 159 194 C 198 168 258 168 304 184 L 304 40 C 258 24 198 24 159 52 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 159 64 C 122 38 66 38 26 50 L 26 168 C 66 156 122 156 159 180 C 196 156 252 156 292 168 L 292 50 C 252 38 196 38 159 64 Z",
+              "c": "white"
+            },
+            {
+              "t": "fill",
+              "d": "M 76 110 Q 159 40 242 110 Q 159 180 76 110 Z",
+              "c": "ink"
+            },
+            {
+              "t": "fill",
+              "d": "M 92 110 Q 159 54 226 110 Q 159 166 92 110 Z",
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 110,
+              "r": 27,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 110,
+              "r": 12,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 42 66 L 58 66",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 50 58 L 50 86",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 82,
+              "y": 68,
+              "r": 9,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 82,
+              "y": 68,
+              "r": 4,
+              "c": "white"
+            },
+            {
+              "t": "fill",
+              "d": "M 40 148 L 50 128 L 60 148 Z",
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 78 134 L 92 148",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 92 134 L 78 148",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 226 76 L 236 56 L 246 76 Z",
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 264 58 L 280 74",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 280 58 L 264 74",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 236,
+              "y": 142,
+              "r": 9,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 236,
+              "y": 142,
+              "r": 4,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 262 140 L 280 140",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 271 130 L 271 152",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Somebody in Germany, in the 1700s, filled 105 pages with neat handwriting that nobody else could read. There are about 75,000 characters. Some are ordinary Roman letters. Others are triangles, squiggles and dotted things. There are no spaces between words. The only plain text in the whole book is an owner's note, \"Philipp 1866\", and two words at the end: \"Copiales 3\"."
+            },
+            {
+              "type": "p",
+              "text": "In 2011 three people set out to read it. Kevin Knight worked on machine translation in California. Beáta Megyesi and Christiane Schaefer were language experts at Uppsala in Sweden. They typed up 16 pages by hand, using about 90 different symbols, and gave them to a computer."
+            },
+            {
+              "type": "h",
+              "text": "The program that reads without a key"
+            },
+            {
+              "type": "p",
+              "text": "Here is the puzzle the computer faced. If you knew what each symbol meant, you could read the text. If you could read the text, you could work out what each symbol meant. You have neither."
+            },
+            {
+              "type": "p",
+              "text": "The way out is a method called expectation-maximization, or EM. It starts with a random key, which is nonsense. Then it repeats two steps."
+            },
+            {
+              "type": "p",
+              "text": "Step one: pretend the key is right, and guess the hidden text. Don't commit, though. Say \"this symbol is 60% likely to be an N, 30% an R\". Step two: pretend those guesses are right, and work out a new key by counting. A symbol that was 60% N counts as 0.6 of an N."
+            },
+            {
+              "type": "p",
+              "text": "Why does going round in circles lead anywhere? Because one thing isn't a guess. The program knows how real languages behave. In German, a C is very often followed by an H. A key that gives likely letter pairs scores a little better, so each round leans that way, and the guesses slowly pull each other into place."
+            },
+            {
+              "type": "p",
+              "text": "If you have met k-means, this is its softer cousin. K-means puts every point in exactly one pile, then moves the centres. EM lets a point belong 60% to one pile and 40% to another."
+            },
+            {
+              "type": "h",
+              "text": "It didn't work"
+            },
+            {
+              "type": "p",
+              "text": "The team's first theory was sensible and wrong. They thought the Roman letters held the message, and the strange symbols were there to confuse people. They threw the symbols away and ran the attack for German, English, Latin and about forty other languages. Nothing stood out."
+            },
+            {
+              "type": "p",
+              "text": "Next they tried the whole text, and let several symbols stand for the same letter. The program printed nonsense again. But in the scores there was a tiny lead for one language. The paper calls it a \"very slight numerical preference for German\"."
+            },
+            {
+              "type": "p",
+              "text": "That was the crack in the wall. A human took over from there. One pair of symbols nearly always came together, just like C and H in German. Write CH there, and a third symbol became T, and then the next letter fell, and the next."
+            },
+            {
+              "type": "h",
+              "text": "Sort the symbols into piles"
+            },
+            {
+              "type": "p",
+              "text": "One more trick sped things up. For each symbol, they counted which symbols came just before it and just after it. Symbols with similar neighbours were grouped together."
+            },
+            {
+              "type": "p",
+              "text": "All the letters wearing a little hat, like â and ê, landed in one group. So when one of them turned out to mean E, the others probably did too. They did. In all, seven different symbols mean E, which hides the most common letter in German."
+            },
+            {
+              "type": "p",
+              "text": "And the plain Roman letters, the ones that looked like the message? They were the decoys. The team had started by throwing away the message and keeping the noise."
+            },
+            {
+              "type": "h",
+              "text": "What the book said"
+            },
+            {
+              "type": "p",
+              "text": "The first 16 pages describe a ceremony for joining a secret society. It called itself an order of oculists, people of the eye, and it was based in Wolfenbüttel. The candidate must promise to keep quiet about its secrets."
+            },
+            {
+              "type": "p",
+              "text": "Eight large symbols were never solved in the paper. The authors think each one stands for a whole name, of a person or a group."
+            },
+            {
+              "type": "p",
+              "text": "So the computer never gave them the answer. It gave them a slightly better score for one language out of many, and they knew what to do with it."
+            },
+            {
+              "type": "check",
+              "text": "In EM, the first key is random, so the first guesses are rubbish. Why don't they stay rubbish?",
+              "answer": "Because something in the problem is real: the habits of the language. Each round keeps the guesses that fit those habits a little better than the rest, and the next key is counted from them. If you took the language model away, there would be nothing to pull the guesses anywhere."
+            },
+            {
+              "type": "try",
+              "text": "Take a paragraph of English, about 300 letters, and swap every letter using a random key. Count the letters in Python and guess which symbol is E. Then look at which symbols come in pairs. See how far you get in 30 minutes by hand, before you open the program below."
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: how to sort things when the labels are gone",
+              "minutes": 11,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "EM looks like magic until you see it as something you may already know with one part missing. So start with the version where nothing is missing."
+                },
+                {
+                  "type": "h",
+                  "text": "When you have the labels"
+                },
+                {
+                  "type": "p",
+                  "text": "Suppose an old book was copied by two scribes. One writes narrow letters, the other writes wide ones. I made up six letters and their widths in millimetres:"
+                },
+                {
+                  "type": "code",
+                  "text": "x = 2, 3, 4, 6, 8, 9"
+                },
+                {
+                  "type": "p",
+                  "text": "If someone told you that the first three came from scribe 1 and the last three from scribe 2, you would be done in a second. Scribe 1's average is 3. Scribe 2's average is 7.67. This is Gaussian discriminant analysis, GDA: one bell curve per class, and each curve sits at the average of its own points."
+                },
+                {
+                  "type": "p",
+                  "text": "Now someone rubs out the labels. You have six widths and no idea who wrote what. That is the whole difference between GDA and EM."
+                },
+                {
+                  "type": "h",
+                  "text": "Step one: who probably wrote it?"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess two averages, badly. Say scribe 1 sits at 2 and scribe 2 sits at 6. Keep the spread fixed at 2 mm for both, and assume each scribe wrote half the letters. We can loosen those later."
+                },
+                {
+                  "type": "p",
+                  "text": "Take the letter that is 3 mm wide. How well does each scribe explain it? The height of a bell curve depends on the distance to its centre, squared:"
+                },
+                {
+                  "type": "code",
+                  "text": "scribe 1:  (3 - 2)^2 / (2 * 2^2) = 1/8 = 0.125    e^-0.125 = 0.8825\nscribe 2:  (3 - 6)^2 / (2 * 2^2) = 9/8 = 1.125    e^-1.125 = 0.3247"
+                },
+                {
+                  "type": "p",
+                  "text": "Everything else in the formula is the same for both, so it cancels. Divide each by the total:"
+                },
+                {
+                  "type": "code",
+                  "text": "scribe 1:  0.8825 / (0.8825 + 0.3247) = 0.731\nscribe 2:  0.3247 / (0.8825 + 0.3247) = 0.269"
+                },
+                {
+                  "type": "p",
+                  "text": "So this letter is 73% scribe 1's. That is Bayes' rule, and it is the same step GDA uses to classify a new point. The two halves of the prior cancelled because they were equal."
+                },
+                {
+                  "type": "p",
+                  "text": "These shares are called responsibilities. Do all six letters and you get a table, R (6 x 2), with one row per letter and one column per scribe:"
+                },
+                {
+                  "type": "code",
+                  "text": "width   scribe 1   scribe 2\n  2      0.881      0.119\n  3      0.731      0.269\n  4      0.500      0.500\n  6      0.119      0.881\n  8      0.018      0.982\n  9      0.007      0.993"
+                },
+                {
+                  "type": "p",
+                  "text": "Every row adds up to 1. Look at the letter with width 4. It is exactly halfway between 2 and 6, so it is split down the middle. K-means would have to flip a coin here."
+                },
+                {
+                  "type": "h",
+                  "text": "Step two: count with fractions"
+                },
+                {
+                  "type": "p",
+                  "text": "Now pretend the table is the truth. With real labels, scribe 1's average was \"add up his letters, divide by how many he wrote\". With fractions you do the same, and each letter counts for as much as he owns of it."
+                },
+                {
+                  "type": "p",
+                  "text": "How many letters did scribe 1 write? Add his column:"
+                },
+                {
+                  "type": "code",
+                  "text": "N1 = 0.881 + 0.731 + 0.500 + 0.119 + 0.018 + 0.007 = 2.256"
+                },
+                {
+                  "type": "p",
+                  "text": "What do their widths add up to, each counted by its share?"
+                },
+                {
+                  "type": "code",
+                  "text": "0.881*2 + 0.731*3 + 0.500*4 + 0.119*6 + 0.018*8 + 0.007*9 = 6.87"
+                },
+                {
+                  "type": "p",
+                  "text": "Keeping more digits, it is 6.874. So his new average is 6.874 / 2.256 = 3.05. Scribe 2 gets the rest: 25.126 / 3.744 = 6.71. In one round the guesses moved from 2 and 6 to 3.05 and 6.71."
+                },
+                {
+                  "type": "p",
+                  "text": "Then go back to step one with the new averages. Here is the run:"
+                },
+                {
+                  "type": "code",
+                  "text": "round   scribe 1   scribe 2\n  0       2.00       6.00\n  1       3.05       6.71\n  2       3.34       7.09\n  3       3.43       7.27\n end      3.47       7.40"
+                },
+                {
+                  "type": "p",
+                  "text": "K-means on the same six numbers ends at 3.00 and 7.67. EM's two averages sit closer together. That isn't a mistake. With a spread as wide as 2 mm, the 4 and the 6 really could have come from either scribe, so each one pulls a little on both averages."
+                },
+                {
+                  "type": "p",
+                  "text": "What if the spread is small? Put 0.5 in place of 2 and, with centres at 2 and 6, every letter except the one exactly in the middle goes to 100% or 0%. So k-means is EM with the doubt squeezed out."
+                },
+                {
+                  "type": "h",
+                  "text": "The same thing with matrices"
+                },
+                {
+                  "type": "p",
+                  "text": "Real data has more than one number per item. Say you also measure the slant of each letter. Then X is (6 x 2): six letters, two measurements. And M, the averages, is (2 x 2): one row per scribe, one column per measurement."
+                },
+                {
+                  "type": "p",
+                  "text": "Written with sums, one entry of M is:"
+                },
+                {
+                  "type": "code",
+                  "text": "M[k, j] = sum over i of R[i, k] * X[i, j],   divided by N[k]"
+                },
+                {
+                  "type": "p",
+                  "text": "To see why that is a matrix product, shrink it to two letters and write every term out. R is (2 x 2), X is (2 x 2):"
+                },
+                {
+                  "type": "code",
+                  "text": "M[1,1] * N[1] = R[1,1]*X[1,1] + R[2,1]*X[2,1]\nM[1,2] * N[1] = R[1,1]*X[1,2] + R[2,1]*X[2,2]\nM[2,1] * N[2] = R[1,2]*X[1,1] + R[2,2]*X[2,1]\nM[2,2] * N[2] = R[1,2]*X[1,2] + R[2,2]*X[2,2]"
+                },
+                {
+                  "type": "p",
+                  "text": "Read the first line. It goes down column 1 of R, and down column 1 of X. A matrix product goes along a row of the first and down a column of the second. So R has to be turned on its side first, and that is the whole reason for the T:"
+                },
+                {
+                  "type": "code",
+                  "text": "N = R.sum(axis=0)                  # (2,)\nM = (R.T @ X) / N[:, None]         # (2 x 6) @ (6 x 2) = (2 x 2)"
+                },
+                {
+                  "type": "p",
+                  "text": "The N[:, None] makes N a column, so that row k gets divided by N[k]. If you forget it, numpy divides column j by N[j] instead, and with two scribes and two measurements the shapes fit, so you get no error. Just wrong averages."
+                },
+                {
+                  "type": "h",
+                  "text": "Why does it never get worse?"
+                },
+                {
+                  "type": "p",
+                  "text": "This is the part that deserves an argument. We changed the averages using a table that came from the old averages. Why should that help?"
+                },
+                {
+                  "type": "p",
+                  "text": "Score a pair of averages by the log-likelihood: how probable are these six widths, if the scribes are like this? Higher is better. In our run it goes:"
+                },
+                {
+                  "type": "code",
+                  "text": "-14.796,  -14.020,  -13.898,  -13.878,  ...  -13.874"
+                },
+                {
+                  "type": "p",
+                  "text": "It climbs every time. Here is why, in a picture first. Imagine climbing a hill in fog. You can't see the hill, but at your feet you can build a smooth wooden ramp that never pokes above the ground, and that touches the ground exactly where you stand. Walk to the top of the ramp. The ground there is at least as high as the ramp, so you are now higher than before. Build a new ramp. Repeat."
+                },
+                {
+                  "type": "p",
+                  "text": "Step one of EM builds the ramp. Step two walks to its top."
+                },
+                {
+                  "type": "p",
+                  "text": "Now the formula. For one letter, call a1 the chance that scribe 1 was picked and wrote this width, and a2 the same for scribe 2. The letter's score is log(a1 + a2). The plus inside the log is the trouble. If it weren't there, the log would undo the exponential in the bell curve, and we'd have simple squares to deal with."
+                },
+                {
+                  "type": "p",
+                  "text": "So split it with any two shares r1 and r2 that add up to 1:"
+                },
+                {
+                  "type": "code",
+                  "text": "log(a1 + a2) = log( r1 * (a1/r1) + r2 * (a2/r2) )\n            >=  r1 * log(a1/r1) + r2 * log(a2/r2)"
+                },
+                {
+                  "type": "p",
+                  "text": "The second line holds because the log curve bends downwards. The log of an average is never below the average of the logs. Try 1 and 9: their average is 5, and log 5 is 1.61. The logs are 0 and 2.20, and their average is 1.10. Lower, as promised."
+                },
+                {
+                  "type": "p",
+                  "text": "The right-hand side is the ramp. When does it touch the ground? When there is nothing to average, because both things are equal: a1/r1 = a2/r2. That happens when r1 = a1 / (a1 + a2). Which is exactly the responsibility from step one. So step one wasn't just a reasonable guess. It is the one choice that makes the ramp touch."
+                },
+                {
+                  "type": "p",
+                  "text": "Check it with the 4 mm letter. At the old averages, 2 and 6, a1 and a2 are both 0.0605, and the shares are both 0.5. Move to the new averages, 3.05 and 6.71, and keep the old shares:"
+                },
+                {
+                  "type": "code",
+                  "text": "a1 = 0.0890   a2 = 0.0398\nground:  log(0.0890 + 0.0398)                      = -2.049\nramp:    0.5*log(0.0890/0.5) + 0.5*log(0.0398/0.5) = -2.128"
+                },
+                {
+                  "type": "p",
+                  "text": "The ramp is below the ground, as it must be. Add up all six letters and the first round looks like this:"
+                },
+                {
+                  "type": "code",
+                  "text": "standing at          -14.796\ntop of the ramp      -14.251\nground at that spot  -14.020"
+                },
+                {
+                  "type": "p",
+                  "text": "We aimed for -14.251 and got something even better for free."
+                },
+                {
+                  "type": "h",
+                  "text": "Why the top of the ramp is a weighted average"
+                },
+                {
+                  "type": "p",
+                  "text": "With the shares fixed, the only part of the ramp that depends on scribe 1's average m is:"
+                },
+                {
+                  "type": "code",
+                  "text": "- sum over i of  r[i] * (x[i] - m)^2 / (2 * 2^2)"
+                },
+                {
+                  "type": "p",
+                  "text": "Take the slope in m and set it to zero. The constant in front drops out:"
+                },
+                {
+                  "type": "code",
+                  "text": "sum of r[i] * (x[i] - m) = 0\nsum of r[i] * x[i]  =  m * sum of r[i]\nm = (sum of r[i] * x[i]) / (sum of r[i])"
+                },
+                {
+                  "type": "p",
+                  "text": "That is step two. No step size, no gradient descent. Each round jumps straight to the top of its ramp. It works because the ramp is made of simple squares, and the lowest point of a sum of squares is something you can write down."
+                },
+                {
+                  "type": "h",
+                  "text": "Loosening the rules"
+                },
+                {
+                  "type": "p",
+                  "text": "Nothing forces the spreads to stay at 2, or the shares at half. Each gets its own count with fractions. Scribe 1's share of the book is N1 / 6, which is 0.376 after the first round. His spread squared is the average squared distance from his new mean, with letters weighted by his column of R."
+                },
+                {
+                  "type": "p",
+                  "text": "Let everything move and the run ends at averages 3.00 and 7.64, with spreads 0.91 and 1.13 and nearly equal shares. That is very close to k-means. Once the spreads are free to shrink, the doubt about the 4 and the 6 mostly goes away."
+                },
+                {
+                  "type": "h",
+                  "text": "Two ways it goes wrong"
+                },
+                {
+                  "type": "p",
+                  "text": "It can get stuck. The ramp argument says you never go down. It doesn't say you reach the highest hill. Start both scribes at 4, and every letter is split half and half forever. Both averages go to 5.33 and stay there, with a score of -14.589. Start them at 9 and 2 and you get the good answer, only with the scribes' names swapped. So people run EM from many random starts and keep the best score."
+                },
+                {
+                  "type": "p",
+                  "text": "And it can cheat. Free spreads have a nasty hole. Put scribe 1 exactly on the 2 mm letter and let his spread shrink. The curve over that letter gets taller without limit. With a spread of 1 the score is -14.41. With 0.01 it is -11.71. With 0.001 it is -9.41, better than any sensible answer. The likelihood really does prefer a scribe who wrote one letter and nothing else."
+                },
+                {
+                  "type": "p",
+                  "text": "One cure is a prior: say beforehand that spreads near zero are unlikely, and maximise likelihood times prior. That is a MAP estimate, the same move that turns plain regression into ridge regression. Here it is what keeps the method from falling into a hole."
+                },
+                {
+                  "type": "h",
+                  "text": "Back to the secret book"
+                },
+                {
+                  "type": "p",
+                  "text": "In the cipher, the hidden thing isn't a scribe but a letter of German. The bell curves become a table: for each real letter, how often is it written with each symbol? Step two is then pure counting, like Naive Bayes, only with fractions."
+                },
+                {
+                  "type": "p",
+                  "text": "There is one new twist. The letters aren't independent, because each one depends on the one before. That is where the real information comes from. Here is one decision done by hand, with letter pairs I counted in English text. A symbol is either C or T, and the next letter is known to be H:"
+                },
+                {
+                  "type": "code",
+                  "text": "C:  0.0395 * 0.0835 = 0.0033      (how common C is, times C followed by H)\nT:  0.1042 * 0.2521 = 0.0263      (how common T is, times T followed by H)"
+                },
+                {
+                  "type": "p",
+                  "text": "So T gets 0.0263 / (0.0033 + 0.0263), or 89%. In German the answer would come out the other way, because there CH is everywhere. Same symbols, different language, different guess. That is how a faint preference for German can show up in the scores at all."
+                }
+              ]
+            },
+            {
+              "title": "Build it yourself: crack a cipher from nothing",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "I wanted to see whether EM can really read a message it has no key for. So I wrote a short story of 666 letters, took out the spaces, swapped every letter for a random symbol, and gave the program only the symbols."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: crack_cipher.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/crack_cipher.py"
+                },
+                {
+                  "type": "h",
+                  "text": "What the program is allowed to know"
+                },
+                {
+                  "type": "p",
+                  "text": "It needs to know how English behaves. You don't have to download anything for that, because every Python installation has a pile of English inside it: the help text. Run help() on a topic and that is where the words come from. It has about 368,000 letters."
+                },
+                {
+                  "type": "code",
+                  "text": "text = letters(\" \".join(topics.topics.values()))\nA = np.ones((26, 26))\nnp.add.at(A, (text[:-1], text[1:]), 1)"
+                },
+                {
+                  "type": "p",
+                  "text": "A is (26 x 26). Row Q, column U says how often U follows Q. It starts at 1 everywhere instead of 0, so that no pair is ever impossible. That is Laplace smoothing, and it matters: one zero in a long product kills the whole thing."
+                },
+                {
+                  "type": "p",
+                  "text": "This is odd English, full of words like \"iterator\". It works anyway."
+                },
+                {
+                  "type": "h",
+                  "text": "What it has to find"
+                },
+                {
+                  "type": "p",
+                  "text": "The key is a table too, B, with one row per real letter and one column per symbol. Row E says how often an E is written with each symbol. It starts out random."
+                },
+                {
+                  "type": "p",
+                  "text": "The two steps are the ones from the article. First guess the text, in percentages:"
+                },
+                {
+                  "type": "code",
+                  "text": "ahead[t] = (ahead[t-1] @ A) * B[:, code[t]]"
+                },
+                {
+                  "type": "p",
+                  "text": "In words: take your beliefs about the previous letter, push them through the habits of English, and multiply by how well each letter explains the symbol you see. That carries evidence from left to right. A second pass carries it from right to left, because the next letter tells you as much as the previous one. Multiply the two and every position has 26 percentages."
+                },
+                {
+                  "type": "p",
+                  "text": "Then rebuild the key by counting those percentages:"
+                },
+                {
+                  "type": "code",
+                  "text": "B[:, s] = sum of guess[t] over all places t where the symbol is s"
+                },
+                {
+                  "type": "p",
+                  "text": "Divide each row by its total, and go round again, 120 times. The program runs from 40 random keys side by side and keeps the one with the best score."
+                },
+                {
+                  "type": "h",
+                  "text": "Round 1: one symbol per letter"
+                },
+                {
+                  "type": "p",
+                  "text": "Here is the start of what came out, from nothing but symbols:"
+                },
+                {
+                  "type": "code",
+                  "text": "theondhoumeattheendofthelanefadbjenemptyforyearm\nandsobodyinthequllagecoulssaywhechindrendaredeach"
+                },
+                {
+                  "type": "p",
+                  "text": "The real text is \"the old house at the end of the lane had been empty for years, and nobody in the village could say why children dared each\". You can read it. And nobody told the program a single letter."
+                },
+                {
+                  "type": "p",
+                  "text": "With three different random ciphers, the best-scoring start had 81%, 86% and 85% of the letters right. Most of the common letters came out correct. Most of the mistakes were in rarer ones, such as W, K, V, P and X, which appear too few times in 666 letters to leave a clear habit. Once you see \"qullage\" you fix the V yourself. That is the same handover from machine to human as in 1700s German."
+                },
+                {
+                  "type": "h",
+                  "text": "Most starts fail"
+                },
+                {
+                  "type": "p",
+                  "text": "This surprised me more. Of the 40 starts, only 3 to 6 got above 80%. Many ended with almost nothing right, and some with 0%. And patience doesn't help much. I gave them three times as many rounds, and the typical score rose by less than two points. Each had climbed its own little hill and was sitting near the top."
+                },
+                {
+                  "type": "p",
+                  "text": "You can tell from the score, without knowing the answer. In one run the best starts scored about -1,635 and the worst about -1,740. So the computer can choose for itself. It isn't a perfect judge, though. In that same run the top score had 81% right, and the fourth best had 86%."
+                },
+                {
+                  "type": "h",
+                  "text": "Round 2: now hide the common letters"
+                },
+                {
+                  "type": "p",
+                  "text": "The secret book used several symbols for one letter. So I gave the cipher spare symbols too, and handed them to the most common letters. With 35 symbols, the program still got 78% to 83%."
+                },
+                {
+                  "type": "p",
+                  "text": "With 50 symbols it started to fall apart. The three runs gave 54%, 68% and 39%. In that last one, a different start had 71% right, and the program passed it over, because its score was worse by less than one point."
+                },
+                {
+                  "type": "p",
+                  "text": "So that is what the extra symbols buy you. They don't make the message impossible to read. They flatten the differences that EM feeds on, until the right answer and a wrong one look equally good. The Copiale book has about 90 symbols. It is easier to believe now that the real attack printed nonsense with a faint hint of German in it."
+                },
+                {
+                  "type": "h",
+                  "text": "Change it and see"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess the result first, then run each one. A full run took about 20 seconds here."
+                },
+                {
+                  "type": "p",
+                  "text": "Cut the message to its first 150 letters. I tried it: the best-scoring start had 41% right. Why does a shorter message hurt so much, when the key has the same size?"
+                },
+                {
+                  "type": "p",
+                  "text": "Set STARTS to 5. How often does it fail completely?"
+                },
+                {
+                  "type": "p",
+                  "text": "Start every key with exactly equal rows, by using np.ones instead of random numbers. Two scribes with equal starts stay stuck forever, so I expected nothing to happen. For ten rounds nothing did. By round 120 it had 70% right. What is different about letters, when two scribes are the same in every way?"
+                },
+                {
+                  "type": "p",
+                  "text": "Write your message in another language, but keep English habits. Does the score notice? If it does, you have built the test that pointed to German."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-tinychess",
+          "kind": "ML paper",
+          "tint": "blue",
+          "title": "It plays chess with 8,499 numbers and never looks ahead",
+          "summary": "Most strong chess programs search through huge numbers of positions. This one glances at the board once, and the whole player fits in 21 kilobytes.",
+          "source": "Woranithiphong, December 2026",
+          "url": "https://arxiv.org/abs/2612.45989",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "fill",
+              "d": "M 96 190 L 222 190 L 222 172 Q 222 160 206 158 Q 184 130 184 96 L 134 96 Q 134 130 112 158 Q 96 160 96 172 Z",
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 118,
+              "y": 84,
+              "w": 82,
+              "h": 16,
+              "r": 8,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 54,
+              "r": 40,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 143 38 L 178 54",
+              "c": "white",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 143 68 L 178 54",
+              "c": "red",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 143 68 L 172 78",
+              "c": "white",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 143,
+              "y": 38,
+              "r": 6,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 143,
+              "y": 68,
+              "r": 6,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 178,
+              "y": 54,
+              "r": 7,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 172,
+              "y": 78,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 172,
+              "y": 30,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 30,
+              "y": 40,
+              "r": 9,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 30,
+              "y": 40,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 62,
+              "y": 74,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 62,
+              "y": 74,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 36,
+              "y": 112,
+              "r": 8,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 36,
+              "y": 112,
+              "r": 4,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 70,
+              "y": 140,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 70,
+              "y": 140,
+              "r": 2,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 26,
+              "y": 168,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 26,
+              "y": 168,
+              "r": 2,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 66,
+              "y": 24,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 66,
+              "y": 24,
+              "r": 1,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 252,
+              "y": 36,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 252,
+              "y": 36,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 288,
+              "y": 62,
+              "r": 9,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 288,
+              "y": 62,
+              "r": 5,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 256,
+              "y": 96,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 256,
+              "y": 96,
+              "r": 2,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 290,
+              "y": 122,
+              "r": 7,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 290,
+              "y": 122,
+              "r": 3,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 254,
+              "y": 148,
+              "r": 8,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 254,
+              "y": 148,
+              "r": 4,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 288,
+              "y": 176,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 288,
+              "y": 176,
+              "r": 1,
+              "c": "card"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Ask a chess program why it is good, and the usual answer is that it looks ahead. If I go here, you go there, then I go here. It does this for an enormous number of positions, and picks the move that survives."
+            },
+            {
+              "type": "p",
+              "text": "Now imagine one that isn't allowed to do that. It sees the board, once. Numbers go in, one calculation is done, a move comes out. No \"what if\". It is like making a grandmaster answer before you have finished putting the piece down."
+            },
+            {
+              "type": "p",
+              "text": "Strong players of this kind exist, but they are big: tens to hundreds of millions of adjustable numbers, called weights. Shrink one below a million, people thought, and it would fall apart."
+            },
+            {
+              "type": "p",
+              "text": "A paper from the last days of December says no. Its smallest listed player has 8,499 weights. Stored compactly, that is about 21 kilobytes, less than most photos on your phone. And it plays about level with Stockfish, the famous chess program, on Stockfish's weakest setting, which is rated 1320."
+            },
+            {
+              "type": "h",
+              "text": "How do you fit chess into 21 kilobytes?"
+            },
+            {
+              "type": "p",
+              "text": "The author, Akrit Woranithiphong, combines four ideas. None of them is about chess, so they are worth stealing."
+            },
+            {
+              "type": "p",
+              "text": "First, copy a master. The small network doesn't learn from who won. It learns from a much bigger network, a strong one from the Leela Chess Zero project. For each position, the big one doesn't just say \"best move: knight\". It says \"knight 60%, bishop 30%, pawn 5%\". That is far more to learn from than one right answer, because it also tells you which moves were nearly as good. This is called distillation."
+            },
+            {
+              "type": "p",
+              "text": "Second, use the same numbers again. The network is a transformer. That is a design where the input is cut into pieces, here the chessboard, and every piece looks at all the others and takes in what matters to it. Normally you stack many such layers, each with its own weights. Here one block is looped: the board goes through the same weights several times. Like a function you call again on its own output, it does more work without taking more room."
+            },
+            {
+              "type": "p",
+              "text": "Third, cut and regrow. Take a trained network and delete the weights closest to zero, since they were doing the least. Train it a bit more to recover. Cut again. But sometimes you cut something that turns out to matter, so a few dead weights are allowed to come back."
+            },
+            {
+              "type": "p",
+              "text": "Fourth, don't make it learn the rules the hard way. Ordinary code can work out some facts about a position in no time. Hand those facts over as extra inputs, and the weights are free to learn what is hard."
+            },
+            {
+              "type": "h",
+              "text": "How good is it, really?"
+            },
+            {
+              "type": "p",
+              "text": "The next size up has 16,498 weights. It clearly beats that weakest Stockfish and is about level with Maia 1900, a network made to play like club players with that rating. The largest here has 978,570 weights."
+            },
+            {
+              "type": "p",
+              "text": "The author also let all of them play each other. On that scale the four sizes came out at 1371, 1440, 1774 and 2017. So 115 times more weights buys about 650 rating points. That is a lot, and still far less than you'd expect to lose when you throw away 99% of a brain."
+            },
+            {
+              "type": "h",
+              "text": "Be a little careful"
+            },
+            {
+              "type": "p",
+              "text": "This is one person's work and it is days old. The numbers are the author's own. I read the summary and the project page, not every page of the paper, so I can't tell you which of the four ideas matters most."
+            },
+            {
+              "type": "p",
+              "text": "And the rating isn't a human rating. \"Level with Stockfish at 1320\" is a result against one opponent. Small networks without search can play twenty good moves and then walk into something simple, because nobody checked."
+            },
+            {
+              "type": "p",
+              "text": "Still, it changes what the question is. Size was supposed to be the price of skill. Here, much of that size turned out to be slack."
+            },
+            {
+              "type": "check",
+              "text": "Why does a small network learn more from \"knight 60%, bishop 30%, pawn 5%\" than from \"the best move is the knight\"?",
+              "answer": "The percentages also say that the bishop was nearly as good and that everything else was bad. One position then teaches it about many moves at once, and a small network is not punished for choosing the almost-equal move."
+            },
+            {
+              "type": "try",
+              "text": "Play the small ones at chess.akritw.com. They run inside your browser. Try to find out what never looking ahead feels like: set up a simple two-move trap and see if it walks in. Then write down one kind of position it handles surprisingly well."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: how small can a player get?",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Chess is too big for an afternoon. Noughts and crosses isn't, and it has a lovely property: you can check every game that could ever be played. So you can prove that a player never loses, instead of hoping."
+                },
+                {
+                  "type": "p",
+                  "text": "I built a perfect teacher, let a small network copy it, and then cut the network down a bit at a time."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: shrink_the_player.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/shrink_the_player.py"
+                },
+                {
+                  "type": "h",
+                  "text": "The teacher"
+                },
+                {
+                  "type": "p",
+                  "text": "The teacher looks ahead, all the way. For any board it tries every move, then every reply, until the game ends:"
+                },
+                {
+                  "type": "code",
+                  "text": "value(board) = max over my moves of  -value(board after the move)"
+                },
+                {
+                  "type": "p",
+                  "text": "The minus is there because what is good for you is bad for me. There are 4,520 positions where somebody has to move. For each one the teacher says which moves are best. If three are equally good, each gets a third."
+                },
+                {
+                  "type": "h",
+                  "text": "The student"
+                },
+                {
+                  "type": "p",
+                  "text": "The student has one hidden layer with 48 units, and never looks ahead. The board goes in as 18 numbers: nine for my pieces, nine for yours."
+                },
+                {
+                  "type": "code",
+                  "text": "X   (4520 x 18)    every position, one per row\nW1  (18 x 48)      board to hidden layer\nW2  (48 x 9)       hidden layer to the nine squares"
+                },
+                {
+                  "type": "p",
+                  "text": "With the biases, that is 1,353 weights. The output goes through a softmax, and the gradient at the output is the one from logistic regression, prediction minus target. The only difference is that the target is now a set of shares from the teacher, not a single 1. That is distillation."
+                },
+                {
+                  "type": "p",
+                  "text": "It trains with Adam. If you haven't met it: plain gradient descent uses one step size for every weight. Adam watches each weight's own slopes, and gives a big step to those with small, steady slopes and a small step to those that jump about."
+                },
+                {
+                  "type": "p",
+                  "text": "After training, seed 0 picked a wrong move in just 10 of the 4,520 positions. A player choosing at random is wrong 42% of the time."
+                },
+                {
+                  "type": "h",
+                  "text": "The exam"
+                },
+                {
+                  "type": "p",
+                  "text": "Now the strict part. The network plays every possible opponent, going first and going second. At each of the opponent's turns I try all the moves. It comes to roughly 700 to 800 different games."
+                },
+                {
+                  "type": "code",
+                  "text": "seed   weights   wrong positions   lost games\n0       1,353        10              5 of 771\n1       1,353         9              0 of 705\n2       1,353         9             13 of 705"
+                },
+                {
+                  "type": "p",
+                  "text": "So with one seed the network is unbeatable, and with another it can be beaten 13 ways, though both are wrong on 9 positions. What matters is where the mistakes are. An error in a position you never reach is free. This is worth remembering when you look at a test score: 99.8% says how many mistakes there are, not what they cost."
+                },
+                {
+                  "type": "h",
+                  "text": "Cutting"
+                },
+                {
+                  "type": "p",
+                  "text": "Now delete weights. Each time, I keep the largest ones and zero the rest. Then I do what the paper calls regrowth: among the dead weights, wake the few with the steepest slopes, which means the error is asking for them. Then 500 more training steps."
+                },
+                {
+                  "type": "code",
+                  "text": "weights   wrong (three seeds)       lost games\n  900        28,   22,   26          32,   0,   1\n  600        63,   70,   77          27,  21,  15\n  400       163,  185,  275          55,  36,  78\n  300       240,  328,  565          72,  62, 141\n  200       898,  804, 1201         175, 121, 311\n  100      1564, 1517, 1505         404, 429, 457\n   30      1783, 1732, 1779         460, 581, 574"
+                },
+                {
+                  "type": "p",
+                  "text": "The first third of the weights costs little: a dozen or so extra mistakes. Seed 1 is still unbeatable with 900, though seed 0 was unlucky in where its new mistakes landed. Then there is a slope, and between 300 and 200 weights it turns into a cliff. By 100, the player isn't much better than one who chooses at random, who would be wrong about 1,900 times."
+                },
+                {
+                  "type": "h",
+                  "text": "The part that made me laugh"
+                },
+                {
+                  "type": "p",
+                  "text": "Put the two results next to each other. The chess player has 8,499 weights. Mine needed about 900 to be safe at noughts and crosses, a game children give up on because it is too easy. Chess is beyond any comparison bigger, yet its player is only nine or ten times the size."
+                },
+                {
+                  "type": "p",
+                  "text": "Three reasons, I think. My student gets raw squares, and no helpful facts. Each of its weights is used once, while the chess network runs the board through the same block again and again. And I asked for perfection, in every position. The chess network is allowed to be wrong, and at 1320 it often is. Being decent is much cheaper than being perfect."
+                },
+                {
+                  "type": "p",
+                  "text": "You can also count what storage costs. The author's file keeps 8,499 weights at two bytes each, and a map with one bit for each of the 31,230 places a weight could sit, to say which are alive:"
+                },
+                {
+                  "type": "code",
+                  "text": "8499 * 2 + 31230 / 8 = 20,902 bytes"
+                },
+                {
+                  "type": "p",
+                  "text": "That is the 20.9 kilobytes in the paper. Almost a fifth of the file says where the numbers are, rather than what they are. It is the hidden price of cutting single weights instead of whole units."
+                },
+                {
+                  "type": "h",
+                  "text": "Change it and see"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess first each time. The full run took about a minute here."
+                },
+                {
+                  "type": "p",
+                  "text": "Set wake to 0, so that nothing ever grows back. Does the cliff move?"
+                },
+                {
+                  "type": "p",
+                  "text": "Cut from 1,353 straight to 300 in one go instead of in steps. Is patience worth anything?"
+                },
+                {
+                  "type": "p",
+                  "text": "Give the network eight extra inputs, one per line, that say \"two of mine here and one free\". This is the paper's fourth idea. How few weights can you reach now with no lost games?"
+                },
+                {
+                  "type": "p",
+                  "text": "Train on the teacher's single first choice instead of the shares. Does the small network suffer more than the big one?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-unzipper",
+          "kind": "New tech",
+          "tint": "",
+          "title": "A contest where the unzip program counts too",
+          "summary": "Shrink a billion bytes of Wikipedia as far as you can. The catch: your file has to unpack itself, with every byte of the program on the scales.",
+          "source": "compression_bench, December 2026",
+          "url": "https://facebookresearch.github.io/compression_bench/",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 24,
+              "y": 10,
+              "w": 270,
+              "h": 24,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 24,
+              "y": 176,
+              "w": 270,
+              "h": 24,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 159 34 L 159 66",
+              "c": "ink",
+              "w": 16,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 128 62 L 190 62 L 159 92 Z",
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 159 176 L 159 146",
+              "c": "ink",
+              "w": 16,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 128 148 L 190 148 L 159 118 Z",
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 72,
+              "y": 97,
+              "w": 174,
+              "h": 16,
+              "r": 5,
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 48 34 L 48 176",
+              "c": "ink",
+              "w": 10,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 270 34 L 270 176",
+              "c": "ink",
+              "w": 10,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 72 56 L 116 56",
+              "c": "white",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 202 56 L 246 56",
+              "c": "white",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 72 78 L 116 78",
+              "c": "white",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 202 78 L 246 78",
+              "c": "white",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 72 132 L 116 132",
+              "c": "white",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 202 132 L 246 132",
+              "c": "white",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 72 154 L 116 154",
+              "c": "white",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 202 154 L 246 154",
+              "c": "white",
+              "w": 7,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "I have an unbeatable way to compress a film. Write a program that contains the whole film. Then send a file with one bit in it. When the program sees the bit, it plays the film. Compression ratio: billions to one."
+            },
+            {
+              "type": "p",
+              "text": "You can see the cheat: I hid the film in the unpacker. Every fair compression contest has to deal with it, and the fix is simple. Put the unpacker on the scales as well."
+            },
+            {
+              "type": "p",
+              "text": "That is the rule in compression_bench, a free benchmark that a team at Meta put online in December. You don't hand in a small file. You hand in one program that takes no input at all. When it runs, it must print the original, byte for byte. Your score is the size of the original divided by the size of your program. One wrong byte and the score is zero."
+            },
+            {
+              "type": "h",
+              "text": "The smallest program that prints this"
+            },
+            {
+              "type": "p",
+              "text": "There is an old idea behind it. In the 1960s Andrey Kolmogorov and others asked how much information a piece of text really holds. Their answer: the length of the shortest program that prints it."
+            },
+            {
+              "type": "p",
+              "text": "A million sevens in a row? A tiny program does that, so there is hardly any information in it. A million digits of pi? They look random, but a short program prints those too, so again there isn't much. A million coin flips? The best you can do is write them all down inside the program."
+            },
+            {
+              "type": "p",
+              "text": "Here is the painful part. Nobody can build a machine that finds the shortest program in every case. It has been proved impossible. You can never be sure that you are done. So it makes a wonderful contest: there is a floor, and nobody can see it."
+            },
+            {
+              "type": "h",
+              "text": "Ten things to shrink"
+            },
+            {
+              "type": "p",
+              "text": "There are ten originals, about 6.1 gigabytes in all. English Wikipedia, a billion bytes of it. Chinese Wikipedia. A Chinese dictionary. Linux source files, the logs of a supercomputer, film frames, a Beethoven symphony, and even the weights of a language model."
+            },
+            {
+              "type": "p",
+              "text": "The players aren't people. They are AI agents. Each gets 12 hours in a sealed box with no internet, and writes its program in WebAssembly, a compact kind of machine code that browsers can run. The program can't open files or go online. And it can't take forever: it gets about 10,000 instructions for each byte it prints."
+            },
+            {
+              "type": "p",
+              "text": "The obvious opponent is xz, a very good ordinary compressor. At its strongest setting, xz gets 2.799 to one across the ten. When I looked, the best agent had reached 4.518 to one."
+            },
+            {
+              "type": "h",
+              "text": "What the winners do"
+            },
+            {
+              "type": "p",
+              "text": "Most of them arrived at the same old trick, called context mixing. Zip looks for repeated words. These programs predict instead."
+            },
+            {
+              "type": "p",
+              "text": "Read the file one bit at a time. Before each bit, ask several little models for a guess. One looks at the last letter. One looks at the last three. One looks at the line above. Then a small network weighs up their guesses, and learns as it goes whom to trust."
+            },
+            {
+              "type": "p",
+              "text": "If the guess was good, writing down the truth costs almost nothing. If you were 99% sure and right, it costs about a hundredth of a bit. If you were 99% sure and wrong, it costs over six bits. So compressing well and predicting well are the same skill."
+            },
+            {
+              "type": "p",
+              "text": "And now the scales matter. An agent may pack a trained network inside its program, if it likes. The network predicts better. It also weighs something. It has to save more bytes than it costs."
+            },
+            {
+              "type": "h",
+              "text": "The limits"
+            },
+            {
+              "type": "p",
+              "text": "It isn't a tool for your own files. Each program is slow, and built for a single original. Scores will have moved by the time you read this. The code is free on GitHub under the MIT licence, but running it needs some patience and a container program such as Docker or Podman."
+            },
+            {
+              "type": "p",
+              "text": "The idea needs nothing, though. The next time somebody shows you an amazing result, ask what is hidden in the unpacker."
+            },
+            {
+              "type": "check",
+              "text": "Why does a file of a million digits of pi hold little information, when zip still needs almost half a byte for every digit?",
+              "answer": "Because a short program can print it. Zip notices that only ten different characters are used, and nothing more. It looks for repeated pieces, and pi has none worth having. The true measure is the shortest program, not what one particular tool can find."
+            },
+            {
+              "type": "try",
+              "text": "Make three files in Python, each 100,000 bytes: all the same letter, text from a book or your own code, and os.urandom(100000). Compress each with zlib.compress(data, 9). Before you run it, guess the three sizes. Then compress each result a second time, and explain why it doesn't shrink again."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: a compressor made of guesses",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "This is a small context mixer in plain Python. It is about 100 lines, and the part that decides whom to trust is something you may have written before: logistic regression."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: guess_the_bit.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/guess_the_bit.py"
+                },
+                {
+                  "type": "h",
+                  "text": "Six little models"
+                },
+                {
+                  "type": "p",
+                  "text": "Each model has a dictionary. The key is \"the last n letters, plus the bits of this letter so far\". The value is the chance that the next bit is a 1. I use six of them, looking back 0, 1, 2, 3, 4 and 6 letters."
+                },
+                {
+                  "type": "p",
+                  "text": "After each bit, the entry that was used moves towards the truth:"
+                },
+                {
+                  "type": "code",
+                  "text": "p = p + (bit - p) / (n + 1.6)"
+                },
+                {
+                  "type": "p",
+                  "text": "Here n counts how many times this entry has been used. So the first lesson moves it a lot and the fiftieth only a little."
+                },
+                {
+                  "type": "p",
+                  "text": "Say the last three letters were \"sel\". In Python code, the next is nearly always \"f\". The model that looks back three letters knows this after seeing \"self\" a few times. The one that looks back six may never have been in this exact place. It says 0.5, which means: no idea."
+                },
+                {
+                  "type": "h",
+                  "text": "The referee"
+                },
+                {
+                  "type": "p",
+                  "text": "Six opinions, one bet. You could take the average, but then a model that knows gets drowned out by five that don't."
+                },
+                {
+                  "type": "p",
+                  "text": "Turn each opinion into log-odds first:"
+                },
+                {
+                  "type": "code",
+                  "text": "s = log(p / (1 - p))"
+                },
+                {
+                  "type": "code",
+                  "text": "p = 0.5    gives  s = 0\np = 0.9    gives  s = 2.20\np = 0.99   gives  s = 4.60"
+                },
+                {
+                  "type": "p",
+                  "text": "See what that does. \"No idea\" turns into exactly 0, so it adds nothing. \"Very sure\" turns into a big number. Now give each model a weight, add up, and squash the sum back into a probability. Say two models say 0.9 and 0.5, and both have a weight of 1. The sum is 2.20 + 0, which goes back to 0.9. The one that had no idea did no harm."
+                },
+                {
+                  "type": "p",
+                  "text": "You have seen this formula. It is logistic regression, with the six log-odds as features. And the weights learn in the same way, one example at a time:"
+                },
+                {
+                  "type": "code",
+                  "text": "error = bit - p\nweight = weight + 0.02 * error * s"
+                },
+                {
+                  "type": "p",
+                  "text": "There is no training set and no epoch. The file is the training set, and it is read once. The unpacker does exactly the same thing with the bits it has already recovered, so it always has the same weights at the same moment. Nobody has to send them."
+                },
+                {
+                  "type": "h",
+                  "text": "Turning a guess into bytes"
+                },
+                {
+                  "type": "p",
+                  "text": "The last piece is arithmetic coding. Picture a line from 0 to 1. If the next bit is a 1 with a chance of 0.9, give 90% of the line to \"1\" and 10% to \"0\". Step into the part that came true. Cut that part in the same way for the next bit, and so on."
+                },
+                {
+                  "type": "p",
+                  "text": "After the whole file you are in a tiny interval, and any number inside it tells the whole story. Good guesses keep the interval wide, and a wide interval needs few digits to point at. In the code the line is 0 to 2^32, and each time the first byte is settled, it is written out and the line is stretched."
+                },
+                {
+                  "type": "h",
+                  "text": "The race"
+                },
+                {
+                  "type": "p",
+                  "text": "I took the first 60,000 bytes of argparse.py, a file that comes with Python:"
+                },
+                {
+                  "type": "code",
+                  "text": "the original             60,000\nzip's method           13,339\nxz                     12,413\nonly 1 letter back     22,689\nonly 3 letters back    16,264\nonly 6 letters back    24,556\nall six together       12,224"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at the single models. Each one loses badly to zip. Looking back six letters is even worse than looking back one, because most six-letter contexts have never been seen before. But put them together and they beat xz. And it unpacks to exactly the same file, which the program checks."
+                },
+                {
+                  "type": "p",
+                  "text": "I liked that a lot. Then I did what the benchmark does and weighed the unpacker. The program itself, zipped, is 1,757 bytes:"
+                },
+                {
+                  "type": "code",
+                  "text": "12,224 + 1,757 = 13,981"
+                },
+                {
+                  "type": "p",
+                  "text": "So by honest rules, I lost to plain zip. (It is a little unfair to me, since zip's own program isn't counted.) On a small file, a clever unpacker doesn't pay for itself."
+                },
+                {
+                  "type": "h",
+                  "text": "A bigger file should fix that"
+                },
+                {
+                  "type": "p",
+                  "text": "That was my next guess. Over a bigger file, 1,757 bytes is nothing. So I tried 300,000 bytes of Python's help text:"
+                },
+                {
+                  "type": "code",
+                  "text": "zip's method           88,900\nxz                     65,025\nall six together       66,541"
+                },
+                {
+                  "type": "p",
+                  "text": "I lost again, and this time before weighing anything. It took me a moment to see why. My longest model looks back six letters. When the help text repeats a whole paragraph, xz says \"copy 400 bytes from over there\" and is done. Mine walks through it letter by letter, paying a little each time, because it never gets completely sure."
+                },
+                {
+                  "type": "p",
+                  "text": "Real context mixers have an extra model for exactly this. It remembers where the last similar stretch was, and bets that the story goes on the same way."
+                },
+                {
+                  "type": "p",
+                  "text": "As a last check I fed it 20,000 random bytes. They became 20,038. It can't be fooled into finding something that isn't there, and it pays a small price for trying."
+                },
+                {
+                  "type": "h",
+                  "text": "Change it and see"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess first. The whole run took 13 seconds here."
+                },
+                {
+                  "type": "p",
+                  "text": "Set every weight to 1/6 and RATE to 0. Now it's a plain average in log-odds. How much was the referee's learning worth?"
+                },
+                {
+                  "type": "p",
+                  "text": "Add the missing model: find the last place where the same 8 letters appeared, and predict the bit that came next there. Does it beat xz on the long file?"
+                },
+                {
+                  "type": "p",
+                  "text": "Give the referee three sets of weights, and choose by how many bits of the letter are already known. Why might it want to trust different models at the start of a letter?"
+                },
+                {
+                  "type": "p",
+                  "text": "Run it on a file of your own, for example a Unity script. Code that one person wrote repeats itself more than you would think."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-parabox",
+          "kind": "Game",
+          "tint": "",
+          "title": "In this game, the room can be inside itself",
+          "summary": "You push a box around a room. You climb into the box, and you are in the same room. In Patrick's Parabox that is a tool, not a bug.",
+          "source": "Game Developer, talk with Patrick Traynor",
+          "url": "https://gamedeveloper.com/design/patrick-s-parabox-",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "box",
+              "x": 14,
+              "y": 8,
+              "w": 290,
+              "h": 194,
+              "r": 14.0,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 29.0,
+              "y": 23.0,
+              "w": 260.0,
+              "h": 164.0,
+              "r": 6.0,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 43.0,
+              "y": 116.6,
+              "w": 52.0,
+              "h": 52.0,
+              "r": 9.0,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 118.4,
+              "y": 35.2,
+              "w": 162.4,
+              "h": 108.6,
+              "r": 7.8,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 126.8,
+              "y": 43.6,
+              "w": 145.6,
+              "h": 91.8,
+              "r": 3.4,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 134.6,
+              "y": 96.0,
+              "w": 29.1,
+              "h": 29.1,
+              "r": 5.0,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 176.9,
+              "y": 50.4,
+              "w": 90.9,
+              "h": 60.8,
+              "r": 4.4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 181.6,
+              "y": 55.1,
+              "w": 81.5,
+              "h": 51.4,
+              "r": 1.9,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 186.0,
+              "y": 84.4,
+              "w": 16.3,
+              "h": 16.3,
+              "r": 2.8,
+              "c": "red"
+            },
+            {
+              "t": "box",
+              "x": 209.6,
+              "y": 58.9,
+              "w": 50.9,
+              "h": 34.1,
+              "r": 2.5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 212.2,
+              "y": 61.5,
+              "w": 45.7,
+              "h": 28.8,
+              "r": 1.1,
+              "c": "card"
+            },
+            {
+              "t": "box",
+              "x": 214.7,
+              "y": 78.0,
+              "w": 9.1,
+              "h": 9.1,
+              "r": 1.6,
+              "c": "red"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "You are a small square in a small room, and there is a box. You push it against the wall. It won't go any further, so you keep pushing, and something odd happens. You slide into the box. The view zooms in, and you are in another little room, with its own walls and boxes."
+            },
+            {
+              "type": "p",
+              "text": "Some levels later you look into a box and see the room you are standing in. The walls are the same. There is a tiny you in there, moving when you move. In its corner is an even tinier box, with an even tinier you."
+            },
+            {
+              "type": "p",
+              "text": "The room is inside itself. Now push it somewhere useful."
+            },
+            {
+              "type": "h",
+              "text": "One rule, taken seriously"
+            },
+            {
+              "type": "p",
+              "text": "Patrick's Parabox is a puzzle game by Patrick Traynor, and its first rule is over forty years old. It comes from Sokoban, the game about pushing crates in a warehouse: you can push a box, but you can't pull it. Traynor added one thing. A box can have an inside, and you can go in."
+            },
+            {
+              "type": "p",
+              "text": "Everything else follows from asking \"and then what?\" What if you push a box into another box? What if the box you push is the room you are in? What if you walk out of a room that is inside itself?"
+            },
+            {
+              "type": "p",
+              "text": "In an interview with Game Developer he said how he chose the answers. First, let the system behave naturally, and avoid arbitrary choices. When two answers were both natural, he took the one that gave better puzzles."
+            },
+            {
+              "type": "p",
+              "text": "Even the doors were thought through. You can only enter a box through the middle of its side. An early version checked the other squares along the edge too, but he found that inelegant."
+            },
+            {
+              "type": "h",
+              "text": "The easiest hard puzzle"
+            },
+            {
+              "type": "p",
+              "text": "He also had a rule for the levels, and it is the one I'd steal. Find the interesting idea, then make the easiest possible version of a puzzle that still has that idea in it."
+            },
+            {
+              "type": "p",
+              "text": "It's tempting to take an idea and pile things on top until it is hard. But a room inside itself is already as strange as you need. Extra crates only hide it."
+            },
+            {
+              "type": "p",
+              "text": "It means making a lot and throwing a lot away. In a later talk he gave the numbers: 364 puzzles in the finished game, and over 600 drafts that never made it. The game won the prize for excellence in design at the 2020 Independent Games Festival, before it was even finished."
+            },
+            {
+              "type": "h",
+              "text": "The hard bit to program"
+            },
+            {
+              "type": "p",
+              "text": "You might think that drawing the endless rooms is the worst part. He said it was movement. When a box moves, and that box holds the room that holds the box, which one moves first? He called it perhaps the most challenging part of the game to program. A few rare cases were never solved. They were good enough as they were."
+            },
+            {
+              "type": "h",
+              "text": "How I would build it"
+            },
+            {
+              "type": "p",
+              "text": "This is my own idea, not his code. The trick is to stop thinking in pictures. Don't nest anything."
+            },
+            {
+              "type": "p",
+              "text": "Keep a flat list of rooms, each with a grid of walls. Keep one table that says where each thing is: which room, which x, which y. A box that holds a room is just an entry in the table with the room's name on it. Then a room inside itself is a single line: room A is in room A, at x = 2, y = 3. There is no endless tower. There is one room, and one address that points back at it."
+            },
+            {
+              "type": "p",
+              "text": "In Unity, I'd draw it the lazy way. Put a camera over each room and let it draw into a texture, then put that texture on the box. For a room inside itself, the texture shows last frame's picture of itself, so each frame adds one level of depth. I haven't built that version, so expect some fiddling with the order of things."
+            },
+            {
+              "type": "p",
+              "text": "What surprised me is how short the movement rules are. It takes about fifty lines, and the program in the next section finds its own way out of a room that has no door."
+            },
+            {
+              "type": "check",
+              "text": "In the flat version, how many copies of the room are stored when a room is inside itself?",
+              "answer": "One. The table says that room A stands in room A at some square. What looks endless on the screen is only one address being followed again and again, as long as you like."
+            },
+            {
+              "type": "try",
+              "text": "On squared paper, draw a room seven squares wide and high, with a box in it that is the same room. Put a gap in the middle of the right wall. Now trace with your finger: you walk out through the gap. Where are you? Do the same walking into the box from each of its four sides."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: escape through yourself",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Here is the smallest puzzle I could think of that can't be solved without recursion. The rules and the level are mine, written from scratch."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: box_in_itself.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/box_in_itself.py"
+                },
+                {
+                  "type": "code",
+                  "text": "#######\n#@..#.#     @  you\n#...#.#     A  a box. Inside it is this whole room\n#.A.#..     *  where you want to be\n#...#.#\n#...#*#\n#######"
+                },
+                {
+                  "type": "p",
+                  "text": "A wall splits the room into two halves, from top to bottom, and has no door. You are in the left half and the star is in the right. The only opening in the whole room is the gap in the right wall, and you can't reach it."
+                },
+                {
+                  "type": "p",
+                  "text": "Before you read on, try to solve it. You can walk, and you can push A."
+                },
+                {
+                  "type": "h",
+                  "text": "The world is two tables"
+                },
+                {
+                  "type": "code",
+                  "text": "rooms = {\"A\": [the seven rows of walls]}\nwhere = {\"@\": (\"A\", 1, 1), \"A\": (\"A\", 2, 3)}"
+                },
+                {
+                  "type": "p",
+                  "text": "The second table does all the work. \"A is in A, at 2, 3.\" There is no recursion in the data, just a name that happens to be the same on both sides."
+                },
+                {
+                  "type": "h",
+                  "text": "Rule 1: stepping out"
+                },
+                {
+                  "type": "p",
+                  "text": "To step, add the direction to your x and y. If you are still inside the grid, that's it. If you fell off the edge, you come out beside the box you were in:"
+                },
+                {
+                  "type": "code",
+                  "text": "while True:\n    x, y = x + dx, y + dy\n    if inside the grid: return room, x, y\n    room, x, y = where[room]"
+                },
+                {
+                  "type": "p",
+                  "text": "Run it by hand. You are at the gap, (6, 3) in A, and you step right. That makes x = 7, which is off the grid. So look up where A is: in A, at (2, 3). Step right from there: (3, 3). You have walked out of the right side of the room and into the left half of it."
+                },
+                {
+                  "type": "h",
+                  "text": "Rule 2: push, and if you can't, climb in"
+                },
+                {
+                  "type": "p",
+                  "text": "When something is in the way, try these in order. Push it. If it can't move and it has an inside, go in through the middle of the side you are facing. Otherwise you are stuck."
+                },
+                {
+                  "type": "p",
+                  "text": "Going left into a box means that you appear in the middle of its right side. That is the key to the level."
+                },
+                {
+                  "type": "h",
+                  "text": "Let the computer solve it"
+                },
+                {
+                  "type": "p",
+                  "text": "Each state is one thing: where you are and where A is. So a plain breadth-first search works: try all four moves from every state, shortest routes first, until you stand on the star. Here is what it found:"
+                },
+                {
+                  "type": "code",
+                  "text": "without climbing in:   no solution, 210 states tried\nwith it:               RRDDLLLDD"
+                },
+                {
+                  "type": "p",
+                  "text": "Nine moves. Walk right twice and down twice, so that you stand to the right of the box:"
+                },
+                {
+                  "type": "code",
+                  "text": "#######\n#...#.#\n#...#.#\n#.A@#..\n#...#.#\n#...#*#\n#######"
+                },
+                {
+                  "type": "p",
+                  "text": "Push left. The box slides against the wall. Push left again. It can't move, so you climb in. You are going left, so you come in through the middle of the right side:"
+                },
+                {
+                  "type": "code",
+                  "text": "#######\n#...#.#\n#...#.#\n#A..#.@\n#...#.#\n#...#*#\n#######"
+                },
+                {
+                  "type": "p",
+                  "text": "And there you are, in the gap, on the other side of a wall with no door. You didn't go through it. You went into the room from the outside, while you were already inside it."
+                },
+                {
+                  "type": "p",
+                  "text": "Notice why you had to push the box to the wall first. With space behind it, it would just have moved. The wall is what turns a box into a door. That one fact is the whole puzzle, and it is worth more than ten extra crates."
+                },
+                {
+                  "type": "h",
+                  "text": "The case that broke it"
+                },
+                {
+                  "type": "p",
+                  "text": "I had a strange feeling about rule 1. It says \"while True\". What if it never ends?"
+                },
+                {
+                  "type": "p",
+                  "text": "So I opened a second gap, in the left wall, and pushed the box out through it. The first push puts A at (0, 3), right in the gap. The second push asks: what is to the left of A? Off the grid, so look up where the room is. The room is A. It's at (0, 3). Step left: off the grid. Look up where the room is..."
+                },
+                {
+                  "type": "code",
+                  "text": "push 1: the box is at (0, 3)\npush 2: PARADOX, left A and came straight out of A again"
+                },
+                {
+                  "type": "p",
+                  "text": "The box is trying to leave itself, and each time it gets out, it is back where it started. There is no right answer hiding in the rules. My program remembers which rooms it has just left, and if it sees one twice, it gives up and forbids the move."
+                },
+                {
+                  "type": "p",
+                  "text": "You could call that a bug fix. In the slides of Traynor's talk there is a mechanic called \"InfExit\". So the crash became a part of the game, and I won't spoil what he does with it. It is a good habit: when your rules reach a case with no answer, ask whether it is a bug or a feature you haven't designed yet."
+                },
+                {
+                  "type": "h",
+                  "text": "Change it and see"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess first, then run it. It finishes in a moment."
+                },
+                {
+                  "type": "p",
+                  "text": "Close the gap in the right wall. Is there still a way across? The solver will tell you whether you are right."
+                },
+                {
+                  "type": "p",
+                  "text": "Add an ordinary crate, B, that must end up on the star instead of you. Can a crate go through the box, and who pushes it?"
+                },
+                {
+                  "type": "p",
+                  "text": "Add a second room, C, with A inside it, and put C inside A. Now neither is inside itself. How many steps does it take to come back to where you started?"
+                },
+                {
+                  "type": "p",
+                  "text": "Swap the order in rule 2, so that you climb in before you push. Does the level get easier, or impossible?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-spiders",
+          "kind": "Wildcard",
+          "tint": "",
+          "title": "Spiders can take off on electricity, without any wind",
+          "summary": "In a sealed box with still air, scientists switched on an electric field. The spiders stood on tiptoe, let out silk, and rose.",
+          "source": "Morley and Robert, Current Biology, 2018",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6065530",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 159 138 Q 89 84 60 40",
+              "c": "white",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 138 Q 125 84 112 22",
+              "c": "white",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 138 Q 159 84 159 14",
+              "c": "white",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 138 Q 191 84 206 22",
+              "c": "white",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 138 Q 227 84 258 40",
+              "c": "white",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 51 36 L 69 36",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 103 20 L 121 20",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 150 14 L 168 14",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 197 20 L 215 20",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 249 36 L 267 36",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 150 Q 129 124 113 146",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 150 Q 119 140 97 168",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 150 Q 121 156 103 188",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 150 Q 133 168 121 200",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 150 Q 189 124 205 146",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 150 Q 199 140 221 168",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 150 Q 197 156 215 188",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 159 150 Q 185 168 197 200",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 146,
+              "r": 22,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 170,
+              "r": 13,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 142,
+              "r": 9,
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 22 204 L 38 204",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 62 204 L 78 204",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 102 204 L 118 204",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 200 204 L 216 204",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 240 204 L 256 204",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 280 204 L 296 204",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "On some days, a small spider climbs to the top of a blade of grass. It stretches its legs until it stands on tiptoe, points its back end at the sky, and lets out a few threads of silk. Then it is gone. It has flown away."
+            },
+            {
+              "type": "p",
+              "text": "Spiders have no wings, but they travel. They have been caught about four kilometres up. They can cross hundreds of kilometres. While Charles Darwin was on the Beagle, he saw spiders land on the ship, and it was a calm day."
+            },
+            {
+              "type": "p",
+              "text": "The obvious explanation is wind. The silk catches the breeze like a kite. But there is a problem with it: spiders mostly fly when there is very little wind, below about 3 metres per second. On such days, some of them look too heavy for the sums to work."
+            },
+            {
+              "type": "h",
+              "text": "The other idea"
+            },
+            {
+              "type": "p",
+              "text": "A second explanation is almost 200 years old: perhaps they fly on electricity."
+            },
+            {
+              "type": "p",
+              "text": "It sounds mad, until you hear that the air outdoors always has an electric field in it. Thunderstorms all over the world keep the air high above us positively charged and the ground negatively charged. On a clear day, over a flat field, the voltage rises by about 120 volts for each metre you go up. Under a storm cloud or in fog, it can be thousands of volts per metre."
+            },
+            {
+              "type": "p",
+              "text": "Silk easily picks up negative charge. The ground is negative too. Like charges push each other apart, so a charged thread is pushed upwards, away from the Earth."
+            },
+            {
+              "type": "h",
+              "text": "A box with no weather"
+            },
+            {
+              "type": "p",
+              "text": "For a long time nobody tested this on real spiders. In 2018 Erica Morley and Daniel Robert, in Bristol, did. They built a clear box a little under a metre wide, with a metal plate at the top and another at the bottom. It stood in a shielded room, with still air and no outside field. In the middle was a small strip of cardboard, standing up like a blade of grass."
+            },
+            {
+              "type": "p",
+              "text": "Then they put in tiny spiders, 36 of them, one at a time. Each was filmed for two minutes with the field off, with a field of 1,250 volts per metre, and with 6,250. Those are values you get in nature in unsettled weather."
+            },
+            {
+              "type": "p",
+              "text": "With the field on, the spiders did much more of what spiders do before a flight. They let themselves down on a thread more often, even in the weaker field. In the stronger one they stood on tiptoe, which spiders do when they're about to take off."
+            },
+            {
+              "type": "p",
+              "text": "And some did take off. Here is the part I love. When a spider was in the air and the scientists switched the field off, it sank. Switch it on again, and it rose."
+            },
+            {
+              "type": "h",
+              "text": "How does a spider know?"
+            },
+            {
+              "type": "p",
+              "text": "It can't see a voltage. But its legs are covered in very fine hairs, which were known to feel moving air. The team pointed a laser at single hairs and switched fields on and off. The hairs moved."
+            },
+            {
+              "type": "p",
+              "text": "They moved in their own way, too. In a breeze, a hair bends and stays bent. When a field comes on, the hair jumps, then drifts back to where it was over about 30 seconds. So in principle, a spider could tell the two apart."
+            },
+            {
+              "type": "h",
+              "text": "Why grass tips and treetops?"
+            },
+            {
+              "type": "p",
+              "text": "An electric field crowds together at points. Above a flat field you get 120 volts per metre, but right at the tip of a leaf or a twig it can be tens of thousands. So the very tip of something tall is the best place for electricity, as well as for wind."
+            },
+            {
+              "type": "h",
+              "text": "What it doesn't show"
+            },
+            {
+              "type": "p",
+              "text": "It doesn't show that wind is unimportant. The authors say that electricity is enough to lift a spider, not that it is always needed. Outdoors the two probably work together. They only tested one group of very small spiders, on cardboard, in a box. And that the hairs are really how a spider senses the field is likely, but not proved."
+            },
+            {
+              "type": "p",
+              "text": "Still, a sensible idea lay around for almost two centuries. All it took was a box, two metal plates, and no wind."
+            },
+            {
+              "type": "check",
+              "text": "Why did the scientists need still air and a shielded room?",
+              "answer": "Outdoors, wind and electric field come together, so you can't tell which one lifts the spider. With no wind and no outside field, the only thing that changes is the switch. If the spiders rise when it is on and sink when it is off, the field did it."
+            },
+            {
+              "type": "try",
+              "text": "Cut a thin strip from a plastic bag, a few millimetres wide, and tie it into a loose loop. Rub a balloon and the loop with a woollen cloth or your hair, then let the loop go above the balloon. In dry air it floats, like the spider. Watch its shape: why does it open into a ring?"
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: how much charge lifts a spider?",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Let's see if the numbers work. We need one spider, one field and one line of physics. I picked a spider of 1 milligram, which is a guess at a small one, since the paper doesn't give their weight. Scale the answers if yours is lighter."
+                },
+                {
+                  "type": "h",
+                  "text": "Up against down"
+                },
+                {
+                  "type": "p",
+                  "text": "Gravity pulls the spider down with its mass times 9.81:"
+                },
+                {
+                  "type": "code",
+                  "text": "weight = 0.000001 kg * 9.81 = 9.81e-6 newtons"
+                },
+                {
+                  "type": "p",
+                  "text": "An electric field pushes on a charge with a simple force: charge times field. To hover, the two must be equal:"
+                },
+                {
+                  "type": "code",
+                  "text": "q * E = m * g\nq = m * g / E"
+                },
+                {
+                  "type": "p",
+                  "text": "So a stronger field needs less charge. Put in four fields:"
+                },
+                {
+                  "type": "code",
+                  "text": "field (V/m)     charge needed\n    120          82    nanocoulombs\n  1,250           7.8\n  6,250           1.6\n 10,000           1.0"
+                },
+                {
+                  "type": "p",
+                  "text": "A nanocoulomb is a billionth of a coulomb. To get a feeling for it: a spark from a door handle moves far more than that."
+                },
+                {
+                  "type": "p",
+                  "text": "Look at the first line. On a clear day over a flat field, this spider would need 82 nanocoulombs. In the experiment's stronger field, it needs about 50 times less. Same spider, same thread. That tells you at once why the weather and the place matter so much."
+                },
+                {
+                  "type": "h",
+                  "text": "Why a tip is special"
+                },
+                {
+                  "type": "p",
+                  "text": "Now the crowding. Why should a field be stronger at a point?"
+                },
+                {
+                  "type": "p",
+                  "text": "Think of a tall, damp grass stalk. It conducts a little, so all of it has the same voltage as the ground: zero. But the air at the height of its tip is at 120 volts for each metre of height. With a stalk 1 metre tall, that is a difference of 120 volts between the tip and the air around it. And this difference has to disappear over a very short distance, because the tip is small."
+                },
+                {
+                  "type": "p",
+                  "text": "Pretend that the tip is a small ball with radius a. For a ball, the field at the surface is the voltage difference divided by the radius:"
+                },
+                {
+                  "type": "code",
+                  "text": "E = E0 * h / a"
+                },
+                {
+                  "type": "p",
+                  "text": "With E0 = 120, h = 1 m and a = 5 mm:"
+                },
+                {
+                  "type": "code",
+                  "text": "E = 120 * 1 / 0.005 = 24,000 volts per metre"
+                },
+                {
+                  "type": "p",
+                  "text": "Two hundred times stronger than over the flat field. The factor is simply h divided by a: how many times taller it is than it is round at the tip. That matches what the paper says about leaves and branches, tens of thousands of volts per metre. It also tells you what makes a good take-off spot: tall, and thin at the end."
+                },
+                {
+                  "type": "p",
+                  "text": "It is a rough model. It treats the tip as a lonely ball and forgets the stalk below it, so trust the size of the answer, not its digits."
+                },
+                {
+                  "type": "h",
+                  "text": "The catch"
+                },
+                {
+                  "type": "p",
+                  "text": "That looks like the end of the story. At 24,000 volts per metre, our spider needs only 0.4 nanocoulombs. But walk away from the tip and see what is left. Around a ball, the extra field falls with the square of the distance from the centre:"
+                },
+                {
+                  "type": "code",
+                  "text": "extra field at distance z = 24,000 * (a / (a + z))^2\n\nat the surface                 24,000\n5 mm away    (5/10)^2           6,000\n5 cm away    (5/55)^2             198"
+                },
+                {
+                  "type": "p",
+                  "text": "Five centimetres up, the crowding is nearly gone. Add the ordinary 120 and you have about 320 volts per metre. A spider with just enough charge to leave the tip would drop straight back."
+                },
+                {
+                  "type": "p",
+                  "text": "So the strong field at the tip can give a push, and perhaps a signal that today is a good day. It can't carry anybody far on its own. To keep going up, a spider needs one of two things: a strong field over a whole area, as in fog or near a storm, or some help."
+                },
+                {
+                  "type": "h",
+                  "text": "Help from the air"
+                },
+                {
+                  "type": "p",
+                  "text": "How much does air add? A spider's thread is incredibly thin, far thinner than a hair. At that size air feels like honey. What counts is not weight or momentum but stickiness, and for a long thin cylinder moving sideways, the drag is about:"
+                },
+                {
+                  "type": "code",
+                  "text": "F = 4 * pi * mu * L * v / (ln(2L/d) + 0.193)"
+                },
+                {
+                  "type": "p",
+                  "text": "Here mu is the stickiness of air, 0.0000181 in standard units. L is the length of the thread, d its thickness, and v the speed of the air."
+                },
+                {
+                  "type": "p",
+                  "text": "Take a thread 1 metre long and 200 nanometres thick, in air that rises at 10 centimetres per second. You wouldn't notice such a breeze on your face."
+                },
+                {
+                  "type": "code",
+                  "text": "top:     4 * 3.1416 * 0.0000181 * 1 * 0.1  =  2.27e-5\nbottom:  ln(2 / 0.0000002) + 0.193      =  16.3\nF = 1.39e-6 newtons"
+                },
+                {
+                  "type": "p",
+                  "text": "Divide by 9.81 and it can hold 0.14 milligrams. Seven such threads would carry the whole spider. If the thread hangs along the flow rather than across it, the drag is roughly half, so you'd need about fourteen."
+                },
+                {
+                  "type": "p",
+                  "text": "Look at where the thickness sits in the formula. It is inside a logarithm. Make the thread ten times thinner and the drag goes down by only about 12%, while the silk needed goes down by a factor of 100. So the best sail is a thread as thin as you can possibly spin. Evolution got the same answer."
+                },
+                {
+                  "type": "h",
+                  "text": "The two together"
+                },
+                {
+                  "type": "p",
+                  "text": "Now mix them. Say the field is 1,250 volts per metre, and the spider carries 3 nanocoulombs:"
+                },
+                {
+                  "type": "code",
+                  "text": "electric lift:  3e-9 * 1,250 = 3.75e-6 newtons     38% of its weight\nstill missing:  6.06e-6 newtons                    62%"
+                },
+                {
+                  "type": "p",
+                  "text": "The rest takes about 4.3 metres of thread across a 10 cm/s updraught. Without the electricity it was 7 metres. Neither force does it alone here. Together they do, and that is the cautious reading the authors give as well."
+                },
+                {
+                  "type": "h",
+                  "text": "One more gift"
+                },
+                {
+                  "type": "p",
+                  "text": "There is a puzzle about spiders that fly with several threads. Why don't the threads get tangled?"
+                },
+                {
+                  "type": "p",
+                  "text": "Charges again. Put 1 nanocoulomb at the end of each of two threads, and hold the ends 1 centimetre apart:"
+                },
+                {
+                  "type": "code",
+                  "text": "F = 8.99e9 * (1e-9)^2 / 0.01^2 = 9.0e-5 newtons"
+                },
+                {
+                  "type": "p",
+                  "text": "That is nine times the weight of our entire spider, pushing two weightless threads apart. At 10 centimetres it is a hundred times weaker, but there is still hardly any weight to resist it. So charged threads should spread into a fan by themselves. It is what the plastic loop above your balloon does when it opens into a ring."
+                },
+                {
+                  "type": "h",
+                  "text": "Try the numbers yourself"
+                },
+                {
+                  "type": "p",
+                  "text": "Take a spider of 0.2 milligrams. How much charge does it need in fair weather, and how does that compare with the 1 milligram one?"
+                },
+                {
+                  "type": "p",
+                  "text": "Air breaks down and sparks at about 3 million volts per metre. In the ball model, how thin may the tip of a 10 metre tree be before the air around it gives way on a clear day? In real life that faint glow at sharp points is called St Elmo's fire, and sailors saw it on their masts before storms."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-voyager",
+          "kind": "Long read",
+          "tint": "",
+          "title": "Voyager 1 went silent. The clue was from 1981.",
+          "summary": "In November the farthest machine we ever built stopped making sense, four days before a historic moment. Each question to it takes two days.",
+          "source": "NASA Voyager blog, 22 December 2026",
+          "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+          "minutes": 9,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "fill",
+              "d": "M 176 22 Q 124 74 176 150 Q 200 120 200 86 Q 200 50 176 22 Z",
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 176 22 L 132 88",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 176 150 L 132 88",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 132,
+              "y": 88,
+              "r": 9,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 198,
+              "y": 64,
+              "w": 40,
+              "h": 46,
+              "r": 6,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 236 74 L 300 30",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 236 100 L 302 168",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 284,
+              "y": 16,
+              "w": 26,
+              "h": 22,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 286,
+              "y": 156,
+              "w": 26,
+              "h": 26,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 218 110 L 206 196",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 120 92 L 52 128",
+              "c": "red",
+              "w": 7,
+              "dash": true
+            },
+            {
+              "t": "circle",
+              "x": 28,
+              "y": 142,
+              "r": 17,
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 40,
+              "y": 40,
+              "r": 3,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 90,
+              "y": 24,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 70,
+              "y": 186,
+              "r": 3,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 128,
+              "y": 178,
+              "r": 4,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 296,
+              "y": 98,
+              "r": 3,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 18,
+              "y": 92,
+              "r": 3,
+              "c": "ink"
+            },
+            {
+              "t": "circle",
+              "x": 252,
+              "y": 18,
+              "r": 3,
+              "c": "ink"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "On 14 November 2026, a big dish near Canberra was listening to Voyager 1, as it had thousands of times before. The signal was there. It was as steady as ever. But there was nothing in it."
+            },
+            {
+              "type": "p",
+              "text": "No science. No temperatures, no voltages, no \"I'm fine\". Just a tone, like a phone line where somebody has picked up and isn't speaking."
+            },
+            {
+              "type": "p",
+              "text": "It could hardly have been a worse moment. In four days, Voyager 1 was going to pass a line that no machine had ever reached. It would be so far away that its radio signal, moving at the speed of light, needed a full day to get home. NASA had the announcement ready. And the star of the show had stopped talking."
+            },
+            {
+              "type": "h",
+              "text": "What a tone can tell you"
+            },
+            {
+              "type": "p",
+              "text": "Start with what the team still had. A spacecraft's radio sends a pure, steady wave, called the carrier. To send data, you wobble that wave in a pattern of ones and zeros. The carrier is the paper, and the data is the writing."
+            },
+            {
+              "type": "p",
+              "text": "So a carrier with no data says a lot. The radio works, because there is a wave. The big antenna still points at Earth, because the wave is arriving. The power is on. Whatever broke, it broke before the radio, in the place where the writing is prepared."
+            },
+            {
+              "type": "p",
+              "text": "On Voyager 1 that place is a computer called the flight data subsystem, FDS for short. It is one of three computers on board. It collects the measurements from all the instruments and the health of the spacecraft, packs them into one stream, and hands them to the radio. By 18 November, suspicion had fallen on it."
+            },
+            {
+              "type": "p",
+              "text": "That is good debugging, and nobody had touched anything yet. Before you ask what is broken, list everything that must be working for you to see what you see."
+            },
+            {
+              "type": "h",
+              "text": "A line in the dark"
+            },
+            {
+              "type": "p",
+              "text": "Meanwhile the spacecraft flew on. At 5:16 in the morning in New York on 18 November, it was 25.9 billion kilometres from Earth, one light-day. The engineers knew because they could calculate its path. The confirmation arrived a day later, as it had to, when the tone that had left at that moment came in."
+            },
+            {
+              "type": "p",
+              "text": "It is hard to feel that distance, so try the speed. Voyager 1 does about 61,000 kilometres an hour. It would cross India from north to south in about three minutes. It has been going since 1977, more than 49 years, and has covered one day of light."
+            },
+            {
+              "type": "p",
+              "text": "Each day it gets another 1.5 million kilometres ahead. So each day the delay grows by nearly five seconds."
+            },
+            {
+              "type": "h",
+              "text": "Debugging with a two-day echo"
+            },
+            {
+              "type": "p",
+              "text": "Now think about what this does to fixing a bug."
+            },
+            {
+              "type": "p",
+              "text": "You have an idea. You send a command. It travels for a day. Voyager acts on it, and the result travels for a day. You find out 48 hours later whether you were right. And if your command made things worse, you find that out 48 hours later too."
+            },
+            {
+              "type": "p",
+              "text": "In the 35 days that this problem lasted, there was time for at most 17 questions and answers, one after the other. I have used more print statements than that in an evening."
+            },
+            {
+              "type": "p",
+              "text": "It changes how you work. You can't poke around and see what happens. You have to read, think, and ask the question that tells you most. So the team did something that sounds very old-fashioned. They went to the archive."
+            },
+            {
+              "type": "h",
+              "text": "The same silence, 45 years earlier"
+            },
+            {
+              "type": "p",
+              "text": "Voyager 1 had gone quiet like this before. In 1981, not long after it flew past Saturn, it also sent a carrier with no data in it."
+            },
+            {
+              "type": "p",
+              "text": "Somebody had written down what happened then. And the records from 1981 pointed at something specific: the FDS keeps a list of settings, called state vectors, which tell it how to do its job. Back then those settings had been wrong, and it had stopped the data."
+            },
+            {
+              "type": "p",
+              "text": "In 2026 it was the same kind of trouble. The settings had been scrambled. The engineers reset the FDS and put the right values back. On 8 December the health data began to flow. The spacecraft was all right."
+            },
+            {
+              "type": "p",
+              "text": "They didn't rush it. For more than a week they kept it in a careful mode that sends only health data, until they were sure. On 17 December they gave the order to start the science again. Two days later, on 19 December, the first of it reached Earth."
+            },
+            {
+              "type": "p",
+              "text": "Think about the person who filled in that report in 1981. They had no idea that it would matter. They may well have been bored. Forty-five years later, it told the team where to look."
+            },
+            {
+              "type": "h",
+              "text": "The other 14 November"
+            },
+            {
+              "type": "p",
+              "text": "Here is an odd coincidence. Three years earlier, in 2023, Voyager 1 had stopped sending readable data as well. That was also on 14 November."
+            },
+            {
+              "type": "p",
+              "text": "It was a different fault, and a much worse one. The FDS was still sending, but it made no sense. Again there was a long search, and in March 2024 the team found the cause. A single chip had died. It held a part of the FDS memory, and in that part was some of the software."
+            },
+            {
+              "type": "p",
+              "text": "You can't replace a chip at that distance. The code that lived there was gone. So they decided to put the code somewhere else."
+            },
+            {
+              "type": "p",
+              "text": "And that was the next problem. There was no free place in memory big enough to hold it in one piece. So they cut the code into sections and tucked each one into a different gap. The sections still had to work together as if nothing had happened. And everywhere in memory where another piece of code said \"jump to this address\", and the address had moved, that had to be changed too."
+            },
+            {
+              "type": "p",
+              "text": "Miss one, and the computer jumps into a dead chip."
+            },
+            {
+              "type": "p",
+              "text": "They moved the most urgent part first, the code that reports the spacecraft's health. It went up on 18 April 2024. At that time the signal took 22 and a half hours each way. On 20 April the answer came back. For the first time in five months, Voyager 1 made sense. The science followed later that spring."
+            },
+            {
+              "type": "p",
+              "text": "It is as if you had to rewrite a book that somebody else is reading aloud, in the margins, with a two-day delay, and he must not stumble."
+            },
+            {
+              "type": "h",
+              "text": "Old, cold and running out"
+            },
+            {
+              "type": "p",
+              "text": "There is a reason the team is so careful. Both Voyagers are powered by plutonium, which gives off heat as it decays. Each year there are about 4 watts less."
+            },
+            {
+              "type": "p",
+              "text": "So for years they have been switching things off. According to NASA's table, two instruments on Voyager 1 are still on: one that measures magnetic fields, and one that listens to waves in the thin gas out there. Earlier in 2026, engineers turned off three devices and used others in their place that need less power. That should keep the science running at least until the 50th birthday of the launches, in the summer of 2027."
+            },
+            {
+              "type": "p",
+              "text": "Every other machine that studies space does so from inside the Sun's bubble, the region that its wind has blown clear. Voyager 1 left it in 2012 and Voyager 2 in 2018. Nothing else has sent us measurements from out there. When they stop, we will have to wait a long time for the next ones."
+            },
+            {
+              "type": "h",
+              "text": "It isn't over yet"
+            },
+            {
+              "type": "p",
+              "text": "If this were a film, it would end in December. It doesn't. Nobody has said yet why the settings got scrambled in the first place."
+            },
+            {
+              "type": "p",
+              "text": "The reset also left something behind. The computers on board each keep time, and the one that handles commands is now expected to be out of step with the FDS. A timing test has to show whether its clock needs resetting. The stored plan that says where the spacecraft should point needs its times corrected as well. Both are planned for the first weeks of this year. Right now Voyager can still aim its antenna well enough to talk to us. Getting it perfect again may take months."
+            },
+            {
+              "type": "p",
+              "text": "The engineers have also asked for a full copy of the memory. Two of the three computers have sent theirs, and the third will follow. So at this moment somebody is reading the insides of a computer from the 1970s, line by line, looking for the thing that went wrong."
+            },
+            {
+              "type": "h",
+              "text": "What I take from it"
+            },
+            {
+              "type": "p",
+              "text": "Three small lessons, all of which work at any distance."
+            },
+            {
+              "type": "p",
+              "text": "A steady tone is information. When something fails, what still works narrows it down faster than what doesn't."
+            },
+            {
+              "type": "p",
+              "text": "If each test is expensive, think longer before each one. Two days of waiting made this team better at asking. Most of us run the program again before we have read the error."
+            },
+            {
+              "type": "p",
+              "text": "And write down what went wrong, even when it is fixed and you never want to see it again. Put the date on it. Say what it looked like from the outside, because that is what the next person will have in front of them. You don't know who will need it. In this case it was a team 45 years later, looking after a machine that nobody expected to live this long."
+            },
+            {
+              "type": "check",
+              "text": "Voyager 1 was sending a clean carrier with no data in it. Why did that point to the FDS, and not to the radio or the antenna?",
+              "answer": "The carrier is made by the radio and only reaches us if the antenna points at Earth. Since it arrived, both were working. What was missing was the data, and the computer that prepares the data is the FDS."
+            },
+            {
+              "type": "try",
+              "text": "Write a bug report for your future self about the last bug you fixed. Five lines: what it looked like from the outside, what you first believed, what it really was, how you could tell, and how you fixed it. Put it in the project folder. Then look for a bug you solved a year ago and see how much of it you can still explain."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: move a program off a dead chip",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "The 2024 repair sounds simple: copy the code somewhere else. I wanted to feel why it isn't. So I built a toy computer, killed one of its chips, and tried to save the program. This is not the real spacecraft's code, which works differently. It is the same kind of job, small enough to hold in your head."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: dead_chip.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/dead_chip.py"
+                },
+                {
+                  "type": "h",
+                  "text": "The machine"
+                },
+                {
+                  "type": "p",
+                  "text": "It has 64 words of memory, on 8 chips with 8 words each. Program and data share it. The computer keeps one number in its hand, and knows eight instructions: SEND, LOAD, ADD, SUB, STORE, JUMP, JZERO (jump if the number in hand is zero) and HALT."
+                },
+                {
+                  "type": "p",
+                  "text": "The program reads three sensors, sends each value to Earth, and adds them up on the way. At the end it sends the total, so that the ground can check it:"
+                },
+                {
+                  "type": "code",
+                  "text": "healthy:   7, 9, 4, 20     stopped cleanly"
+                },
+                {
+                  "type": "p",
+                  "text": "Since 7 + 9 + 4 = 20, all is well."
+                },
+                {
+                  "type": "h",
+                  "text": "Killing chip 2"
+                },
+                {
+                  "type": "p",
+                  "text": "Chip 2 holds the words 16 to 23. From now on, each of them reads as 0. On this machine, 0 happens to mean \"SEND\". Here is what Earth receives:"
+                },
+                {
+                  "type": "code",
+                  "text": "chip 2 dies:   7, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 2, 2, 2, 2, 2, -5 ..."
+                },
+                {
+                  "type": "p",
+                  "text": "The first value is right, and so is the second. Then the program jumps into the dead chip, finds eight SENDs in a row, and repeats the number in its hand. Then it stumbles into healthy code on the far side, goes back, and does it again. It never stops."
+                },
+                {
+                  "type": "p",
+                  "text": "If you only saw the signal, you might think that a sensor was stuck at 9. The sensors are fine. The program is hurt. Something similar made the real case hard: the data was nonsense, and nonsense doesn't say where it comes from."
+                },
+                {
+                  "type": "h",
+                  "text": "Finding room"
+                },
+                {
+                  "type": "p",
+                  "text": "Eight words are lost. We know what they should be, because the program is written down on Earth. Where can they go? Other programs use most of the memory. Here are the free gaps:"
+                },
+                {
+                  "type": "code",
+                  "text": "35 to 38     4 words\n46 to 48     3 words\n51 to 53     3 words\n57 to 59     3 words\nand two single words"
+                },
+                {
+                  "type": "p",
+                  "text": "Fifteen free words, and we need eight. It sounds easy. But no gap holds eight in a row, so the code must be cut up. And a computer just runs on to the next word. At the end of each piece, you have to add a JUMP to the next piece."
+                },
+                {
+                  "type": "p",
+                  "text": "So each piece costs one more word. A gap of 4 holds only 3 lines of the program. A gap of 3 holds 2. A gap of 1 is useless, since the jump fills it. In the end, eight lines took four gaps and twelve words."
+                },
+                {
+                  "type": "h",
+                  "text": "It's all there, and it still doesn't work"
+                },
+                {
+                  "type": "p",
+                  "text": "I copied the eight lines into the gaps and added the jumps. Every line of the program was now in healthy memory. Then I ran it:"
+                },
+                {
+                  "type": "code",
+                  "text": "moved, not patched:   7, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 2, 2, 2, 2, 2, -5 ..."
+                },
+                {
+                  "type": "p",
+                  "text": "Exactly the same rubbish. Not similar. The same, number for number. All my work had changed nothing."
+                },
+                {
+                  "type": "p",
+                  "text": "The reason is at address 14, which was never damaged. It says JUMP 16. It sits on a healthy chip, in the healthy part of the program, and it sends the computer to the old address, straight into the dead chip. My repaired code sat in its gaps, perfect, and nobody called it."
+                },
+                {
+                  "type": "h",
+                  "text": "The patches"
+                },
+                {
+                  "type": "p",
+                  "text": "So the last step is to go through the whole program and look for every address that moved. There were three:"
+                },
+                {
+                  "type": "code",
+                  "text": "14   JUMP 16    becomes   JUMP 35\n32   JUMP 20    becomes   JUMP 47\n22   JZERO 18   becomes   JZERO 37"
+                },
+                {
+                  "type": "p",
+                  "text": "The third is a nice one. That line moved itself, and it pointed to another line that had moved too. And the second is a trap. In a healthy run, line 32 is never reached, because it only runs when the check on the total fails. If I had forgotten it, every test would have passed. It would have waited there until the day something else went wrong."
+                },
+                {
+                  "type": "p",
+                  "text": "Now it works:"
+                },
+                {
+                  "type": "code",
+                  "text": "moved and patched:   7, 9, 4, 20     stopped cleanly"
+                },
+                {
+                  "type": "p",
+                  "text": "The dead chip is still dead, and the program no longer goes near it."
+                },
+                {
+                  "type": "h",
+                  "text": "Why the real one was harder"
+                },
+                {
+                  "type": "p",
+                  "text": "In my toy, each address sits in a field of its own, so the program can find them all. Old code isn't always so polite. An address can be built by adding two numbers, or a program can use one of its own instructions as data. And I could run my fix in a hundredth of a second, as often as I liked. They had one try every two days."
+                },
+                {
+                  "type": "p",
+                  "text": "If you've used C++, you have met this job without seeing it. When you build a program, the linker takes pieces of code, chooses where each goes, and then fixes all the addresses that point from one to another. It is called relocation. The Voyager team did it by hand."
+                },
+                {
+                  "type": "h",
+                  "text": "Change it and see"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess first. It runs in an instant."
+                },
+                {
+                  "type": "p",
+                  "text": "Kill chip 1 as well, by making DEAD cover 8 to 23. Is there still room? What does the program say?"
+                },
+                {
+                  "type": "p",
+                  "text": "Put sensor data on the dead chip: move the reading at 42 to address 20, and change the line that loads it. Code can be restored from a listing on Earth. Can this?"
+                },
+                {
+                  "type": "p",
+                  "text": "Make a dead word read as 511, all ones, instead of 0. On this machine that means HALT. Is it easier or harder to notice from Earth?"
+                },
+                {
+                  "type": "p",
+                  "text": "Skip the patch at address 32 on purpose, then change the SUB at 30 so that the check fails. How long would a bug like that stay hidden in one of your own programs?"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "items": [
         {
