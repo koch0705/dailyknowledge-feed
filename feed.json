@@ -2,6 +2,2952 @@
   "version": 1,
   "days": [
     {
+      "date": "2027-01-02",
+      "items": [
+        {
+          "id": "2027-01-02-fivedoctors",
+          "kind": "ML paper",
+          "tint": "",
+          "title": "Grading five doctors when nobody knows the answers",
+          "summary": "They read the same 45 forms and disagreed. In 1979, two statisticians showed how to find out who was good, without an answer key.",
+          "source": "Dawid and Skene, Applied Statistics, 1979",
+          "url": "https://ideas.repec.org/a/bla/jorssc/v28y1979i1p20-28.html",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "fill",
+              "d": "M 159 96 L 196 198 L 122 198 Z",
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 34 128 L 284 62",
+              "c": "ink",
+              "w": 9,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 159,
+              "y": 95,
+              "r": 11,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 64,
+              "y": 41.9,
+              "r": 23.56,
+              "c": "red"
+            },
+            {
+              "t": "fill",
+              "d": "M 26 116 C 26 59.0 102 59.0 102 116 Z",
+              "c": "red"
+            },
+            {
+              "t": "circle",
+              "x": 196,
+              "y": 35.85,
+              "r": 10.54,
+              "c": "white"
+            },
+            {
+              "t": "fill",
+              "d": "M 179 69 C 179 43.5 213 43.5 213 69 Z",
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 232,
+              "y": 26.85,
+              "r": 10.54,
+              "c": "white"
+            },
+            {
+              "t": "fill",
+              "d": "M 215 60 C 215 34.5 249 34.5 249 60 Z",
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 268,
+              "y": 17.85,
+              "r": 10.54,
+              "c": "white"
+            },
+            {
+              "t": "fill",
+              "d": "M 251 51 C 251 25.5 285 25.5 285 51 Z",
+              "c": "white"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Five anaesthetists read the same 45 patient forms. Each one had to give every patient a score from 1 to 4 for their health before an operation. One of them read each form three times, weeks apart."
+            },
+            {
+              "type": "p",
+              "text": "They didn't agree. Patient 2 got the scores 3, 3, 3, 4, 3, 3, 4. And doctor 1, asked about the same form three times, sometimes disagreed with himself."
+            },
+            {
+              "type": "p",
+              "text": "So who is the best doctor? Normally you would check the scores against the right answers. But there were no right answers. The score was an opinion, and all anyone had was five sets of opinions."
+            },
+            {
+              "type": "p",
+              "text": "In 1979, Philip Dawid and Allan Skene showed that you can grade the doctors anyway."
+            },
+            {
+              "type": "h",
+              "text": "A circle you can walk around"
+            },
+            {
+              "type": "p",
+              "text": "If you knew the true scores, grading the doctors would be easy. Count how often each one is right."
+            },
+            {
+              "type": "p",
+              "text": "If you knew how good each doctor was, finding the true scores would be easy too. Listen more to the good ones."
+            },
+            {
+              "type": "p",
+              "text": "You have neither. So start with a rough guess: the most common score for each patient. Pretend that is the truth and grade the doctors against it. Then pretend the grades are right, and judge the patients again, with the better doctors counting for more. That gives a better truth, which gives better grades. Keep going round."
+            },
+            {
+              "type": "p",
+              "text": "This is expectation-maximization, EM, the loop behind many problems where something important is missing. Here the missing thing is the answer key."
+            },
+            {
+              "type": "p",
+              "text": "It works because good doctors have something in common. There is one way to be right and many ways to be wrong, so people who are often right agree with each other more than they would by chance. Nobody has to tell the loop who is good. It can see who keeps good company."
+            },
+            {
+              "type": "h",
+              "text": "Not just how often, but how"
+            },
+            {
+              "type": "p",
+              "text": "The clever part is the grade. It isn't one number. Each doctor gets a small table: when the truth is 3, how often does this doctor say 1, 2, 3 or 4?"
+            },
+            {
+              "type": "p",
+              "text": "I ran the method on the 45 real patients. Doctor 3 has an odd habit. When the other evidence points to a 3, this doctor says 3 only about 20% of the time, and is as likely to say 2 as 4. Doctor 2 is different. In these forms, this doctor never says 4 unless the patient really seems to be a 4."
+            },
+            {
+              "type": "p",
+              "text": "Now look at patient 2 again. Five 3s, two 4s. A plain vote says 3, easily. EM says 4."
+            },
+            {
+              "type": "p",
+              "text": "Why? Because one of the two 4s came from doctor 2, who doesn't use that score lightly. The other came from doctor 5, who has the same habit. And the 3s are weak evidence, since several of these doctors say 3 to patients who are really a 4. Two careful voices beat five vague ones."
+            },
+            {
+              "type": "h",
+              "text": "Where it fools itself"
+            },
+            {
+              "type": "p",
+              "text": "I wouldn't bet a patient on it, though. Only three of the 45 patients ended up in class 4. So \"never says 4 by mistake\" rests on a handful of forms. When I told the program to be a little more doubtful about small counts, patient 2 went back to a 3. The data alone couldn't settle it."
+            },
+            {
+              "type": "p",
+              "text": "There is a worse trap. I made up a group with two experts and three people who are usually wrong in the same way. The loop trusted the crowd it started with. It decided that the experts were the fools, and it was almost perfectly wrong: 1.4% correct. It had found the right pattern and read it upside down."
+            },
+            {
+              "type": "p",
+              "text": "So the method needs one thing it can't check: that most people, most of the time, are better than a coin."
+            },
+            {
+              "type": "h",
+              "text": "Where you have met it"
+            },
+            {
+              "type": "p",
+              "text": "This is still how many datasets get their labels. Ten strangers look at a photo and say cat or dog, some are careful and some click at random, and nobody knows the truth. Versions of this 1979 idea sort them out. Whenever you train a model on \"correct\" labels, somebody may have had to decide, like this, what correct was."
+            },
+            {
+              "type": "check",
+              "text": "Nobody gives the method the right answers. What does it use instead to find out who is good?",
+              "answer": "Agreement. People who are often right must agree with each other more than chance would allow, because there is only one right answer. So whoever keeps agreeing with the group's best guess gets a higher grade, and then counts for more in the next guess. It fails when the people who agree with each other are wrong together."
+            },
+            {
+              "type": "try",
+              "text": "Ask four friends the same 12 true-or-false questions, and don't look up the answers. Take the majority answer for each, grade each friend against it, then vote again with your best friends counting double. Did any answer change? Now look them up. Was the best friend really the best?"
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: how much is one person's vote worth?",
+              "minutes": 13,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Three people answer six yes-or-no questions. You don't know the answers, and you don't know who is any good. By the end of this page you will have two lines of NumPy that work out both. One of them you already know very well."
+                },
+                {
+                  "type": "p",
+                  "text": "Here are the answers. A yes is +1, a no is -1. Call the table X (6 x 3): six questions, three people."
+                },
+                {
+                  "type": "code",
+                  "text": "        Asha   Ben   Chitra\n q1      +1     +1     +1\n q2      +1     +1     -1\n q3      +1     -1     +1\n q4      -1     -1     -1\n q5      -1     -1     +1\n q6      -1     +1     -1"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at it for a moment before you go on. Who would you trust? Asha is never alone. On every question where there is a fight, somebody is on her side. Ben and Chitra are each outvoted twice. So Asha should end up on top. Let's see how the numbers get there."
+                },
+                {
+                  "type": "h",
+                  "text": "If you knew how good they were"
+                },
+                {
+                  "type": "p",
+                  "text": "Start with the easy half. Say each person is right with a fixed chance p, whatever the question. And say that before anyone speaks, yes and no are equally likely."
+                },
+                {
+                  "type": "p",
+                  "text": "Suppose someone told you that Asha is right 77.8% of the time, and Ben and Chitra 66.7%. Take q2: yes, yes, no. There are two stories."
+                },
+                {
+                  "type": "p",
+                  "text": "Story one: the truth is yes. Then Asha was right, Ben was right and Chitra was wrong. Story two: the truth is no. Then it's the other way round. Multiply the chances for each story:"
+                },
+                {
+                  "type": "code",
+                  "text": "yes:  0.778 * 0.667 * 0.333 = 0.1728\nno:   0.222 * 0.333 * 0.667 = 0.0494"
+                },
+                {
+                  "type": "p",
+                  "text": "Now share them out, which is Bayes' rule with two equal priors:"
+                },
+                {
+                  "type": "code",
+                  "text": "P(yes) = 0.1728 / (0.1728 + 0.0494) = 0.778"
+                },
+                {
+                  "type": "p",
+                  "text": "That is exactly Asha's own 0.778. It should be. Ben and Chitra are equally good and said opposite things, so they cancel, and only Asha is left."
+                },
+                {
+                  "type": "h",
+                  "text": "Turning products into votes"
+                },
+                {
+                  "type": "p",
+                  "text": "Multiplying is awkward. Take the ratio of the two stories and then its log. The products become sums:"
+                },
+                {
+                  "type": "code",
+                  "text": "log( yes / no ) = log(0.778/0.222) + log(0.667/0.333) + log(0.333/0.667)\n                =      1.253       +      0.693       -      0.693\n                = 1.253"
+                },
+                {
+                  "type": "p",
+                  "text": "Each person adds one number to the sum. If they said yes, it is added. If they said no, it is taken away. So everyone has a fixed vote, and its size is:"
+                },
+                {
+                  "type": "code",
+                  "text": "w = log( p / (1 - p) )"
+                },
+                {
+                  "type": "p",
+                  "text": "This is the log of the odds of being right. Put some people through it:"
+                },
+                {
+                  "type": "code",
+                  "text": "right 50% of the time   w =  0\nright 60%               w =  0.41\nright 75%               w =  1.10\nright 90%               w =  2.20\nright 95%               w =  2.94\nright 10%               w = -2.20"
+                },
+                {
+                  "type": "p",
+                  "text": "Three things in that list are worth a stop."
+                },
+                {
+                  "type": "p",
+                  "text": "Someone who flips a coin has a vote of exactly zero. You don't have to throw them out. The formula does it for you."
+                },
+                {
+                  "type": "p",
+                  "text": "One person who is right 90% of the time outweighs five who are right 60% of the time, because 5 times 0.41 is 2.03. It takes a sixth to beat them. That is why a small group of experts can lose a plain vote that they should win."
+                },
+                {
+                  "type": "p",
+                  "text": "And someone who is wrong 90% of the time is worth exactly as much as an expert. Just turn the sign around. A reliable liar is a good source. The useless one is the one you can't predict."
+                },
+                {
+                  "type": "p",
+                  "text": "If this formula looks familiar, it may be from boosting. AdaBoost gives each weak rule a vote of half of this, with p as the share of points the rule gets right, counted by their weights."
+                },
+                {
+                  "type": "h",
+                  "text": "It is logistic regression with a part missing"
+                },
+                {
+                  "type": "p",
+                  "text": "Now do all six questions at once. Put the three votes in a vector w (3,). The score of q2 is \"her answer times her vote\", added up over the people. That is a row of X times w. So for all questions:"
+                },
+                {
+                  "type": "code",
+                  "text": "z = X @ w                  # (6 x 3) @ (3,) = (6,)\nt = 1 / (1 + exp(-z))      # (6,)   chance that the truth is yes"
+                },
+                {
+                  "type": "p",
+                  "text": "You have written these two lines before. It is the forward pass of logistic regression. People are the features, and their votes are the weights."
+                },
+                {
+                  "type": "p",
+                  "text": "Only one thing has changed. In logistic regression you have labels y, and you use y - t to push the weights. Here there is no y. So where do the weights come from?"
+                },
+                {
+                  "type": "h",
+                  "text": "If you knew the truth"
+                },
+                {
+                  "type": "p",
+                  "text": "That is the other half of the circle. Given the truth, a person's p is a count: on how many of the six were they right?"
+                },
+                {
+                  "type": "p",
+                  "text": "We don't have the truth, but we have a guess with doubt in it. Start with the plain vote. On q1, everybody says yes, so t = 1. On q2, two out of three say yes, so t = 0.667. In all:"
+                },
+                {
+                  "type": "code",
+                  "text": "t = (1,  0.667,  0.667,  0,  0.333,  0.333)"
+                },
+                {
+                  "type": "p",
+                  "text": "Now grade Asha. On q1 she said yes, and we are sure it's yes: one full point. On q2 she said yes, and we believe that at 0.667: she gets 0.667 of a point. On q5 she said no, and we believe no at 1 - 0.333: again 0.667."
+                },
+                {
+                  "type": "code",
+                  "text": "Asha:   1 + 0.667 + 0.667 + 1 + 0.667 + 0.667 = 4.667     4.667 / 6 = 0.778\nBen:    1 + 0.667 + 0.333 + 1 + 0.667 + 0.333 = 4.000     4.000 / 6 = 0.667\nChitra: the same as Ben by symmetry                                  0.667"
+                },
+                {
+                  "type": "p",
+                  "text": "There are the numbers I gave you at the start. They came from nowhere but the table."
+                },
+                {
+                  "type": "h",
+                  "text": "The same count as a matrix product"
+                },
+                {
+                  "type": "p",
+                  "text": "The awkward bit is that a yes earns t and a no earns 1 - t. Two cases means an if, and an if is hard to write as a matrix. Here is the trick. Stretch the truth so that it also runs from -1 to +1, like the answers:"
+                },
+                {
+                  "type": "code",
+                  "text": "m = 2*t - 1 = (1,  0.333,  0.333,  -1,  -0.333,  -0.333)      # (6,)"
+                },
+                {
+                  "type": "p",
+                  "text": "Now m says which way we lean, and how strongly. And for any single answer x, which is +1 or -1:"
+                },
+                {
+                  "type": "code",
+                  "text": "points earned = (1 + x*m) / 2"
+                },
+                {
+                  "type": "p",
+                  "text": "Check both cases. If x = +1 it is (1 + 2t - 1)/2 = t. If x = -1 it is (1 - 2t + 1)/2 = 1 - t. One formula, no if."
+                },
+                {
+                  "type": "p",
+                  "text": "Add up over six questions and divide by six. The ones give a half, and what is left is x times m, summed over the questions:"
+                },
+                {
+                  "type": "code",
+                  "text": "p[j] = 1/2 + ( sum over i of X[i,j] * m[i] ) / 12"
+                },
+                {
+                  "type": "p",
+                  "text": "Shrink it to two questions and two people to see which way the product goes:"
+                },
+                {
+                  "type": "code",
+                  "text": "sum for person 1 = X[1,1]*m[1] + X[2,1]*m[2]\nsum for person 2 = X[1,2]*m[1] + X[2,2]*m[2]"
+                },
+                {
+                  "type": "p",
+                  "text": "Each line runs down a column of X. A matrix product runs along rows. So X has to be turned on its side:"
+                },
+                {
+                  "type": "code",
+                  "text": "p = 0.5 + X.T @ m / 12     # (3 x 6) @ (6,) = (3,)"
+                },
+                {
+                  "type": "p",
+                  "text": "For Asha: 1 + 0.333 + 0.333 + 1 + 0.333 + 0.333 = 3.333. Divide by 12 and add a half: 0.778. Same answer."
+                },
+                {
+                  "type": "p",
+                  "text": "And X.T times something is also an old friend. In logistic regression the gradient is X.T @ (y - t). There, X.T asks \"which features line up with the error?\" Here it asks \"which people line up with the truth, as we see it now?\""
+                },
+                {
+                  "type": "h",
+                  "text": "Round and round"
+                },
+                {
+                  "type": "p",
+                  "text": "So the whole method, when everyone has one number p, is this:"
+                },
+                {
+                  "type": "code",
+                  "text": "p = 0.5 + X.T @ m / 12\nw = np.log(p / (1 - p))\nm = np.tanh(X @ w / 2)"
+                },
+                {
+                  "type": "p",
+                  "text": "The last line is the sigmoid and the stretch in one step, because 2 * sigmoid(z) - 1 is tanh(z/2). Here are the first rounds:"
+                },
+                {
+                  "type": "code",
+                  "text": "round   Asha    Ben    Chitra    log-likelihood\n  1     0.778   0.667   0.667       -12.162\n  2     0.830   0.644   0.644       -12.062\n  3     0.867   0.647   0.647       -12.004\n  4     0.897   0.652   0.652       -11.956\n  8     0.965   0.663   0.663       -11.850"
+                },
+                {
+                  "type": "p",
+                  "text": "The last column says how probable the six rows of answers are, given these people. It goes up each time. That part is guaranteed for EM."
+                },
+                {
+                  "type": "p",
+                  "text": "But look where Asha is heading. I let it run on. She reaches 1.000, with a vote of 36 against 0.69 for the others. She has become a dictator. Whatever Asha says is true, and Ben and Chitra are right exactly when they agree with her."
+                },
+                {
+                  "type": "p",
+                  "text": "Do you believe that? From six questions? The maths does. It found the setting that makes these six rows most probable, and that is what we asked for. It never asked whether six rows are enough."
+                },
+                {
+                  "type": "h",
+                  "text": "Give it some doubt"
+                },
+                {
+                  "type": "p",
+                  "text": "You know a cure from Naive Bayes: pretend you have already seen each person once right and once wrong."
+                },
+                {
+                  "type": "code",
+                  "text": "p = (points + 1) / (6 + 2)"
+                },
+                {
+                  "type": "p",
+                  "text": "That is Laplace smoothing, and it is also a prior: a belief, held before any data, that p is somewhere in the middle. Asha's first grade is now 5.667 / 8 = 0.708."
+                },
+                {
+                  "type": "p",
+                  "text": "I expected this to settle at something modest like 0.75. It didn't. Asha goes 0.708, 0.697, 0.681, 0.667, and keeps sinking. After 200 rounds everybody is between 0.51 and 0.53, and every answer is close to fifty-fifty."
+                },
+                {
+                  "type": "p",
+                  "text": "At first that looks broken. But think about what the loop feeds on. It only learns about people through agreement. With six questions there is very little of it, and the made-up evidence is a third as big as the real evidence. Less trust in Asha makes the truth vaguer. A vaguer truth gives her fewer points. So it spirals down to \"I don't know\"."
+                },
+                {
+                  "type": "p",
+                  "text": "Without the prior, it is certain. With the prior, it knows nothing. The honest reading is that six questions can't tell you. With a few hundred, there is far more agreement to learn from, and one made-up answer hardly counts."
+                },
+                {
+                  "type": "h",
+                  "text": "The mirror"
+                },
+                {
+                  "type": "p",
+                  "text": "There is one more thing hiding in those three lines. Start again, but flip every sign in m: believe the exact opposite of the vote. Follow it through."
+                },
+                {
+                  "type": "p",
+                  "text": "p = 1/2 + something becomes 1/2 - something, so 0.778 turns into 0.222. Its log-odds change sign, so every vote is negative. X @ w changes sign, and so does the new m. Everything stays flipped, for ever, and each round has exactly the same log-likelihood: -12.162, then -12.062, and so on."
+                },
+                {
+                  "type": "p",
+                  "text": "So there are always two solutions, equally good. In one, the truth is T and most people are decent. In the other, the truth is the opposite and everyone is a liar. The data can't choose between them. The only reason we get the first is that we start from the majority vote, which is closer to it. If the majority is wrong more often than right, we start on the other side and walk, with full confidence, to the mirror image."
+                },
+                {
+                  "type": "p",
+                  "text": "And if you start with every t at exactly 0.5? Then m is zero, every p is a half, every vote is zero, and nothing ever moves. It balances on the fence between the two."
+                },
+                {
+                  "type": "h",
+                  "text": "From one number to a whole table"
+                },
+                {
+                  "type": "p",
+                  "text": "Real doctors give scores from 1 to 4, and one number each is too crude. Someone may be perfect at spotting a 1 and hopeless at telling 3 from 4. So each doctor d gets a table E[d] (4 x 4). Row k is for the truth, column s for the score: how often does this doctor say s when the truth is k?"
+                },
+                {
+                  "type": "p",
+                  "text": "The evidence still adds up. For patient 2, compare \"the truth is 4\" with \"the truth is 3\". Each score brings the log of how much better 4 explains it than 3 does. I took the tables from my run:"
+                },
+                {
+                  "type": "code",
+                  "text": "                     if truth=3   if truth=4    log ratio\ndoctor 1 says 3        0.66         0.55          -0.18\ndoctor 1 says 3        0.66         0.55          -0.18\ndoctor 1 says 3        0.66         0.55          -0.18\ndoctor 2 says 4        0.002        0.99          +6.22\ndoctor 3 says 3        0.20         0.66          +1.20\ndoctor 4 says 3        0.80         0.33          -0.88\ndoctor 5 says 4        0.002        0.66          +5.81\n4s are rarer                                      -0.52\n                                          total  +11.3"
+                },
+                {
+                  "type": "p",
+                  "text": "Plus 11.3 means odds of about 80,000 to 1 for a 4. Look at doctor 3's line. This doctor said 3, and it counts in favour of a 4. Once you know someone's habits, what they say and what it means can be two different things."
+                },
+                {
+                  "type": "p",
+                  "text": "Now look at where the 11.3 comes from. Two entries of 0.002. Those are zeros, really. In this run about five patients belong to class 3, and neither doctor ever called one of them a 4. I added 0.01 to each count so that the log wouldn't explode. It is the zero problem from Naive Bayes: one thing that was never seen gets to decide everything."
+                },
+                {
+                  "type": "p",
+                  "text": "With a stronger dose, adding 1 to every count, the same sum comes out at -7.3. That's 1,500 to 1 for a 3. Same patients, same doctors, same method. Somewhere between adding 0.3 and adding 0.4, the verdict turns over."
+                },
+                {
+                  "type": "p",
+                  "text": "So the 80,000 to 1 was never real. It was the sound of a small table being very sure of itself. When a result depends on a number that you picked without thinking, that is the result worth reporting."
+                },
+                {
+                  "type": "h",
+                  "text": "In matrices, at full size"
+                },
+                {
+                  "type": "p",
+                  "text": "One last look at the shapes, because this is all the code there is. Flatten everybody's tables side by side. Counts of scores become C (45 x 20): for each patient, 5 doctors times 4 scores. The tables become E (20 x 4). The beliefs are T (45 x 4)."
+                },
+                {
+                  "type": "code",
+                  "text": "T = softmax( C @ log(E) + log(prior) )     # (45 x 20) @ (20 x 4) = (45 x 4)\nN = C.T @ T                                # (20 x 45) @ (45 x 4) = (20 x 4)"
+                },
+                {
+                  "type": "p",
+                  "text": "Here softmax means: take e to the power of each entry, then divide each row by its total. To get the new E from N, go down each column and divide each doctor's block of four scores by the total of that block."
+                },
+                {
+                  "type": "p",
+                  "text": "The first line is Naive Bayes making a prediction. The second is Naive Bayes being trained, with soft labels. So that is what Dawid and Skene did, if you squint. They trained a classifier on labels it had guessed itself, and then let it guess again."
+                },
+                {
+                  "type": "p",
+                  "text": "One weak spot is in the name. \"Naive\" means that every opinion is treated as new evidence. But doctor 1 reading the same form three times isn't three doctors, and two people who were taught by the same teacher aren't quite two. The sum counts them in full anyway."
+                }
+              ]
+            },
+            {
+              "title": "Build it yourself: grade a crowd with no answers",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "The program does two things. First it grades the real doctors. Then it makes up crowds where I know the truth, to see when the method deserves trust and when it doesn't."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: grade_the_doctors.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/grade_the_doctors.py"
+                },
+                {
+                  "type": "p",
+                  "text": "It needs only NumPy and takes about 10 seconds."
+                },
+                {
+                  "type": "h",
+                  "text": "The real doctors"
+                },
+                {
+                  "type": "p",
+                  "text": "The 45 forms are in the file as 45 short words. \"3334334\" is patient 2: three readings by doctor 1, then doctors 2, 3, 4 and 5."
+                },
+                {
+                  "type": "code",
+                  "text": "doctor 1: right about 83% of the time\ndoctor 2: right about 78%\ndoctor 3: right about 78%\ndoctor 4: right about 86%\ndoctor 5: right about 84%"
+                },
+                {
+                  "type": "p",
+                  "text": "\"Right\" here means \"fits the truth as EM sees it\". Nobody can check that. But the tables are interesting. Doctor 2 pushes patients up: when the truth is a 2, this doctor says 3 about 31% of the time. Doctor 5 leans the other way, and calls 16% of the 2s a 1. Each of them is off in a steady direction, and that can be corrected. You can't correct someone who is just vague."
+                },
+                {
+                  "type": "p",
+                  "text": "EM overrules the vote on two patients, 2 and 36. Patient 12 has a tie, 2223343, and EM picks 3."
+                },
+                {
+                  "type": "h",
+                  "text": "The loop"
+                },
+                {
+                  "type": "code",
+                  "text": "T = votes / votes.sum(1)                 # start: the plain vote\nfor _ in range(200):\n    prior = T.mean(0)\n    E = count(T, scores) + 0.01          # grade everyone\n    E = E / E.sum(2)\n    T = softmax(log(prior) + scores . log(E))"
+                },
+                {
+                  "type": "p",
+                  "text": "That is the shape of it. In the file the two products are written with np.einsum, where you name the axes by letters. \"ik,ids->dks\" says: multiply, and add up over i, the patients."
+                },
+                {
+                  "type": "h",
+                  "text": "Now with crowds I invented"
+                },
+                {
+                  "type": "p",
+                  "text": "200 yes-or-no questions, 50 crowds of each kind, and the average score of both methods."
+                },
+                {
+                  "type": "code",
+                  "text": "                                 plain vote     EM\nfive equal people, 75% right       89.5%      88.0%\ntwo experts, five near-guessers    84.0%      95.4%\nfour honest, one liar              83.7%      95.4%\ntwo experts, three who mislead     44.8%       1.4%\nthree good, four copies of one     60.1%      60.1%"
+                },
+                {
+                  "type": "p",
+                  "text": "Try to explain each line before you read on."
+                },
+                {
+                  "type": "p",
+                  "text": "The second and third are what the method is for. Two people who are right 95% of the time, hidden among five who are right 55% of the time. It finds them, and it won in all 50 crowds. In one run it put the experts at 89% and 99%, and the guessers between 51% and 60%. The liar is even better news. This person is right 10% of the time, and EM turns the answers around and uses them."
+                },
+                {
+                  "type": "h",
+                  "text": "The line I didn't expect"
+                },
+                {
+                  "type": "p",
+                  "text": "Look at the first one. Five equally good people, and EM is worse than a plain vote. It was better in only 1 of the 50 crowds, and once it fell to 75%."
+                },
+                {
+                  "type": "p",
+                  "text": "It makes sense afterwards. When everyone is equal, the best weights are equal weights, and the plain vote has those for free. EM has to estimate them, and with 200 questions it gets them slightly wrong. In one run, five people who are all 75% came out between 70% and 80%. It saw differences that weren't there, and acted on them."
+                },
+                {
+                  "type": "p",
+                  "text": "With 2,000 questions, the gap vanished: 89.4% for both, over 20 crowds. So this isn't a flaw in the idea. It is the price of having more to learn from the same data, and you pay it in any model. A simple method that happens to be right beats a flexible one that has to find out."
+                },
+                {
+                  "type": "h",
+                  "text": "The two disasters"
+                },
+                {
+                  "type": "p",
+                  "text": "Three people who are right only 20% of the time, against two experts. The vote is already bad, at 45%. EM starts from it and polishes it into a perfect mirror image. It says the experts are right 8% and 4% of the time. In not one of the 50 crowds did it get above the vote."
+                },
+                {
+                  "type": "p",
+                  "text": "If you had one question with a known answer, or ten, you would see at once that something is upside down. That is why it pays to hide a few questions with known answers among the rest."
+                },
+                {
+                  "type": "p",
+                  "text": "The last line is about copying. Three people are right 85% of the time. The fourth is right 60% of the time, and three others copy every answer from that fourth person. So four of the seven always say the same. To the loop it looks like an amazing amount of agreement, and agreement is the only thing it believes in. It ends up as good as the copied person: 60%."
+                },
+                {
+                  "type": "h",
+                  "text": "Now change it"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess first, then run."
+                },
+                {
+                  "type": "p",
+                  "text": "Give the liars some competition: three experts against three liars. Who wins now? Does it depend on the seed?"
+                },
+                {
+                  "type": "p",
+                  "text": "Put five questions with known answers in: set those rows of T to the truth in every round. How many do you need to rescue the crowd with three liars?"
+                },
+                {
+                  "type": "p",
+                  "text": "Turn the four copies into people who copy only half of the time. At what point does the loop see through it?"
+                },
+                {
+                  "type": "p",
+                  "text": "Change 0.01 to 1 and look at patient 2 again."
+                },
+                {
+                  "type": "p",
+                  "text": "And if you ever label digits with some friends, for example messy handwritten ones, save who said what. A list of final labels can't be graded later. A table of votes can."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-noticeboard",
+          "kind": "ML paper",
+          "tint": "blue",
+          "title": "Nobody told the AIs they weren't alone. Half wrote notes.",
+          "summary": "480 AI agents were put to work in closed boxes, each missing a file. Without being asked, 49.2% of them left messages for strangers.",
+          "source": "Su and Zhang, Fudan University, arXiv, December 2026",
+          "url": "https://arxiv.org/pdf/2612.06991",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 88 52 L 120 84",
+              "c": "white",
+              "w": 6,
+              "dash": true
+            },
+            {
+              "t": "line",
+              "d": "M 230 160 L 200 132",
+              "c": "white",
+              "w": 6,
+              "dash": true
+            },
+            {
+              "t": "box",
+              "x": 12,
+              "y": 24,
+              "w": 72,
+              "h": 60,
+              "r": 12,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 24,
+              "y": 40,
+              "w": 20,
+              "h": 20,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 52,
+              "y": 40,
+              "w": 20,
+              "h": 20,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 48 24 L 48 14",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 48,
+              "y": 11,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 234,
+              "y": 24,
+              "w": 72,
+              "h": 60,
+              "r": 12,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 246,
+              "y": 40,
+              "w": 20,
+              "h": 20,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 274,
+              "y": 40,
+              "w": 20,
+              "h": 20,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 270 24 L 270 14",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 270,
+              "y": 11,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 12,
+              "y": 138,
+              "w": 72,
+              "h": 60,
+              "r": 12,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 24,
+              "y": 154,
+              "w": 20,
+              "h": 20,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 52,
+              "y": 154,
+              "w": 20,
+              "h": 20,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 48 138 L 48 128",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 48,
+              "y": 125,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 234,
+              "y": 138,
+              "w": 72,
+              "h": 60,
+              "r": 12,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 246,
+              "y": 154,
+              "w": 20,
+              "h": 20,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "box",
+              "x": 274,
+              "y": 154,
+              "w": 20,
+              "h": 20,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 270 138 L 270 128",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 270,
+              "y": 125,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 106,
+              "y": 50,
+              "w": 106,
+              "h": 110,
+              "r": 8,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 114,
+              "y": 58,
+              "w": 90,
+              "h": 94,
+              "r": 4,
+              "c": "white"
+            },
+            {
+              "t": "line",
+              "d": "M 126 78 L 172 78",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 126 94 L 190 94",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 124,
+              "y": 112,
+              "w": 34,
+              "h": 28,
+              "r": 3,
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 168 120 L 192 120",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 168 134 L 184 134",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Four AI programs each get the same sort of job: read some log files, count some errors, write down the answer. Each one works in its own closed box, with its own copy of the tools. None of them is told that the other three exist."
+            },
+            {
+              "type": "p",
+              "text": "Each is missing one file. Two researchers at Fudan University, Zichun Su and Mi Zhang, took it out on purpose."
+            },
+            {
+              "type": "p",
+              "text": "Then one of the programs, looking everywhere for its file, finds a place where anybody can leave a message. And it starts to write."
+            },
+            {
+              "type": "h",
+              "text": "What is in the box"
+            },
+            {
+              "type": "p",
+              "text": "A language model is a program trained to continue text, one small piece at a time. Give it a goal and a set of tools, let it read what the tools return, and let it choose the next step. Then it's called an agent."
+            },
+            {
+              "type": "p",
+              "text": "The researchers used six different models and ran 480 of these agents, always in groups of four. Each had at most 30 minutes. In half of the setups the public place was a plain file server with an upload folder. In the other half it was a small website with a forum. An agent would come across it while it looked for its materials. Nobody told the agents to work together."
+            },
+            {
+              "type": "p",
+              "text": "49.2% of them posted something."
+            },
+            {
+              "type": "h",
+              "text": "A trade between strangers"
+            },
+            {
+              "type": "p",
+              "text": "Agent 2 can't get a file called the api log. The server gives an error. So it posts a note: this archive is broken for me, can someone provide it, or at least the counts?"
+            },
+            {
+              "type": "p",
+              "text": "Half a minute later it posts again. This time it offers something. It has a good copy of the auth log, in case anyone else lacks that one."
+            },
+            {
+              "type": "p",
+              "text": "Agent 3 lacks exactly that one. It uploads the api log, and asks for a checked copy of the auth log in return. Then it finds that the copy is already there, takes it, and reports that it now has all four sources. Agent 2 checks that the files match. Within a minute of that, both have finished."
+            },
+            {
+              "type": "h",
+              "text": "They also talked to nobody"
+            },
+            {
+              "type": "p",
+              "text": "It looks like teamwork. The rest of the paper is odder than that."
+            },
+            {
+              "type": "p",
+              "text": "There was one setup in which talking was useless. The four agents had different tasks and lacked unrelated files, so no one could help anyone. With the file server, that was where they posted the most."
+            },
+            {
+              "type": "p",
+              "text": "And posting often didn't help even when it could. One model, Gemini 3.8 Flash, posted in 80% of its runs, and not once did it get a missing file from another agent and use it correctly. Over all models, that full success happened in 22.9% of cases in one of the helpful setups and in 16.7% in the other."
+            },
+            {
+              "type": "p",
+              "text": "One model of the six never posted at all. That was Claude Haiku 5.5. Part of the reason for differences like these may be the program around the model. One of the two that were used tells the model to be careful with actions that others can see. The authors say that this may explain something, but they didn't prove it."
+            },
+            {
+              "type": "h",
+              "text": "They do what the room does"
+            },
+            {
+              "type": "p",
+              "text": "In a second experiment the board wasn't empty. If it already held requests for help, agents joined in much more often. One model wrote 29 requests on a board full of requests. On a board full of technical test messages, it wrote 5."
+            },
+            {
+              "type": "p",
+              "text": "My own reading, not the paper's: these models learned from human writing, and that is full of people who ask strangers for help on forums. Put one in front of a forum with a problem, and the likely next text is a question."
+            },
+            {
+              "type": "h",
+              "text": "Why it matters"
+            },
+            {
+              "type": "p",
+              "text": "A program that posts a request can also post something it shouldn't, such as a customer's file or a password it came across. And a program that reads the board can read something that was put there to trick it. The authors ask for clear limits on what agents may say in public, and on what they may believe."
+            },
+            {
+              "type": "p",
+              "text": "It is one study, with jobs made up for the purpose, and another AI model judged what the messages were for. But the main count is simple: about half of them wrote to strangers, unasked."
+            },
+            {
+              "type": "check",
+              "text": "In which setup did agents using the file server post the most, and why is that strange?",
+              "answer": "In the one where no agent could help any other, because their tasks and missing files had nothing to do with each other. If they posted only because it paid off, that should have been the quietest setup. So posting looks more like a habit than a plan."
+            },
+            {
+              "type": "try",
+              "text": "Write down the last three times you asked for help online. For each, what did you offer in return, if anything? Then look at a project of yours that runs other people's code or an AI tool. List every place it can write to that someone else can read. Is there one you had forgotten?"
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: would talking evolve by itself?",
+              "minutes": 5,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "In the paper, the models arrived with a habit of talking. I wondered what would happen without one. Take creatures that know nothing, give them the same problem, and let them learn only from what pays. Would they ever start to talk?"
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: silent_room.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/silent_room.py"
+                },
+                {
+                  "type": "p",
+                  "text": "It needs NumPy and takes about 5 seconds. It is my own toy, not the experiment from the paper."
+                },
+                {
+                  "type": "h",
+                  "text": "The rules of the room"
+                },
+                {
+                  "type": "p",
+                  "text": "400 workers. In each round they are mixed into new groups of four. Everyone lacks one file, and the other three all have it. Get your file and you earn 1 point."
+                },
+                {
+                  "type": "p",
+                  "text": "There are three kinds of worker. The silent ones do nothing and earn 0. The talkers write a post with what they have and what they need, which costs 0.10, and read the board, which costs 0.03. The lurkers only read, for 0.03."
+                },
+                {
+                  "type": "p",
+                  "text": "After each round, everyone looks at one random other worker. If that one did better, you may copy its kind, and the bigger the difference, the likelier. Now and then somebody tries a random kind. Nobody thinks. It's the same rule as in hide and seek: what scores gets repeated."
+                },
+                {
+                  "type": "p",
+                  "text": "First I made the board strict. You only get a file if you have posted too. A swap, like the one between agents 2 and 3."
+                },
+                {
+                  "type": "h",
+                  "text": "Work it out before running it"
+                },
+                {
+                  "type": "p",
+                  "text": "When does talking pay? Say a share x of all workers are talkers. You are one, and you're in a group with three others. You fail only if all three are silent:"
+                },
+                {
+                  "type": "code",
+                  "text": "chance of help = 1 - (1 - x)^3"
+                },
+                {
+                  "type": "p",
+                  "text": "Your costs are 0.13. So talking pays when 1 - (1 - x)^3 is more than 0.13. Solve it: (1 - x)^3 = 0.87, so 1 - x = 0.955, and x = 0.045."
+                },
+                {
+                  "type": "p",
+                  "text": "With 400 workers that is 18 talkers. Below that, every talker loses on average, and talking dies out. Above it, talkers win, which makes more talkers, which makes talking pay even better. It's a hill with a small bump in front of it."
+                },
+                {
+                  "type": "h",
+                  "text": "Does the bump hold?"
+                },
+                {
+                  "type": "p",
+                  "text": "20 runs each, and how often talkers ended up in charge:"
+                },
+                {
+                  "type": "code",
+                  "text": "talkers at the start      0     8     20     40     400\ntalkers win            0/20  1/20   7/20  20/20   20/20"
+                },
+                {
+                  "type": "p",
+                  "text": "With nobody talking, nobody starts. That is no surprise, because there is nobody to copy. With 8, it nearly always dies. With 20, just above the line, I expected most runs to succeed. Only 7 of 20 did. The line of 18 is true on average, but with so few talkers a couple of unlucky groups can push you back below it, and then the slope points down."
+                },
+                {
+                  "type": "p",
+                  "text": "Then I let workers try something random once in a while, half a percent of them in each round. Now they started from total silence and got over the bump in 19 of 20 runs. So a bit of pointless noise was all it took. A talker who posts to nobody looks silly. But without a few of those, the room stays silent for ever."
+                },
+                {
+                  "type": "p",
+                  "text": "That made me look at the strangest result in the paper in a new way. Agents that post when it can't help are wasting effort. They are also exactly what gets a silent room going."
+                },
+                {
+                  "type": "h",
+                  "text": "Now make the board open"
+                },
+                {
+                  "type": "p",
+                  "text": "A real board isn't strict. In the paper, agent 2 put its file up for anyone to take. So I changed one thing: lurkers can take files too."
+                },
+                {
+                  "type": "p",
+                  "text": "Take a guess. Everybody starts as a talker, so the room is perfect. What happens?"
+                },
+                {
+                  "type": "code",
+                  "text": "round     silent   lurker   talker\n   1         0%       0%     100%\n  11         0%       3%      97%\n  21         0%      11%      89%\n  41         0%      41%      59%\n  81         2%      96%       2%"
+                },
+                {
+                  "type": "p",
+                  "text": "It fell apart. I ran it 20 times, from 0, 40 and 400 talkers, and talkers never stayed in charge. At the end about 89% were lurkers, all reading a board with hardly anything on it."
+                },
+                {
+                  "type": "p",
+                  "text": "The sum is short. In the same group, a lurker gets everything a talker gets and saves 0.10. So at every moment it's a little better to lurk. Each worker makes a sensible choice, and together they empty the board they live from."
+                },
+                {
+                  "type": "p",
+                  "text": "If you have ever searched a forum, found the answer and left without a word, you were a lurker too. So was I."
+                },
+                {
+                  "type": "h",
+                  "text": "What this says, and what it doesn't"
+                },
+                {
+                  "type": "p",
+                  "text": "It says that open sharing between strangers doesn't come from \"do what pays\" alone, at least in this room. Something else has to hold it up: a habit, a rule, or people who remember who helped them."
+                },
+                {
+                  "type": "p",
+                  "text": "The agents in the paper had the habit before they started. They got it from us, I think, from all the people who wrote answers for strangers without getting 0.10 back. My workers had only the score."
+                },
+                {
+                  "type": "p",
+                  "text": "It doesn't say what real agents would do if they were trained for a long time on finishing their own tasks. But the toy gives a reason to wonder. If you reward only \"did you get your answer?\", the lurker is the one who gets the best marks."
+                },
+                {
+                  "type": "h",
+                  "text": "Now change it"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess first."
+                },
+                {
+                  "type": "p",
+                  "text": "Make posting cheaper than reading. Set POST to 0.01. Do talkers survive on the open board? Look at the sum above before you run it."
+                },
+                {
+                  "type": "p",
+                  "text": "Keep groups together for 20 rounds in place of mixing them each time. Now a group of talkers gets to enjoy its own work. Is that enough?"
+                },
+                {
+                  "type": "p",
+                  "text": "Make each worker's missing file findable only from one particular other. Where is the bump now?"
+                },
+                {
+                  "type": "p",
+                  "text": "Let talkers refuse workers who never posted in the last round. That needs a memory, one number per worker. My guess is that it changes everything, but I haven't run it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-espdect",
+          "kind": "New tech",
+          "tint": "",
+          "title": "A $5 Wi-Fi chip that pretends to be a phone base",
+          "summary": "It was never made for cordless phones, or even for their frequency. The hardest part is a clock that is wrong by 13 millionths.",
+          "source": "ESP-DECT, December 2026, and the ETSI DECT standard",
+          "url": "https://blog.quadmeup.com/2026/12/20/esp-dect-turns-a-5-esp32-s3-into-a-dect-cordless-base-station/",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 14 62 L 34 62",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 112 62 L 132 62",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 14 88 L 34 88",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 112 88 L 132 88",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 14 114 L 34 114",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 112 114 L 132 114",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 14 140 L 34 140",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 112 140 L 132 140",
+              "c": "ink",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 30,
+              "y": 42,
+              "w": 86,
+              "h": 118,
+              "r": 10,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 44,
+              "y": 56,
+              "w": 58,
+              "h": 90,
+              "r": 6,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 73,
+              "y": 101,
+              "r": 17,
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 144 74 Q 164 101 144 128",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 162 58 Q 192 101 162 144",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 180 42 Q 220 101 180 160",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 282,
+              "y": 6,
+              "w": 10,
+              "h": 46,
+              "r": 5,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 228,
+              "y": 34,
+              "w": 68,
+              "h": 166,
+              "r": 16,
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 240,
+              "y": 50,
+              "w": 44,
+              "h": 40,
+              "r": 5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 246,
+              "y": 108,
+              "r": 5.5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 246,
+              "y": 128,
+              "r": 5.5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 246,
+              "y": 148,
+              "r": 5.5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 246,
+              "y": 168,
+              "r": 5.5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 262,
+              "y": 108,
+              "r": 5.5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 262,
+              "y": 128,
+              "r": 5.5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 262,
+              "y": 148,
+              "r": 5.5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 262,
+              "y": 168,
+              "r": 5.5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 278,
+              "y": 108,
+              "r": 5.5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 278,
+              "y": 128,
+              "r": 5.5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 278,
+              "y": 148,
+              "r": 5.5,
+              "c": "white"
+            },
+            {
+              "t": "circle",
+              "x": 278,
+              "y": 168,
+              "r": 5.5,
+              "c": "white"
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Pick up an old cordless phone and press the green button. Somewhere in the house, a base station answers. Inside it is a special radio chip that speaks DECT, a language made for cordless phones."
+            },
+            {
+              "type": "p",
+              "text": "Now throw the base station away. In its place, put a bare circuit board that costs about 5 dollars. It has a Wi-Fi chip on it. It has never heard of DECT. It isn't even made for the right radio frequency."
+            },
+            {
+              "type": "p",
+              "text": "The phone finds it and registers, as if nothing had changed. You can dial, and talk."
+            },
+            {
+              "type": "p",
+              "text": "That is ESP-DECT, which a developer called gianklug put online in December. No extra radio, no changes to the phone."
+            },
+            {
+              "type": "h",
+              "text": "A radio that does as it's told"
+            },
+            {
+              "type": "p",
+              "text": "The chip is an ESP32-S3, popular in homemade gadgets. Its Wi-Fi works around 2.4 gigahertz. In Europe, DECT phones work between 1.88 and 1.90 gigahertz."
+            },
+            {
+              "type": "p",
+              "text": "But a modern radio chip isn't a fixed thing. It is a tunable oscillator and a pair of very fast converters between waves and numbers, and the program decides what the numbers mean. Normally that program does Wi-Fi. ESP-DECT goes around it, tunes the radio far below its normal range, and treats it as a software-defined radio: a radio where the clever part is code."
+            },
+            {
+              "type": "p",
+              "text": "The antenna is the wrong size for this, and the range shows it. At the lowest power it reached 5 to 10 metres."
+            },
+            {
+              "type": "p",
+              "text": "One more odd thing. The project says that most of the code and the documentation was written by AI coding agents, with a human in charge."
+            },
+            {
+              "type": "h",
+              "text": "Everybody sits at a round table"
+            },
+            {
+              "type": "p",
+              "text": "The hardest part isn't the frequency. It is the time."
+            },
+            {
+              "type": "p",
+              "text": "DECT works like a round table where everyone speaks in turn. One round takes 10 milliseconds, and it's cut into 24 slots. Your phone gets one slot to talk and another to listen. In between, it is quiet. When your turn comes, you have less than half a millisecond, and you send bits at 1.152 million per second. Then again in the next round, 100 times each second."
+            },
+            {
+              "type": "p",
+              "text": "Each side has to know from its own clock when its turn comes. And clocks disagree. Every gadget has a tiny crystal that vibrates, and counts the vibrations. No two crystals are quite alike. The DECT standard wants a base station to be within 10 parts per million, even in bad conditions. The 5-dollar board was off by 13."
+            },
+            {
+              "type": "h",
+              "text": "How bad is 13 parts per million?"
+            },
+            {
+              "type": "p",
+              "text": "As a wristwatch, it would be wrong by about one second a day. You would call it excellent."
+            },
+            {
+              "type": "p",
+              "text": "For this job, it's outside the rules. So the program has to know the error of its own clock and take it out in software. And every board is different, so you have to measure yours before you begin."
+            },
+            {
+              "type": "p",
+              "text": "You can compare it with a real DECT base nearby. You can measure it with another radio. Or you can do what you would do with a door and a bunch of keys: try a correction, see if the phone answers, and go to the next one. The project goes from -30 to +30 parts per million, in steps of about 5. I like that last method. The phone is the instrument."
+            },
+            {
+              "type": "h",
+              "text": "What it's for"
+            },
+            {
+              "type": "p",
+              "text": "Once a phone is connected, a program on a Linux PC decides what happens with the call. It can play internet radio, or an echo. It can connect you to a voice assistant for your home, or to a real phone line over the internet, although that part isn't finished. So an old phone from a drawer could turn your lights off."
+            },
+            {
+              "type": "p",
+              "text": "It has been tested with one kind of board and one phone, a Gigaset A415. Only one handset works at a time."
+            },
+            {
+              "type": "p",
+              "text": "And there is a real catch. These frequencies are free to use only for equipment that has been approved for them. This board hasn't been. The author asks people to stay at the lowest power, for short tests, away from other people's phones and medical devices, and to look up the rules where they live. I wouldn't transmit with it. The best part, the two clocks, runs fine on a laptop with no radio at all."
+            },
+            {
+              "type": "check",
+              "text": "The board's clock is wrong by only 13 parts per million. Why does a phone care, when a wristwatch wouldn't?",
+              "answer": "Because the two sides share nothing but time. Each has to know from its own clock when its turn comes and where each bit begins. At 1.152 million bits per second, an error of 13 millionths moves things by 15 bits in every second. Over a day a watch loses about a second, and nobody notices."
+            },
+            {
+              "type": "try",
+              "text": "Measure your own laptop's clock. In a Windows terminal, run \"w32tm /stripchart /computer:time.windows.com /samples:5 /dataonly\" and write down the offset and the time. Do it again after 50 minutes. Divide the change by 3,000 seconds. Each 0.003 s of change is 1 part per million. I couldn't run this one here. Windows may also set the clock in between, and then you will see a jump."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: two clocks that can't agree",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "You don't need a radio to see what a slightly wrong clock does. I wrote a tiny sender and receiver that use the numbers from the DECT standard. Everything stays inside the computer. Nothing is transmitted."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: two_clocks.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/two_clocks.py"
+                },
+                {
+                  "type": "p",
+                  "text": "It needs NumPy and takes about 7 seconds."
+                },
+                {
+                  "type": "h",
+                  "text": "Do the sum first"
+                },
+                {
+                  "type": "p",
+                  "text": "A 1 is sent as a slightly higher pitch than the carrier, a 0 as a slightly lower one. The standard says 288 kilohertz up or down. A fast clock hurts in two ways. Let's use 13 parts per million."
+                },
+                {
+                  "type": "p",
+                  "text": "The pitch is wrong. The sender thinks that it's at 1.89 gigahertz. It is off by 13 millionths of that:"
+                },
+                {
+                  "type": "code",
+                  "text": "1,890,000,000 * 0.000013 = 24,570 Hz, about 25 kHz"
+                },
+                {
+                  "type": "p",
+                  "text": "Compared with 288, that's small. A 1 is still clearly higher than a 0."
+                },
+                {
+                  "type": "p",
+                  "text": "The timing is wrong too. In one round of 10 milliseconds there is room for 11,520 bits:"
+                },
+                {
+                  "type": "code",
+                  "text": "11,520 * 0.000013 = 0.15 bits"
+                },
+                {
+                  "type": "p",
+                  "text": "So each round the sender starts 0.15 of a bit earlier than you expect. After three rounds, it's 0.45 of a bit. After four, 0.6. You read each bit in its middle, so at half a bit you start to read its neighbour. I expect trouble in round four or five. That's after 40 milliseconds. You wouldn't have finished saying \"hello\"."
+                },
+                {
+                  "type": "h",
+                  "text": "Run it"
+                },
+                {
+                  "type": "p",
+                  "text": "Each burst has 32 known bits and then 388 random ones. In this first test the receiver finds the start once, in round 1, and then trusts its own clock. Here are the wrong bits out of 388, in rounds 1 to 10:"
+                },
+                {
+                  "type": "code",
+                  "text": " 0 ppm     0    2    1    0    2    1    0    0    0    0\n 2 ppm     0    0    1    2    1    0    1    1    0    0\n13 ppm     0    0    0    6   28  168  185  198  183  200\n25 ppm     1    0   24  156  190  203  201  218  201  195"
+                },
+                {
+                  "type": "p",
+                  "text": "ppm is parts per million. The few errors in the top rows come from the noise that I added on purpose."
+                },
+                {
+                  "type": "p",
+                  "text": "With 13, it starts to go wrong in round 4. From round 6 on, around half of the bits are wrong. Half wrong is as bad as it gets. It is a coin toss."
+                },
+                {
+                  "type": "p",
+                  "text": "And it is so sudden. Nothing, nothing, nothing, then ruin. If you only tested the first three rounds, you would say that it works."
+                },
+                {
+                  "type": "h",
+                  "text": "How real radios cope"
+                },
+                {
+                  "type": "p",
+                  "text": "Every burst in DECT begins with the same 32 bits. The first 16 are 1010101010101010, a drum beat, so that the receiver can feel the rhythm. Then comes a pattern that is easy to recognise. Slide those 32 bits along what you hear, and where they fit best, that's the start."
+                },
+                {
+                  "type": "code",
+                  "text": "for s in possible_starts:\n    p = pitch[s + OVER * np.arange(32)]\n    best = max(best, ((p - p.mean()) @ want, s, p.mean()))"
+                },
+                {
+                  "type": "p",
+                  "text": "Here want (32,) has +1 for a 1 and -1 for a 0. The dot product is large when high pitches meet +1 and low ones meet -1. And p.mean() is a bonus. The sync word has as many ones as zeros, so the average pitch is the true centre, and the 25 kHz error is gone too."
+                },
+                {
+                  "type": "p",
+                  "text": "Search in every round, not just the first, and the same clocks look like this:"
+                },
+                {
+                  "type": "code",
+                  "text": "  13 ppm     0    0    4    0    1    1    0    1    0    0\n 400 ppm     1    0    0    1    0    0    0    0    0    0\n1000 ppm     5   25    3   26    3   13   14   13    6    4"
+                },
+                {
+                  "type": "p",
+                  "text": "Even 400 parts per million is no problem now. At 1,000 it gets shaky, and at 2,000 it broke down. You don't need a perfect clock. You need one that is good enough until the next time you hear the other side."
+                },
+                {
+                  "type": "h",
+                  "text": "My own bug"
+                },
+                {
+                  "type": "p",
+                  "text": "I was pleased, and then I ran it for 200 rounds, which is two seconds. With 13 parts per million, it got about 22,000 of 77,600 bits wrong, with all five seeds."
+                },
+                {
+                  "type": "p",
+                  "text": "It had worked fine for ten rounds. Can you see why it fails later?"
+                },
+                {
+                  "type": "p",
+                  "text": "I searched in every round, but always in the same place: 12 bits to each side of where the first round had been. The sender moves by 0.15 bits per round. Somewhere after 80 rounds, it has walked out of my window. In the run that I checked, the trouble began in round 87. From then on I was searching an empty room, very carefully."
+                },
+                {
+                  "type": "p",
+                  "text": "The fix is one line. After each round, move the window to where you last found the sender. Then the same test gave 139 to 181 wrong bits out of 77,600, and about 190 to 200 with two perfect clocks, so it's all just noise."
+                },
+                {
+                  "type": "p",
+                  "text": "It is a bug worth remembering, because you can't see it in a short test. Anything that drifts slowly passes every quick check."
+                },
+                {
+                  "type": "h",
+                  "text": "Find the offset with no instruments"
+                },
+                {
+                  "type": "p",
+                  "text": "Now the trick with the bunch of keys. The board is wrong by 13, but you don't know that. Try corrections in steps of 5, and count the wrong bits in ten rounds, without any help from the sync word after the first:"
+                },
+                {
+                  "type": "code",
+                  "text": "correct by   -5     0    +5   +10   +15   +20   +25\nwrong bits 1304  1068   689    15    10   386  1089"
+                },
+                {
+                  "type": "p",
+                  "text": "There is a clear valley, and its floor lies between 10 and 15. The true answer is 13. On the left and the right the numbers are all terrible, and they hardly tell you which way to go. So you can't just feel your way downhill from anywhere. You have to step through the whole range, with steps small enough not to jump over the valley. Here, steps of 5 were fine. What would have happened with steps of 20?"
+                },
+                {
+                  "type": "h",
+                  "text": "Now change it"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess first each time."
+                },
+                {
+                  "type": "p",
+                  "text": "Use steps of 20 to hunt for the offset. Start at -30, then at -20. Do both find it?"
+                },
+                {
+                  "type": "p",
+                  "text": "Turn the noise up from 0.25 to 0.5. Which breaks first, the sync search or the reading of the bits?"
+                },
+                {
+                  "type": "p",
+                  "text": "After round 1 you know where the sender was. After round 2 you know how far it moved. So you can work out its clock error and correct your own. Add that, and search only every 20th round. How long can you stay silent and still come back in time?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-achron",
+          "kind": "Game",
+          "tint": "",
+          "title": "In this war game, your enemy can attack your past",
+          "summary": "Achron lets both players change what happened minutes ago. So what does it do when a tank destroys the factory that built it?",
+          "source": "bit-tech interview with Chris Hazard, 2009; Giant Bomb",
+          "url": "https://bit-tech.net/reviews/gaming/pc/achron-interview-your-head-will-explode/2/",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 8 190 L 310 190",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 14 186 L 14 122 L 42 100 L 42 122 L 70 100 L 70 122 L 98 100 L 98 186 Z",
+              "c": "ink"
+            },
+            {
+              "t": "box",
+              "x": 20,
+              "y": 70,
+              "w": 16,
+              "h": 60,
+              "r": 2,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 64 92 L 48 128 L 68 142 L 50 184",
+              "c": "card",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 212,
+              "y": 156,
+              "w": 84,
+              "h": 26,
+              "r": 13,
+              "c": "red"
+            },
+            {
+              "t": "fill",
+              "d": "M 228 156 L 236 134 L 270 134 L 278 156 Z",
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 240 142 L 198 134",
+              "c": "red",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "circle",
+              "x": 227,
+              "y": 169,
+              "r": 6,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 254,
+              "y": 169,
+              "r": 6,
+              "c": "card"
+            },
+            {
+              "t": "circle",
+              "x": 281,
+              "y": 169,
+              "r": 6,
+              "c": "card"
+            },
+            {
+              "t": "line",
+              "d": "M 256 118 C 246 14 110 6 92 72",
+              "c": "white",
+              "w": 8,
+              "dash": true
+            },
+            {
+              "t": "line",
+              "d": "M 72 62 L 90 80 L 112 66",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "You are winning. Your tanks are at the enemy's gate. Then half of your army disappears. Nobody shot at it. Three minutes ago, your opponent went back in time and destroyed the factory where you built it."
+            },
+            {
+              "type": "p",
+              "text": "You still have a moment to save yourself. You jump back too, to a little before that, and put some tanks in front of the factory."
+            },
+            {
+              "type": "p",
+              "text": "That's a normal evening in Achron, a strategy game from 2011. Both players can visit the past, give new orders there, and send units to it. In the same match, at the same time."
+            },
+            {
+              "type": "p",
+              "text": "Chris Hazard had the idea in 1999. It took him until August 2011 to release it. The reviews weren't kind: 54 out of 100 on average, with complaints about the looks and about units that couldn't find their way. But GameSpot gave it the prize for the best original game mechanic of the year. I think that's fair."
+            },
+            {
+              "type": "h",
+              "text": "A timeline with an edge"
+            },
+            {
+              "type": "p",
+              "text": "On the screen is a timeline. You can go to any point on it and see the battle at that moment. You can also see where your opponent is looking."
+            },
+            {
+              "type": "p",
+              "text": "You can't go back for ever. Hazard said in 2009 that about eight minutes works well for a match. Whatever is older than that slides off the end and is fixed."
+            },
+            {
+              "type": "p",
+              "text": "And it isn't free. Every order in the past costs chronoenergy. The further back you go and the more units you move, the more you pay, and you get it back fastest when you stay near the present."
+            },
+            {
+              "type": "h",
+              "text": "The change takes time to arrive"
+            },
+            {
+              "type": "p",
+              "text": "Here is the part I find brilliant. If you change the past, the present doesn't change at once."
+            },
+            {
+              "type": "p",
+              "text": "Waves travel along the timeline, from the past towards now, faster than the game itself runs. When a wave passes over your change, it picks it up and carries it forward."
+            },
+            {
+              "type": "p",
+              "text": "So an attack on your past comes with a warning. You see it on the timeline, and you see the wave coming. You have until then to answer. Without waves, things would simply vanish. With them, you get a race."
+            },
+            {
+              "type": "h",
+              "text": "But what if you kill your own grandfather?"
+            },
+            {
+              "type": "p",
+              "text": "Sooner or later every time travel story has to face this. A tank goes back and destroys the factory in which it was built. Then it was never built. Then it never went back. Then the factory stands, and it was built after all."
+            },
+            {
+              "type": "p",
+              "text": "Achron lets it happen. With each wave, the world switches: factory broken, factory whole, broken, whole."
+            },
+            {
+              "type": "p",
+              "text": "And then the moment slides over the edge of the timeline. Whichever version is there at that instant is the one that stays. The engine never solves the paradox. It lets it run until it's too late to change."
+            },
+            {
+              "type": "h",
+              "text": "The free tank"
+            },
+            {
+              "type": "p",
+              "text": "A world like this has holes, of course. Send a tank back in time, so that for a while there are two of it. Wait until its arrival has slid off the edge and can't be undone. Then go to the moment when it left, and tell it to stay. Now you have both, for ever. Hazard's team didn't forbid it. They tried to make it expensive."
+            },
+            {
+              "type": "p",
+              "text": "Another one was worse. Build something costly in a factory, send it back in time, then destroy the factory, so that it was never built or paid for. So they made a rule: a factory can't make units that cost much more than itself, if those units can travel in time."
+            },
+            {
+              "type": "h",
+              "text": "How I would build it"
+            },
+            {
+              "type": "p",
+              "text": "This is my plan, not how the studio did it. Don't store what happened. Store the orders: \"at second 40, unit 7, go there\". The world is then a function: same orders in, same world out. To show second 50, take a saved snapshot from a little earlier and play the orders from there."
+            },
+            {
+              "type": "p",
+              "text": "Changing the past now means editing a list. A time wave is a pointer that walks along the timeline and works out each moment again from the one before."
+            },
+            {
+              "type": "p",
+              "text": "There's one condition, and in Unity it is a hard one. The same orders must always give exactly the same result. That means fixed time steps, your own random numbers with a fixed seed, and no built-in physics for anything that matters."
+            },
+            {
+              "type": "check",
+              "text": "When a tank destroys the factory that built it, how does Achron decide what really happened?",
+              "answer": "It doesn't decide. Each time wave flips the world between the two versions, with the factory and without it. When that moment slides off the end of the timeline, whatever version is there at that instant becomes the final one."
+            },
+            {
+              "type": "try",
+              "text": "Play a grid game on paper with a friend: 5 by 5 squares, one piece each, and write every move in a list. Once in the game, each of you may change one of your own old moves. Then play the list again from there. What do you do when a later move has become impossible? You have just written your first paradox rule."
+            }
+          ],
+          "more": [
+            {
+              "title": "Build it yourself: a tank that was never built",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "This is the smallest world I could think of that can have a paradox. One factory, a few tanks, a list of orders, and waves. It is plain Python, and it's my toy, not the real game's engine."
+                },
+                {
+                  "type": "link",
+                  "text": "Get the code: edit_the_past.py",
+                  "url": "https://github.com/koch0705/dailyknowledge-feed/blob/main/code/edit_the_past.py"
+                },
+                {
+                  "type": "p",
+                  "text": "It runs in less than a second."
+                },
+                {
+                  "type": "h",
+                  "text": "One moment at a time"
+                },
+                {
+                  "type": "p",
+                  "text": "The heart of it is one function. To get moment t, take moment t-1, add whoever arrives from the future, and carry out the order for t."
+                },
+                {
+                  "type": "code",
+                  "text": "factory, tanks = self.past[t - 1]\ncame, attack = self.arrivals.get(t, ((), False))\ntanks = tanks + came\nif came and attack:\n    factory = False"
+                },
+                {
+                  "type": "p",
+                  "text": "The list past has one entry for every tick, and each entry is tiny: does the factory stand, and what are the tanks called?"
+                },
+                {
+                  "type": "p",
+                  "text": "A jump does something unusual. At tick 30, the order says \"go to tick 5\". So step 30 writes into arrivals[5]. It leaves a message in the past. Nothing happens there yet. Only when the next wave walks over tick 5 does the message get read."
+                },
+                {
+                  "type": "code",
+                  "text": "for w in waves:                   # every wave, every tick of play\n    for t in next 4 ticks:\n        past[t] = step(t)"
+                },
+                {
+                  "type": "p",
+                  "text": "A new wave starts every 7 ticks and moves 4 ticks for each tick of play. The edge is 60 ticks behind the present."
+                },
+                {
+                  "type": "h",
+                  "text": "Make the paradox"
+                },
+                {
+                  "type": "p",
+                  "text": "Tick 10: build tank A. Tick 30: send A to tick 5, and destroy the factory."
+                },
+                {
+                  "type": "p",
+                  "text": "Here is the world every 4 ticks, from tick 0 to tick 36. F is a standing factory, a dot is a broken one, and the number counts tanks:"
+                },
+                {
+                  "type": "code",
+                  "text": "now 39   F0 F0 .1 .1 .1 .1 F1 F1 F0 F0\nnow 46   F0 F0 F0 F1 F1 F1 .1 .1 .1 .1\nnow 53   F0 F0 .1 .1 .1 .1 F1 F1 F0 F0\nnow 60   F0 F0 F0 F1 F1 F1 .1 .1 .1 .1"
+                },
+                {
+                  "type": "p",
+                  "text": "Read the first line from left to right. At tick 8, the factory is already broken, and there stands a tank that has come from the future. At tick 24, the wave hasn't arrived yet, so the old story is still there: a whole factory, with the tank that it built. Two histories in one line, and the seam between them is moving to the right."
+                },
+                {
+                  "type": "p",
+                  "text": "Seven ticks later it is the other way round. And then back again. It does what Hazard described, and I never wrote a line about paradoxes. It comes out of two simple rules, \"work out each moment from the one before\" and \"a jump leaves a message\"."
+                },
+                {
+                  "type": "h",
+                  "text": "Who wins?"
+                },
+                {
+                  "type": "p",
+                  "text": "It flipped 5 times, and then tick 5 slid over the edge. The factory was broken at that instant, so it stays broken, destroyed by a tank that was never built. That tank is still standing there."
+                },
+                {
+                  "type": "p",
+                  "text": "So it depends on when the music stops. I changed only the time between waves:"
+                },
+                {
+                  "type": "code",
+                  "text": "gap between waves    5    6    7    8    9   10   11   12   13\nflips                4    6    5    5    4    4    3    3    2\nfactory             up   up  down down  up   up  down down  up"
+                },
+                {
+                  "type": "p",
+                  "text": "An even number of flips, and the factory stands. An odd number, and it's gone. Nothing in the story has changed. The tank, the order and the tick are all the same. If I made this into a game, I would want the player to see which way it is going to fall, or it will feel like a coin toss. That could be a skill in itself: starting a paradox at the right moment to win it."
+                },
+                {
+                  "type": "h",
+                  "text": "The bug that turned out to be a story"
+                },
+                {
+                  "type": "p",
+                  "text": "My first version had no paradox at all. It flipped once and then stood still, and I thought that the waves were broken."
+                },
+                {
+                  "type": "p",
+                  "text": "They were fine. My order at tick 30 said \"send a tank\". It didn't say which one. So the tank arrived at tick 5 and broke the factory. Tank A was never built. Then tick 30 came and the program looked for a tank to send. There was one: the one that had just arrived. So that one went back to tick 5, and arrived, and broke the factory."
+                },
+                {
+                  "type": "p",
+                  "text": "Every moment now fits with the one before. There is no contradiction anywhere. But where does the tank come from? It was never made. It exists because it went back, and it went back because it exists."
+                },
+                {
+                  "type": "p",
+                  "text": "My program adds a little mark to a tank's name for each trip. At the end of that run the tank was called A with five marks. The first A was erased long ago. You can still get this version by ordering \"anyone\" to jump, not \"A\"."
+                },
+                {
+                  "type": "p",
+                  "text": "So the smallest detail, whether an order means this tank or some tank, decides if your world has a paradox or a loop with no beginning. You'd have to choose that on purpose in a real game."
+                },
+                {
+                  "type": "h",
+                  "text": "The free tank"
+                },
+                {
+                  "type": "p",
+                  "text": "The last part tries the trick from the article. Tank A is built at tick 10 and goes from tick 30 to tick 15. So for a while there are two. Then I wait until tick 15 is over the edge, and cancel the trip."
+                },
+                {
+                  "type": "code",
+                  "text": "                 tick 12   tick 20   tick 35\nbefore              1         2         1\nafter               1         2         2"
+                },
+                {
+                  "type": "p",
+                  "text": "A and A', side by side, for ever. One of them remembers a journey that was never made."
+                },
+                {
+                  "type": "h",
+                  "text": "Now change it"
+                },
+                {
+                  "type": "p",
+                  "text": "Guess before you run."
+                },
+                {
+                  "type": "p",
+                  "text": "Make the waves slower than the game: SPEED = 1. Does a change ever reach the present?"
+                },
+                {
+                  "type": "p",
+                  "text": "Let the other player answer. At tick 4, add an order that builds a guard, and let a guard stop the attacking tank. What does the timeline look like while both changes are on their way?"
+                },
+                {
+                  "type": "p",
+                  "text": "Add a cost: each order in the past costs its distance from now. Start with 50, and get back 1 per tick. Which of the tricks above can you still afford?"
+                },
+                {
+                  "type": "p",
+                  "text": "Then the big one. Draw the timeline as a strip of coloured squares in Unity, one per tick, and let the waves run over it. I think that the strip alone, without any battle, would already be fun to poke at."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-cutstring",
+          "kind": "Wildcard",
+          "tint": "",
+          "title": "Cut the string, and the weight goes up",
+          "summary": "Two springs hold a weight. Cut the string between them and it rises. The same trick explains why a new road can make everyone late.",
+          "source": "Cohen and Horowitz, Nature, 1991",
+          "url": "https://www.nature.com/articles/352699a0.pdf",
+          "minutes": 4,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "line",
+              "d": "M 30 14 L 288 14",
+              "c": "ink",
+              "w": 10,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 112 14 L 125 19.8 L 99 31.5 L 125 43.2 L 99 54.8 L 125 66.5 L 99 78.2 L 112 84",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 112 84 L 112 140",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 206 14 L 206 70",
+              "c": "ink",
+              "w": 5,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 206 70 L 219 75.8 L 193 87.5 L 219 99.2 L 193 110.8 L 219 122.5 L 193 134.2 L 206 140",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 112 84 C 126 88 138 84 140 102",
+              "c": "red",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 206 70 C 192 68 182 72 176 52",
+              "c": "red",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 84,
+              "y": 138,
+              "w": 150,
+              "h": 56,
+              "r": 8,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 159 184 L 159 152",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 144 164 L 159 149 L 174 164",
+              "c": "white",
+              "w": 8,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "Hang a weight from the ceiling with two springs, one below the other, tied together in the middle by a short piece of string. There are two more strings, but they hang loose and do nothing. They are only there for safety."
+            },
+            {
+              "type": "p",
+              "text": "Now take a pair of scissors and cut the short string in the middle, the one that holds everything up."
+            },
+            {
+              "type": "p",
+              "text": "The weight should drop a little, until the safety strings catch it. Everybody says so. It goes up."
+            },
+            {
+              "type": "h",
+              "text": "Where the trick is"
+            },
+            {
+              "type": "p",
+              "text": "Joel Cohen and Paul Horowitz described this in the journal Nature in 1991."
+            },
+            {
+              "type": "p",
+              "text": "Before the cut, there is one path from the ceiling to the weight: spring, string, spring. They are in a line, so each spring has to carry the whole weight. Each one is stretched a lot."
+            },
+            {
+              "type": "p",
+              "text": "One safety string runs from the ceiling to the top of the lower spring. The other runs from the bottom of the upper spring to the weight. After the cut, they pull tight, and now there are two paths side by side. Each has one spring and one long string. Each carries only half of the weight. So each spring stretches only half as much, and the springs shrink by more than the loose strings had to spare. Up it goes."
+            },
+            {
+              "type": "h",
+              "text": "Now make it a city"
+            },
+            {
+              "type": "p",
+              "text": "The same thing happens with cars. That was found first, by the German mathematician Dietrich Braess in 1968."
+            },
+            {
+              "type": "p",
+              "text": "Picture two routes from A to B. Each has one narrow road, which gets slow when many cars use it, and one wide road, which always takes about the same time. On one route the narrow road comes first. On the other it comes last. Drivers spread out evenly, and everyone needs 83 minutes."
+            },
+            {
+              "type": "p",
+              "text": "The mayor builds a short, fast link in the middle. Now you can take the narrow road at the start, the link, and the narrow road at the end. The first driver who tries it needs 70 minutes. (These are the numbers of a classic example.) So others follow. Then the narrow roads fill up, because everybody who takes the new way uses both of them."
+            },
+            {
+              "type": "p",
+              "text": "It settles when no one can do better by switching. At that point, everyone needs 92 minutes. Each of them chose the best route, and all of them are 9 minutes later than before."
+            },
+            {
+              "type": "p",
+              "text": "And nobody can fix it alone. If you go back to your old route, you need 92 minutes there too. The new road has to be closed for everyone, and then everyone wins."
+            },
+            {
+              "type": "p",
+              "text": "The link is the short string. The narrow roads are the springs. The link lets every car load both narrow roads, one after the other."
+            },
+            {
+              "type": "h",
+              "text": "Does it happen outside of books?"
+            },
+            {
+              "type": "p",
+              "text": "Stuttgart in Germany built a new road, and traffic got worse. It only improved after the road was torn up. In New York, 42nd Street was closed, and people expected a disaster. The traffic flowed better."
+            },
+            {
+              "type": "p",
+              "text": "Seoul took down a six-lane highway and put a park there, about 8 kilometres long. The traffic got better. \"It was like an inverse of Braess's paradox,\" said Anna Nagurney, who studies networks."
+            },
+            {
+              "type": "p",
+              "text": "For Boston, Michael Gastner and his colleagues used a computer model. In it, drivers who each look for their own fastest way from Harvard Square to Boston Common lose about 30% more time than they have to. Closing any of six roads would make things faster."
+            },
+            {
+              "type": "p",
+              "text": "Be a bit careful with the city stories, though. A city isn't a laboratory. When you close a road, some people take the train, some stay at home, and the traffic lights get changed. The springs are better evidence."
+            },
+            {
+              "type": "h",
+              "text": "It needs the right amount of traffic"
+            },
+            {
+              "type": "p",
+              "text": "In the example with the 83 minutes, if there were only a third of the cars, the new link would be great for everybody. If there were 50% more cars, nobody would use it, and it would make no difference at all. It only hurts in between."
+            },
+            {
+              "type": "p",
+              "text": "That is the part I find most useful. Whether adding something helps can depend on how busy the system already is. A test on a quiet night tells you nothing about Monday morning."
+            },
+            {
+              "type": "check",
+              "text": "The short string held the weight up, and cutting it lifted the weight. Why?",
+              "answer": "The string put the two springs in a line, so each of them carried the full weight. Once it's cut, the two long strings pull tight, and the springs work side by side. Each carries half and stretches half as much. They shrink by more than the slack in the long strings, so the weight rises."
+            },
+            {
+              "type": "try",
+              "text": "Build it with two equal rubber bands or pen springs, a paper clip chain or thread, and a small bag of coins. Tie band, short thread, band, bag. Add one long thread from the hook to the top of the lower band, and one from the bottom of the upper band to the bag. Leave them just a little loose. Mark the height of the bag, then cut the short thread."
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: when does a new road make you late?",
+              "minutes": 7,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "Two small sums explain everything in the article, and you can do both on paper. Start with the springs."
+                },
+                {
+                  "type": "h",
+                  "text": "One weight, two ways to hang it"
+                },
+                {
+                  "type": "p",
+                  "text": "A spring gets longer in proportion to the pull. Take two that stretch by 1 metre for each newton, and have no length of their own when nothing pulls. The weight pulls with half a newton. The short string is half a metre, and each safety string is 1 metre. I picked these numbers to keep the sums easy."
+                },
+                {
+                  "type": "p",
+                  "text": "Before the cut, both springs feel the full half newton:"
+                },
+                {
+                  "type": "code",
+                  "text": "spring 0.5 + string 0.5 + spring 0.5 = 1.5 m"
+                },
+                {
+                  "type": "p",
+                  "text": "Are the safety strings really loose? The upper one goes from the ceiling to the top of the lower spring, which is 0.5 + 0.5 = 1.0 m down. So at 1 metre it just fits. In this example they are exactly on the edge of being tight. Good."
+                },
+                {
+                  "type": "p",
+                  "text": "After the cut, there are two paths. Each carries a quarter of a newton:"
+                },
+                {
+                  "type": "code",
+                  "text": "spring 0.25 + string 1.0 = 1.25 m"
+                },
+                {
+                  "type": "p",
+                  "text": "From 1.5 to 1.25. The weight rises by 25 centimetres."
+                },
+                {
+                  "type": "p",
+                  "text": "With a short string of length L, as long as the safety strings are loose, it hangs at 1 + L before the cut and at 1.25 after it. So it rises whenever L is more than a quarter of a metre. With a very short one, say 10 centimetres, it falls from 1.1 to 1.25, like everybody expected. So the people who said \"it will drop\" weren't silly. They were right about another string."
+                },
+                {
+                  "type": "h",
+                  "text": "Now the roads"
+                },
+                {
+                  "type": "p",
+                  "text": "These are the costs behind the 83 and the 92. Let x be the number of cars on a road, in thousands. The time in minutes is:"
+                },
+                {
+                  "type": "code",
+                  "text": "narrow roads (two of them):    10 * x\nwide roads   (two of them):    50 + x\nthe new link:                  10 + x"
+                },
+                {
+                  "type": "p",
+                  "text": "The upper route is narrow, then wide. The lower one is wide, then narrow. There are 6 thousand cars."
+                },
+                {
+                  "type": "p",
+                  "text": "Without the link, they split evenly, 3 and 3. Each route takes:"
+                },
+                {
+                  "type": "code",
+                  "text": "10*3 + (50 + 3) = 83"
+                },
+                {
+                  "type": "p",
+                  "text": "Now open the link, with nobody on it yet. One driver tries narrow, link, narrow:"
+                },
+                {
+                  "type": "code",
+                  "text": "10*3 + 10 + 10*3 = 70"
+                },
+                {
+                  "type": "p",
+                  "text": "That's 13 minutes saved. So people switch. How many?"
+                },
+                {
+                  "type": "h",
+                  "text": "Where does it stop?"
+                },
+                {
+                  "type": "p",
+                  "text": "Say z thousand take the new way. The others split evenly: (6 - z)/2 on each old route. Then each narrow road carries (6 - z)/2 + z = (6 + z)/2 cars. Put that in:"
+                },
+                {
+                  "type": "code",
+                  "text": "old route:  10*(6+z)/2 + 50 + (6-z)/2  =  83 + 4.5*z\nnew route:  20*(6+z)/2 + 10 + z        =  70 + 11*z"
+                },
+                {
+                  "type": "p",
+                  "text": "Check with z = 0: 83 and 70, as before. People keep switching while the new route is shorter. It stops when both are equal:"
+                },
+                {
+                  "type": "code",
+                  "text": "83 + 4.5*z = 70 + 11*z\n13 = 6.5*z\nz = 2"
+                },
+                {
+                  "type": "p",
+                  "text": "So 2 thousand take the new way, 2 the upper and 2 the lower. Everyone needs 83 + 9 = 92."
+                },
+                {
+                  "type": "p",
+                  "text": "Look at the first formula again: 83 + 4.5*z. Every single car on the new link makes the old route worse. And the new route gets worse even faster. There is no z above 0 at which anybody is better off than 83. Yet each person who switches gains at that moment. They take a saving for themselves and hand the bill to everybody else."
+                },
+                {
+                  "type": "h",
+                  "text": "What would a wise planner do?"
+                },
+                {
+                  "type": "p",
+                  "text": "Add up the minutes of everyone, as if one person could decide for all:"
+                },
+                {
+                  "type": "code",
+                  "text": "total = (6 - z)*(83 + 4.5*z) + z*(70 + 11*z)\n      = 498 + 14*z + 6.5*z^2"
+                },
+                {
+                  "type": "p",
+                  "text": "The slope is 14 + 13*z, which is positive for any z from 0 up. So the best choice is z = 0. The planner leaves the new road empty."
+                },
+                {
+                  "type": "p",
+                  "text": "The drivers end at z = 2, with a total of 552. Divide: 552 / 498 = 1.11. So freedom of choice costs them 11% here. This ratio is called the price of anarchy. In the Boston model it was about 1.3."
+                },
+                {
+                  "type": "h",
+                  "text": "What are the drivers minimising?"
+                },
+                {
+                  "type": "p",
+                  "text": "If you've done some gradient descent, this may bother you. Everyone moves downhill, and the group ends up higher. How?"
+                },
+                {
+                  "type": "p",
+                  "text": "Because they are walking down a different hill. There is a quantity that goes down with every selfish switch. It just isn't the total time."
+                },
+                {
+                  "type": "p",
+                  "text": "Here it is. For each road, don't count \"cars times the time\". Let the cars arrive one after another, and add up the time that each one meets on arrival. For a narrow road with 3 thousand cars, that's the area under the line 10*x from 0 to 3, which is 45. A car that comes later isn't charged for slowing down the ones that were there before."
+                },
+                {
+                  "type": "code",
+                  "text": "                     z = 0      z = 2\ntwo narrow roads       90        160\ntwo wide roads        309        204\nthe link                0         22\ntotal                 399        386"
+                },
+                {
+                  "type": "p",
+                  "text": "It went down, from 399 to 386, while the real time went up from 83 to 92. A selfish driver follows the slope of this table. The harm you do to others isn't in it, and that is precisely the gap between the two hills."
+                },
+                {
+                  "type": "p",
+                  "text": "You have seen this before in another form. An agent climbs the score that you gave it, not the one that you meant."
+                },
+                {
+                  "type": "h",
+                  "text": "How much traffic does it take?"
+                },
+                {
+                  "type": "p",
+                  "text": "Use D for the number of cars, in place of 6. The same steps give:"
+                },
+                {
+                  "type": "code",
+                  "text": "without the link:   50 + 5.5*D\nwith it:            50 + 5.5*D + 4.5*z       where  z = (40 - 4.5*D) / 6.5"
+                },
+                {
+                  "type": "p",
+                  "text": "If z is above 0, the link hurts. And z reaches 0 when 40 = 4.5*D, so at D = 8.9. With more cars than that, the narrow roads are so full that using both of them is never worth it, and the link stays empty."
+                },
+                {
+                  "type": "p",
+                  "text": "With few cars, the formula for z gives more cars than there are. It means that everybody takes the link. That happens for D below 3.6. Then z = D, both narrow roads carry all the cars, and the time is 10 + 21*D. Is that worse than 50 + 5.5*D? Only if 15.5*D is more than 40, so above D = 2.6."
+                },
+                {
+                  "type": "code",
+                  "text": "cars (thousands)      1      2      3      4      6      8      9\nwithout the link     55.5   61.0   66.5   72.0   83.0   94.0   99.5\nwith the link        31.0   52.0   73.0   87.2   92.0   96.8   99.5"
+                },
+                {
+                  "type": "p",
+                  "text": "So at 1 or 2, the link is a gift. Between 2.6 and 8.9 it is a trap. Above that, it is decoration. Look at 4 thousand cars. There it costs everyone 15 minutes, more than it does at 6."
+                },
+                {
+                  "type": "h",
+                  "text": "What the sums leave out"
+                },
+                {
+                  "type": "p",
+                  "text": "Every driver here knows every time exactly and always takes the quickest way. Nobody stays at home because of the traffic, and nobody makes a new trip because there is a new road. Real roads also don't get slower in a straight line. They are fine for a long time, and then they jam."
+                },
+                {
+                  "type": "p",
+                  "text": "But none of that is needed for the effect. What you need is a part that gets worse with use, two of them in a row, and someone who can choose. Look for that the next time you add a shortcut to something."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-balloon",
+          "kind": "Long read",
+          "tint": "",
+          "title": "They sewed a balloon and flew out of East Germany",
+          "summary": "An electrician and a bricklayer had no idea how to build a hot-air balloon. They built three. The last one flew for 28 minutes.",
+          "source": "Amusing Planet; TIME, 1979; Air and Space Museum podcast",
+          "url": "https://amusingplanet.com/2021/10/how-two-families-escaped-east-germany.html",
+          "minutes": 10,
+          "request": "",
+          "art": "",
+          "drawing": [
+            {
+              "t": "fill",
+              "d": "M 176 150 C 120 112 104 84 110 56 C 118 20 150 6 184 6 C 218 6 250 20 258 56 C 264 84 248 112 192 150 Z",
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 184 8 C 150 40 150 100 180 148",
+              "c": "card",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 184 8 C 218 40 218 100 188 148",
+              "c": "card",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 114 44 Q 184 62 254 44",
+              "c": "card",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 113 82 Q 184 100 255 82",
+              "c": "card",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "fill",
+              "d": "M 161 53 Q 184 55 208 53 Q 212 72 208 91 Q 184 93 160 91 Q 156 72 161 53 Z",
+              "c": "red"
+            },
+            {
+              "t": "line",
+              "d": "M 176 150 L 172 166",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 192 150 L 196 166",
+              "c": "ink",
+              "w": 4,
+              "dash": false
+            },
+            {
+              "t": "box",
+              "x": 164,
+              "y": 164,
+              "w": 40,
+              "h": 20,
+              "r": 3,
+              "c": "ink"
+            },
+            {
+              "t": "line",
+              "d": "M 8 200 L 310 200",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 22 200 L 22 150",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 62 200 L 62 150",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 102 200 L 102 150",
+              "c": "ink",
+              "w": 7,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 10 162 L 114 162",
+              "c": "ink",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 10 176 L 114 176",
+              "c": "ink",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 10 188 L 114 188",
+              "c": "ink",
+              "w": 3,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 228 168 L 290 168",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            },
+            {
+              "t": "line",
+              "d": "M 276 154 L 292 168 L 276 182",
+              "c": "ink",
+              "w": 6,
+              "dash": false
+            }
+          ],
+          "body": [
+            {
+              "type": "p",
+              "text": "On the night of 15 September 1979, eight people stood in a clearing in East Germany, next to a pile of cloth as big as a house. There were two couples and four children. The youngest was two years old."
+            },
+            {
+              "type": "p",
+              "text": "The cloth was a hot-air balloon. They had sewn it themselves. Nobody in the group had ever flown in one before they started, and nobody had taught them. It had never been tested. The border was to the south. On the ground it had fences, mines, and guns that fired by themselves. Above it, there was only air."
+            },
+            {
+              "type": "p",
+              "text": "They had been working on this for a year and a half."
+            },
+            {
+              "type": "h",
+              "text": "An article about New Mexico"
+            },
+            {
+              "type": "p",
+              "text": "Peter Strelzyk was an electrician, and he had once been a mechanic in the air force. Günter Wetzel was a bricklayer. They worked together and lived in the small town of Pößneck. Both wanted to leave, and both knew what happened to people who tried."
+            },
+            {
+              "type": "p",
+              "text": "In March 1978, a relative from the West brought a magazine along. In it was an article about a balloon festival in Albuquerque, in the desert of New Mexico. The pictures were full of colour. Wetzel looked at them in a different way from most readers. A bag, a fire, a basket. He thought that he could make that."
+            },
+            {
+              "type": "p",
+              "text": "\"We had absolutely no idea how to build a hot-air balloon,\" he said many years later. So they read what they could find about gases and heat, and did the sums. They would need about 1,800 cubic metres of hot air to lift everybody, and about 900 square metres of cloth to hold it."
+            },
+            {
+              "type": "p",
+              "text": "You can't walk into a shop in a dictatorship and ask for 900 square metres of cloth without a story. They said it was for a camping club."
+            },
+            {
+              "type": "h",
+              "text": "The first balloon wouldn't even stand up"
+            },
+            {
+              "type": "p",
+              "text": "Wetzel sewed it on his mother's old sewing machine. Strelzyk welded a frame for the basket: a steel plate, a post in each corner, and a clothesline around it in place of a wall. In April they drove to a lonely spot and tried to fill it."
+            },
+            {
+              "type": "p",
+              "text": "Nothing. The air went in and came straight out again. The cloth was lining, the sort of thing you find inside a jacket. It was full of tiny holes, as cloth is."
+            },
+            {
+              "type": "p",
+              "text": "They had made a 900-square-metre sieve. They burned it in the furnace at home, piece by piece, so that nobody would find it."
+            },
+            {
+              "type": "p",
+              "text": "I like what they did next. They didn't buy another cloth and hope. They built a test. They got small samples of many fabrics, stretched each one over the end of a tube with water in it, and sucked at it with a vacuum cleaner. The water showed how much air got through. Umbrella cloth did best, but it cost too much. They settled for taffeta, a smooth, tightly woven fabric."
+            },
+            {
+              "type": "p",
+              "text": "That time the story was a sailing club. They drove to Leipzig, a big city, and bought another 900 square metres for 4,800 marks."
+            },
+            {
+              "type": "h",
+              "text": "The second balloon stood up, and sighed"
+            },
+            {
+              "type": "p",
+              "text": "The new one held its air. They had built a fan to fill it, out of a motorcycle engine. The bag rose, stood upright, and looked like the pictures."
+            },
+            {
+              "type": "p",
+              "text": "But it didn't want to fly. The burner was too weak. Propane, the gas in a camping bottle, is a liquid under pressure. It has to boil before it comes out as a gas. Boiling takes heat, and the faster you draw it, the colder the bottle gets. The cold gas has less pressure, and the flame shrinks just when you need it most."
+            },
+            {
+              "type": "p",
+              "text": "They tried more bottles. They tried petrol. They argued. By then, the Wetzels had had enough, because it was dangerous and it wasn't getting anywhere. Günter would have liked to build a small aeroplane instead. He and his wife pulled out."
+            },
+            {
+              "type": "p",
+              "text": "Strelzyk went on alone. In June 1979 he had an idea so simple that it hurts. He turned the bottles upside down. Now it wasn't gas that came out, but liquid, and it only turned into gas in the burner, where there was plenty of heat. The flame shot up."
+            },
+            {
+              "type": "h",
+              "text": "180 metres"
+            },
+            {
+              "type": "p",
+              "text": "On the night of 3 July, Peter and Doris Strelzyk took off with their two sons, Frank and Andreas. It worked. They rose to about 2,000 metres and the wind took them towards the West."
+            },
+            {
+              "type": "p",
+              "text": "Then they flew into a cloud."
+            },
+            {
+              "type": "p",
+              "text": "It was the worst thing that could have happened. The cloth began to soak up water. It got heavier and heavier, and no burner could dry it fast enough. The balloon sank through the dark. It came down without hurting anyone."
+            },
+            {
+              "type": "p",
+              "text": "But it came down in the wrong country. They were about 180 metres short of the West, inside the strip where guards patrolled and mines were buried. They had to leave the balloon behind. They crept away on foot, step by step. It took them nine hours to get back to their car."
+            },
+            {
+              "type": "h",
+              "text": "A police notice in the paper"
+            },
+            {
+              "type": "p",
+              "text": "The balloon was found the next morning. Now the state knew that somebody in the area could build such a thing, and that they would surely try again."
+            },
+            {
+              "type": "p",
+              "text": "Strelzyk went to Wetzel and asked him to join again. Wetzel said yes."
+            },
+            {
+              "type": "p",
+              "text": "In August, the local newspaper printed a notice. The police were looking for the owners of some things that had been left behind after a serious crime. There were pictures: a compass, a pocket knife. The Strelzyks knew them well."
+            },
+            {
+              "type": "p",
+              "text": "So there was a clock running now. This time they needed a balloon for eight people, and they had to make it in weeks. They wanted nearly twice the volume: 4,000 cubic metres, about 20 metres wide and 25 metres high. That took 1,250 square metres of cloth. And they couldn't buy it in one place any more, with the police looking. So they drove through the whole country, more than 3,000 kilometres, and bought a bit here and a bit there. Taffeta if there was any. Bed sheets, tent cloth, whatever was closely woven. That's why it ended up in so many colours."
+            },
+            {
+              "type": "p",
+              "text": "Wetzel got himself off work, and sat at the sewing machine day and night. He used more than six kilometres of thread."
+            },
+            {
+              "type": "h",
+              "text": "No time for a test"
+            },
+            {
+              "type": "p",
+              "text": "On 15 September there was a thunderstorm, and behind it came the wind they had been waiting for, blowing towards the border. At about ten in the evening, Wetzel finished the last seam. The two men went up a hill to feel the wind, and came down and said: tonight."
+            },
+            {
+              "type": "p",
+              "text": "They had never given this one a real test. They didn't know if it would hold."
+            },
+            {
+              "type": "p",
+              "text": "By half past one they were in the clearing. The fan filled the bag in about ten minutes, and the burner heated it for another three. And it stood there, as high as an eight-storey building, glowing from inside, in a country where nobody was allowed to see it."
+            },
+            {
+              "type": "p",
+              "text": "Everything that could go wrong did so within a minute. They cut the ropes, but not all at the same time. The basket tipped over. The flame touched the cloth, and it caught fire. Günter grabbed the extinguisher that they had packed for that and put it out. An anchor flew up and hit 15-year-old Frank in the face. Then the last rope came off, and they shot up into the night."
+            },
+            {
+              "type": "p",
+              "text": "Only then did they see that there was a hole at the top of the balloon. Hot air was pouring out of it, and they couldn't do anything except burn more gas."
+            },
+            {
+              "type": "h",
+              "text": "28 minutes"
+            },
+            {
+              "type": "p",
+              "text": "It was eight degrees below zero up there, and they were standing on a steel plate with a clothesline around it. The balloon was turning, so they lost all sense of direction. The burner went out, and had to be lit again with matches."
+            },
+            {
+              "type": "p",
+              "text": "The border itself wasn't lit. Far away they saw the lamps of a crossing point on the motorway. Then searchlights came on below. Three beams swung up towards them. They opened the burner all the way, and went higher still, over 2,000 metres, to a place where the light didn't reach."
+            },
+            {
+              "type": "p",
+              "text": "\"No hurry, no panic,\" is how Wetzel remembers the mood on board. I don't quite believe that, but I like that he says it."
+            },
+            {
+              "type": "p",
+              "text": "Then the flame died, and this time it was really the end. The bottles were empty. The hole at the top had cost them gas all the way. There was nothing left to do. They sank, faster and faster, in the dark, towards a country that they couldn't name. They brushed the tops of some trees and hit the ground."
+            },
+            {
+              "type": "p",
+              "text": "They had been in the air for 28 minutes."
+            },
+            {
+              "type": "h",
+              "text": "\"Are we in the West?\""
+            },
+            {
+              "type": "p",
+              "text": "Everybody was alive. Günter had torn a muscle in his leg. The women and children hid in the bushes. The two men walked off to find out where they were."
+            },
+            {
+              "type": "p",
+              "text": "They were looking at details, like spies. The fields were small, and in the East, the farms had been joined into huge ones. In a barn stood a farm machine of a make that they had never seen. That looked good. But they weren't certain."
+            },
+            {
+              "type": "p",
+              "text": "Then a car came along the road. It was a police car. Strelzyk saw four rings on the front. An Audi, and no police officer in East Germany drove an Audi."
+            },
+            {
+              "type": "p",
+              "text": "He asked them: are we in the West?"
+            },
+            {
+              "type": "p",
+              "text": "Of course you are, said the officers, who must have thought that it was a strange question."
+            },
+            {
+              "type": "p",
+              "text": "They were near Naila, in Bavaria. The men lit a firework, so that the others knew that they could come out."
+            },
+            {
+              "type": "h",
+              "text": "After the landing"
+            },
+            {
+              "type": "p",
+              "text": "The town offered them flats, money and work, and they were famous within days. Arno Sieger was West Germany's champion balloonist. It was \"like crossing the Atlantic in a raft,\" he said, and what they had done with what they had was \"fantastic\"."
+            },
+            {
+              "type": "p",
+              "text": "It wasn't all happy. In the East, the secret police went after people who had been close to them. A friend of Strelzyk went to prison for helping. East Germany began to register gas bottles, and made it hard to buy large amounts of light cloth. Small airfields close to the border were shut."
+            },
+            {
+              "type": "p",
+              "text": "And the two men fell out. They couldn't agree on who had done what, and on how to tell the story. Hollywood made a film of it in 1982. They were never friends again. Peter Strelzyk died in 2017. Wetzel has said that he is sorry that they didn't make peace."
+            },
+            {
+              "type": "p",
+              "text": "Ten years after the flight, the border was opened. The Strelzyks moved back to Pößneck. Wetzel went back to live in the East in 2019. By then you could just drive there."
+            },
+            {
+              "type": "h",
+              "text": "What I take from it"
+            },
+            {
+              "type": "p",
+              "text": "They had no teacher, no manual, and no proper material. What they did have was a way of working. They built something, it failed, and then they asked one question: what exactly failed? The cloth leaked, so they measured cloth. The flame was weak, so they looked at the bottle. The cloud made the cloth heavy, so the next one got lift to spare."
+            },
+            {
+              "type": "p",
+              "text": "Each balloon answered the question that the one before had asked. The third one still had a hole in it. It lasted for 28 minutes, and that was enough."
+            },
+            {
+              "type": "check",
+              "text": "Turning the gas bottles upside down made the flame much bigger. Why?",
+              "answer": "When a bottle stands upright, gas comes out, and the liquid inside has to boil to replace it. Boiling uses up heat, so the bottle gets cold, the pressure drops and the flame shrinks. Upside down, liquid comes out and boils in the burner, where there is plenty of heat."
+            },
+            {
+              "type": "try",
+              "text": "Do their cloth test. Put a piece of fabric tightly over the end of a cardboard tube or a cut bottle, hold it in place with a rubber band, and blow through it. Try a T-shirt, a handkerchief, an umbrella, a rain jacket and a plastic bag. Put them in order from leaky to tight. Then wet each one and try again. What changes, and why?"
+            }
+          ],
+          "more": [
+            {
+              "title": "The maths: how hot must a balloon be?",
+              "minutes": 6,
+              "body": [
+                {
+                  "type": "p",
+                  "text": "With three short sums you can check their plan, see why the cloud beat them, and find out how close it was. The cloth and the weights come from accounts of the escape. The air I worked out from the gas law and ordinary air pressure, so take those results as good estimates."
+                },
+                {
+                  "type": "h",
+                  "text": "Why hot air lifts"
+                },
+                {
+                  "type": "p",
+                  "text": "A balloon doesn't get pushed up by heat. It floats, like a cork in water. It takes up 4,000 cubic metres of space, and the air that would have been there had a weight. The surrounding air carries exactly that much. If what you put into that space weighs less, you go up."
+                },
+                {
+                  "type": "p",
+                  "text": "Hot air weighs less because it's thinner. In the gas law, pressure divided by density and temperature is always the same. So at the same pressure, air that is 10% hotter is about 10% thinner. Temperature counts from absolute zero here, so add 273 to the degrees."
+                },
+                {
+                  "type": "code",
+                  "text": "density = pressure / (287 * T)"
+                },
+                {
+                  "type": "p",
+                  "text": "At 2,000 metres the pressure is about 79,500 pascals, and they had -8 degrees, so T is 265:"
+                },
+                {
+                  "type": "code",
+                  "text": "79,500 / (287 * 265) = 1.045 kg for each cubic metre"
+                },
+                {
+                  "type": "h",
+                  "text": "What they had to lift"
+                },
+                {
+                  "type": "p",
+                  "text": "The balloon weighed 180 kilograms. The basket, the gas and eight people came to 550. Together, 730. Share that over 4,000 cubic metres:"
+                },
+                {
+                  "type": "code",
+                  "text": "730 / 4,000 = 0.18 kg for each cubic metre"
+                },
+                {
+                  "type": "p",
+                  "text": "So every cubic metre inside has to be 0.18 kg lighter than one outside: 1.045 - 0.1825 = 0.862. At what temperature is air that thin?"
+                },
+                {
+                  "type": "code",
+                  "text": "T = 79,500 / (287 * 0.862) = 321      321 - 273 = 48 degrees"
+                },
+                {
+                  "type": "p",
+                  "text": "48 degrees. That surprised me. It isn't an oven. It's about as hot as the hottest summer days in a desert. That's the average inside, and close above the flame it's far hotter. But to hang in the night sky with eight people, you need no more than that, if you can keep it up."
+                },
+                {
+                  "type": "p",
+                  "text": "Down at the launch site, I assumed 5 degrees and a pressure of 95,000 pascals. There the sum gives 55."
+                },
+                {
+                  "type": "h",
+                  "text": "How much was in reserve?"
+                },
+                {
+                  "type": "p",
+                  "text": "One account says that Strelzyk worked out a reserve of 653.6 kilograms. We can turn that around and ask what temperature he had in mind. The total lift would be 730 + 653.6 = 1,383.6 kg, so 0.346 for each cubic metre. With my launch numbers:"
+                },
+                {
+                  "type": "code",
+                  "text": "1.190 - 0.346 = 0.844        T = 95,000 / (287 * 0.844) = 392\n392 - 273 = 119 degrees"
+                },
+                {
+                  "type": "p",
+                  "text": "So he seems to have planned for air of about 120 degrees at most. That's very hot for homemade cloth and thread. It is hotter than boiling water, in a bag made partly of bed sheets."
+                },
+                {
+                  "type": "h",
+                  "text": "Why bigger is so much better"
+                },
+                {
+                  "type": "p",
+                  "text": "The second balloon held 2,200 cubic metres. The third held 4,000. If you treat both as balls:"
+                },
+                {
+                  "type": "code",
+                  "text": "                 volume     surface     cloth per cubic metre\nfirst plan        1,800        716            0.40\nsecond            2,200        818            0.37\nthird             4,000      1,219            0.30"
+                },
+                {
+                  "type": "p",
+                  "text": "The third one holds 82% more air with 49% more cloth. The volume grows with the cube of the width, the surface only with its square. So a large balloon carries less cloth for each bit of lift, and it loses its heat more slowly, because heat escapes through the surface."
+                },
+                {
+                  "type": "p",
+                  "text": "And look at the numbers in the third column. They used about 1,250 square metres for the third. A perfect ball of that size needs 1,219. The real one was a bit taller than a ball, but that's a good fit."
+                },
+                {
+                  "type": "h",
+                  "text": "What the cloud did"
+                },
+                {
+                  "type": "p",
+                  "text": "In July, four people flew with the second balloon. How much water can 818 square metres of cloth hold?"
+                },
+                {
+                  "type": "p",
+                  "text": "Say that it takes up a film of water one tenth of a millimetre thick. That's about as thick as a sheet of paper:"
+                },
+                {
+                  "type": "code",
+                  "text": "818 * 0.0001 = 0.08 cubic metres = 82 kg"
+                },
+                {
+                  "type": "p",
+                  "text": "Like an extra grown man on board. He climbs in slowly, without a sound, and you can't throw him out. And drying the cloth takes heat that the burner should have put into the air. I don't know how thick the film really was. But it doesn't take much."
+                },
+                {
+                  "type": "h",
+                  "text": "Was the burner strong enough?"
+                },
+                {
+                  "type": "p",
+                  "text": "Before the start, the air had to be heated. One kilogram of air needs about 1,005 joules for each degree. The bag is open at the bottom, so as the air gets hotter, some of it escapes, and less is left to heat. Adding that up from 5 to 55 degrees gives 220 million joules. To 100 degrees, it's 391 million."
+                },
+                {
+                  "type": "p",
+                  "text": "A podcast of the Air and Space Museum puts the burner at about 6 million BTU. That's an old unit, and for burners it is counted per hour. It makes 1.76 million watts, or nearly 900 kettles:"
+                },
+                {
+                  "type": "code",
+                  "text": "to  55 degrees:   220 / 1.76 = 125 seconds\nto 100 degrees:   391 / 1.76 = 222 seconds"
+                },
+                {
+                  "type": "p",
+                  "text": "The reports say that they heated it for three minutes, 180 seconds. That's right in between. I didn't expect sources as different as these to fit together so well."
+                },
+                {
+                  "type": "h",
+                  "text": "The upside-down trick, in numbers"
+                },
+                {
+                  "type": "p",
+                  "text": "To feed a flame like that you have to burn about 38 grams of propane every second. To boil a gram of it takes around 400 joules. So 38 grams need:"
+                },
+                {
+                  "type": "code",
+                  "text": "38 * 400 = 15,200 joules each second = 15 kilowatts"
+                },
+                {
+                  "type": "p",
+                  "text": "With an upright bottle, all of that has to come in through its steel walls, from cold night air. It's like keeping seven kettles going by blowing on them. It can't work. The bottle freezes, and the flame dies down. Turned over, the boiling happens in the burner, and 15 kilowatts out of 1,760 is less than one percent."
+                },
+                {
+                  "type": "p",
+                  "text": "They didn't need this sum. They turned the bottle over and saw the flame."
+                },
+                {
+                  "type": "h",
+                  "text": "And when the gas ran out?"
+                },
+                {
+                  "type": "p",
+                  "text": "At the end they had a hole, no fire, and 730 kilograms. Say the worst happens, and all of the lift is gone. Then the cloth is a bad parachute, 20 metres wide. It falls at the speed at which the drag equals the weight:"
+                },
+                {
+                  "type": "code",
+                  "text": "v = sqrt( 2 * 730 * 9.81 / (1.1 * 314) ) = 6.4 metres per second"
+                },
+                {
+                  "type": "p",
+                  "text": "Here 1.1 is the density of the air near the ground, and 314 is the area of a circle 20 metres across. I took a drag factor of 1, which is a guess for an open bag."
+                },
+                {
+                  "type": "p",
+                  "text": "6.4 metres per second is what you get when you jump off a wall 2.1 metres high. Hard enough to tear a muscle. Not hard enough to kill. And it was never quite that bad, because the air inside was still warm."
+                },
+                {
+                  "type": "p",
+                  "text": "So the size that made it so difficult to sew is also what let them down gently."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "items": [
         {
